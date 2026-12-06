@@ -16,6 +16,7 @@ add_library(ytdlp_cpp
   src/cookies_jar.cpp
   src/cookies_safari.cpp
   src/cookies_sqlite.cpp
+  src/minicurses.cpp
   src/progress.cpp
   src/socks.cpp
   src/webvtt.cpp
@@ -25,15 +26,16 @@ target_link_libraries(ytdlp_cpp PUBLIC OpenSSL::Crypto)
 
 find_package(Threads REQUIRED)
 enable_testing()
-foreach(t aes cookies progress socks webvtt)
+foreach(t aes cookies minicurses progress socks webvtt)
   add_executable(test_${t} tests/test_${t}.cpp)
   target_link_libraries(test_${t} PRIVATE ytdlp_cpp)
   target_include_directories(test_${t} PRIVATE tests)
   add_test(NAME ${t} COMMAND test_${t})
 endforeach()
-# socks / progress tests need threads explicitly on some toolchains
+# socks / progress / minicurses tests need threads explicitly on some toolchains
 target_link_libraries(test_socks PRIVATE Threads::Threads)
 target_link_libraries(test_progress PRIVATE Threads::Threads)
+target_link_libraries(test_minicurses PRIVATE Threads::Threads)
 
 # Benchmarks: built but NOT registered with ctest.
 add_executable(bench_aes benchmarks/bench_aes.cpp)
