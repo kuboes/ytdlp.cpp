@@ -26,8 +26,11 @@ ctest --test-dir build --output-on-failure
 | minicurses | `yt_dlp/minicurses.py` (182行) | `src/minicurses.{hpp,cpp}` | `tests/test_minicurses.cpp` (72 checks) |
 | update | `yt_dlp/update.py` (628行) | `src/update.{hpp,cpp}` | `tests/test_update.cpp` (356 checks) |
 | options | `yt_dlp/options.py` (2,014行) + `utils/_utils.py` の Config 部分 | `src/options.{hpp,cpp}`, `src/options_table.hpp` (`scripts/gen_options_table.py` で生成、323件・17グループ) | `tests/test_options.cpp` (252 checks) |
+| cache | `yt_dlp/cache.py` (91行) | `src/cache.{hpp,cpp}` | `tests/test_cache.cpp` (76 checks) |
+| utils_networking | `yt_dlp/utils/networking.py` (303行) | `src/utils_networking.{hpp,cpp}` | `tests/test_utils_networking.cpp` (143 checks) |
+| jsruntime | `yt_dlp/utils/_jsruntime.py` (153行) | `src/jsruntime.{hpp,cpp}` | `tests/test_jsruntime.cpp` (98 checks) |
 
-合計 1,417 checks、全て通過 (2026-12-07)。
+合計 1,734 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -136,3 +139,20 @@ ctest --test-dir build --output-on-failure
   - help の端末幅は `COLUMNS` → ioctl → 80 の順で取得 (Python の
     `shutil.get_terminal_size()` と同等)。
 - 次の候補: `options.py` (2,014行、最後の方)。
+- cache: store/load は JSON テキストを運ぶ (Python は任意オブジェクト)。
+  `traverse_obj(data, 'yt-dlp_version')` はトップレベル文字列フィールド
+  抽出だけを再実装。`expand_path` は POSIX のみ。store 失敗警告は
+  Python の traceback ではなく C++ のエラーメッセージ。
+- utils_networking: 純粋ヘルパーのみ。RequestHandler 系はコアのため
+  未移植。IDNA は punycode 実装だが NFKC なし (ß→ss、ﬀ→ff、全角→半角
+  は Python と違う)。`std_headers` は呼ぶたび新しい dict
+  (Python は import 時 1 回)。システムの proxy_bypass
+  (macOS/Windows) は Linux では常に False。`select_proxy` の
+  `proxies['no'] == None` は Python では AttributeError、こちらは
+  invalid_argument。
+- jsruntime: バージョン取得は注入式プロバイダ (既定は fork/exec)。
+  `_find_exe` の Windows 分岐と scripts-dir 検査は未移植
+  (POSIX は basename を返し PATH 解決に任せる)。この VM に
+  node/deno/bun/qjs は無いので、実プロバイダの試験はテスト内で作る
+  シェルスクリプトで行う。JS の eval 実行自体は jsinterp.py (コア)
+  の領域で、ここには無い。

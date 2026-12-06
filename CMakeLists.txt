@@ -12,14 +12,17 @@ find_package(OpenSSL REQUIRED) # headers + libcrypto; List AES is a literal
 
 add_library(ytdlp_cpp
   src/aes.cpp
+  src/cache.cpp
   src/cookies.cpp
   src/cookies_jar.cpp
   src/cookies_safari.cpp
   src/cookies_sqlite.cpp
+  src/jsruntime.cpp
   src/minicurses.cpp
   src/progress.cpp
   src/socks.cpp
   src/update.cpp
+  src/utils_networking.cpp
   src/webvtt.cpp
   src/options.cpp
 )
@@ -28,7 +31,7 @@ target_link_libraries(ytdlp_cpp PUBLIC OpenSSL::Crypto)
 
 find_package(Threads REQUIRED)
 enable_testing()
-foreach(t aes cookies minicurses options progress socks update webvtt)
+foreach(t aes cache cookies jsruntime minicurses options progress socks update utils_networking webvtt)
   add_executable(test_${t} tests/test_${t}.cpp)
   target_link_libraries(test_${t} PRIVATE ytdlp_cpp)
   target_include_directories(test_${t} PRIVATE tests)
