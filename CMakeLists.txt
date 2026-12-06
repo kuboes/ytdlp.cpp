@@ -12,6 +12,10 @@ find_package(OpenSSL REQUIRED) # headers + libcrypto; AES core is a literal
 
 add_library(ytdlp_cpp
   src/aes.cpp
+  src/cookies.cpp
+  src/cookies_jar.cpp
+  src/cookies_safari.cpp
+  src/cookies_sqlite.cpp
   src/progress.cpp
   src/socks.cpp
   src/webvtt.cpp
@@ -21,7 +25,7 @@ target_link_libraries(ytdlp_cpp PUBLIC OpenSSL::Crypto)
 
 find_package(Threads REQUIRED)
 enable_testing()
-foreach(t aes progress socks webvtt)
+foreach(t aes cookies progress socks webvtt)
   add_executable(test_${t} tests/test_${t}.cpp)
   target_link_libraries(test_${t} PRIVATE ytdlp_cpp)
   target_include_directories(test_${t} PRIVATE tests)

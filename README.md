@@ -22,8 +22,9 @@ ctest --test-dir build --output-on-failure
 | aes | `yt_dlp/aes.py` (551行) | `src/aes.{hpp,cpp}`, `src/aes_tables.hpp` (原本から生成) | `tests/test_aes.cpp` (83 checks) |
 | webvtt | `yt_dlp/webvtt.py` (398行) | `src/webvtt.{hpp,cpp}` | `tests/test_webvtt.cpp` (151 checks) |
 | socks | `yt_dlp/socks.py` (274行) | `src/socks.{hpp,cpp}` | `tests/test_socks.cpp` (57 checks) |
+| cookies | `yt_dlp/cookies.py` (1,420行) | `src/cookies.{hpp,cpp}`, `src/cookies_jar.cpp`, `src/cookies_safari.cpp`, `src/cookies_sqlite.cpp` | `tests/test_cookies.cpp` (420 checks) |
 
-合計 317 checks、全て通過 (2026-12-06)。
+合計 737 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -49,6 +50,13 @@ ctest --test-dir build --output-on-failure
 - **progress**: Python 側に単体テストが無いので新規に作成。
   `SmoothValue` の平滑化計算を数値で、`ProgressCalculator` の
   スレッド別デルタ・total クランプ・speed/ETA (1s grace 後) を確認。
+- **cookies**: Python `test/test_cookies.py` を翻訳 (pbkdf2、Chrome
+  復号 v10/v11・meta24、デスクトップ環境判定、Safari binarycookies、
+  LenientSimpleCookie 全ケース)。Netscape 形式は round-trip と
+  URL マッチング (CPython DefaultCookiePolicy 近似) で縛る。
+  Firefox/Chrome 抽出は Python sqlite3 で合成 DB を作って読む
+  (`scripts/gen_cookies_test_dbs.py`、生成物は /tmp に置くだけ)。
+  SQLite は dlopen した `libsqlite3.so.0` を使う (dev ヘッダ不要)。
 
 ## 互換性で守ったもの
 
@@ -72,5 +80,14 @@ ctest --test-dir build --output-on-failure
   Python と挙動が違う (上記)。実物の HLS 断片では両方あるので実害は小さい。
 - AES は純粋実装なので OpenSSL EVP より遅い。速さが必要なら
   `*_bytes` だけ EVP に切り替える余地がある (ベクタで縛ってから)。
-- 次の候補 (未着手): `cookies.py` (1,420行、`aes` 依存)、
-  `utils/progress.py` 以外の小さな周辺モジュール。
+  `unpad_pkcs7` はパディングを検証せず、末尾バイトが 0 または
+  ブロック長以上のとき空を返す (Python の癖を逐語再現したもの。
+  復号失敗ベクタを作るときは OpenSSL で失敗確定のものを選ぶこと)。
+- cookies: keyring 取得本体 (kwallet-query / secretstorage / macOS
+  `security` コマンド) は注入式スタブで、未注入なら空を返す。
+  Windows/macOS 分岐と Safari 抽出は Linux では未検証。
+  Jar の load は先頭行のマジックチェックをしていない (ヘッダなし
+  断片も読める)。`add_cookie_header()` の期限切れ除去の副作用は
+  再現していない (結果からの除外のみ)。
+- 次の候補: `minicurses.py` (182行) → `update.py` (628行、
+  networking 依存に注意) → `options.py` (2,014行、最後の方)。
