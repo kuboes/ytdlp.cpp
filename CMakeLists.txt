@@ -19,6 +19,7 @@ add_library(ytdlp_cpp
   src/minicurses.cpp
   src/progress.cpp
   src/socks.cpp
+  src/update.cpp
   src/webvtt.cpp
 )
 target_include_directories(ytdlp_cpp PUBLIC src)
@@ -26,7 +27,7 @@ target_link_libraries(ytdlp_cpp PUBLIC OpenSSL::Crypto)
 
 find_package(Threads REQUIRED)
 enable_testing()
-foreach(t aes cookies minicurses progress socks webvtt)
+foreach(t aes cookies minicurses progress socks update webvtt)
   add_executable(test_${t} tests/test_${t}.cpp)
   target_link_libraries(test_${t} PRIVATE ytdlp_cpp)
   target_include_directories(test_${t} PRIVATE tests)

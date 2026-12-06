@@ -23,8 +23,10 @@ ctest --test-dir build --output-on-failure
 | webvtt | `yt_dlp/webvtt.py` (398行) | `src/webvtt.{hpp,cpp}` | `tests/test_webvtt.cpp` (151 checks) |
 | socks | `yt_dlp/socks.py` (274行) | `src/socks.{hpp,cpp}` | `tests/test_socks.cpp` (57 checks) |
 | cookies | `yt_dlp/cookies.py` (1,420行) | `src/cookies.{hpp,cpp}`, `src/cookies_jar.cpp`, `src/cookies_safari.cpp`, `src/cookies_sqlite.cpp` | `tests/test_cookies.cpp` (420 checks) |
+| minicurses | `yt_dlp/minicurses.py` (182行) | `src/minicurses.{hpp,cpp}` | `tests/test_minicurses.cpp` (72 checks) |
+| update | `yt_dlp/update.py` (628行) | `src/update.{hpp,cpp}` | `tests/test_update.cpp` (356 checks) |
 
-合計 737 checks、全て通過 (2026-12-07)。
+合計 1,165 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -103,5 +105,10 @@ ctest --test-dir build --output-on-failure
   Jar の load は先頭行のマジックチェックをしていない (ヘッダなし
   断片も読める)。`add_cookie_header()` の期限切れ除去の副作用は
   再現していない (結果からの除外のみ)。
-- 次の候補: `minicurses.py` (182行) → `update.py` (628行、
-  networking 依存に注意) → `options.py` (2,014行、最後の方)。
+- update: ネットワークは注入式 Downloader 経由のみ (実機の GitHub 通信は未検証)。
+  Windows の .old 削除 (atexit の ping + del) は未実装で .old が残る。
+  PyInstaller/zip の分岐は C++ では存在しないので auto-detect は "unknown"
+  (variant は注入可)。`UpdateInfo.binary_name` は Python の import 時固定
+  ではなく query 時に live で計算する。`_get_system_deprecation` は常に
+  nullopt。restart は std::system() + shell-quoted argv。
+- 次の候補: `options.py` (2,014行、最後の方)。
