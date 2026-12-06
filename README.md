@@ -25,8 +25,9 @@ ctest --test-dir build --output-on-failure
 | cookies | `yt_dlp/cookies.py` (1,420行) | `src/cookies.{hpp,cpp}`, `src/cookies_jar.cpp`, `src/cookies_safari.cpp`, `src/cookies_sqlite.cpp` | `tests/test_cookies.cpp` (420 checks) |
 | minicurses | `yt_dlp/minicurses.py` (182行) | `src/minicurses.{hpp,cpp}` | `tests/test_minicurses.cpp` (72 checks) |
 | update | `yt_dlp/update.py` (628行) | `src/update.{hpp,cpp}` | `tests/test_update.cpp` (356 checks) |
+| options | `yt_dlp/options.py` (2,014行) + `utils/_utils.py` の Config 部分 | `src/options.{hpp,cpp}`, `src/options_table.hpp` (`scripts/gen_options_table.py` で生成、323件・17グループ) | `tests/test_options.cpp` (252 checks) |
 
-合計 1,165 checks、全て通過 (2026-12-07)。
+合計 1,417 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -111,4 +112,27 @@ ctest --test-dir build --output-on-failure
   (variant は注入可)。`UpdateInfo.binary_name` は Python の import 時固定
   ではなく query 時に live で計算する。`_get_system_deprecation` は常に
   nullopt。restart は std::system() + shell-quoted argv。
+- options: 移植済み (323件・17グループ。タスク記載の「312件」は誤りで、
+  実パーサも 323件)。`--help` 出力は Python とバイト一致 (prog 名を除く、
+  幅 80 で確認)。test_config.py の grouping / early-exit / override /
+  全環境変数値の組み合わせを C++ で再現し全通過。Python オラクル
+  `python3 -m unittest test.test_config` 8/8 OK。未対応・差分:
+  - 既定値なしのオプションは Python では optparse の `NO_DEFAULT`
+    センチネル `('NO', 'DEFAULT')` だが、`get_default_values()` は
+    これを None にする。C++ 側も `has_default=false` → None で同じ。
+    原本に明示的なタプル既定値はない (options.py 内に `('NO',
+    'DEFAULT')` の記述なし)。
+  - `--config-locations` の `-` (stdin) は `std::cin` 全読みで対応。
+    `--config-location` (単数形) は原本に存在しない (複数形が正しい)。
+  - Config ファイルの UTF-16/UTF-32 は BMP＋サロゲート対まで簡易デコード
+    (BOM なしの `# coding:` 宣言は utf-8/latin-1 系のみ素通し)。
+  - `_set_from_options_callback` の開始値 (既存 set) の順序は Python の
+    ハッシュ順ではなくソート順。集合としての意味は同一。
+  - `--version` の表示は `std::cout` へ直接出す (parse_opts の `out`
+    シンクとは別)。
+  - `--color` 等の dict コールバックで `process` が付く nargs>1 の
+    組み合わせは原本に存在しないため、list 値への process 適用は未対応
+    (該当なし)。
+  - help の端末幅は `COLUMNS` → ioctl → 80 の順で取得 (Python の
+    `shutil.get_terminal_size()` と同等)。
 - 次の候補: `options.py` (2,014行、最後の方)。
