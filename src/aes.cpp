@@ -3,6 +3,7 @@
 #include "aes_tables.hpp"
 #include <algorithm>
 #include <cmath>
+#include <openssl/evp.h>
 #include <stdexcept>
 
 namespace ytdlp {
@@ -297,16 +298,111 @@ List aes_gcm_decrypt_and_verify(const List& data, const List& key,
     return decrypted;
 }
 
+// *_bytes fast paths (OpenSSL EVP). The List versions stay a literal port
+// of the Python fallback, quirks included; the bytes wrappers below match
+// their observable behaviour (see the notes inside each one) and fall back
+// to the port for inputs EVP cannot express.
+static const EVP_CIPHER* cbc_cipher(size_t key_len) {
+    switch (key_len) {
+        case 16: return EVP_aes_128_cbc();
+        case 24: return EVP_aes_192_cbc();
+        case 32: return EVP_aes_256_cbc();
+        default: return nullptr;
+    }
+}
+static const EVP_CIPHER* gcm_cipher(size_t key_len) {
+    switch (key_len) {
+        case 16: return EVP_aes_128_gcm();
+        case 24: return EVP_aes_192_gcm();
+        case 32: return EVP_aes_256_gcm();
+        default: return nullptr;
+    }
+}
+
 Bytes aes_cbc_encrypt_bytes(const Bytes& d, const Bytes& k, const Bytes& iv,
                             const std::string& mode) {
-    return aes_cbc_encrypt(d, k, iv, mode);
+    const EVP_CIPHER* cipher = cbc_cipher(k.size());
+    // Odd key/IV sizes have Python-quirk behaviour (truncated XOR, rounds==0);
+    // EVP cannot express them, so those inputs stay on the literal port.
+    if (!cipher || iv.size() != BLOCK_SIZE_BYTES)
+        return aes_cbc_encrypt(d, k, iv, mode);
+    // pad_block() throws for an unknown mode on every block in Python, even
+    // when the input is block-aligned (padding_size == 0 there); check first.
+    if (mode != "pkcs7" && mode != "iso7816" && mode != "whitespace" && mode != "zero")
+        throw std::runtime_error("Padding mode " + mode + " is not implemented");
+    if (d.empty()) return Bytes{};
+    // Python pads only the final partial block; full blocks get no padding
+    // (no extra PKCS#7 block at a multiple of 16). EVP padding is off and
+    // the partial tail is padded by pad_block() exactly like the port.
+    Bytes buf = d;
+    size_t rem = buf.size() % BLOCK_SIZE_BYTES;
+    if (rem) {
+        List last(buf.end() - (long)rem, buf.end());
+        List padded = pad_block(last, mode);
+        buf.resize(buf.size() - rem);
+        buf.insert(buf.end(), padded.begin(), padded.end());
+    }
+    Bytes out(buf.size());
+    EVP_CIPHER_CTX* ctx = EVP_CIPHER_CTX_new();
+    EVP_EncryptInit_ex(ctx, cipher, nullptr, k.data(), iv.data());
+    EVP_CIPHER_CTX_set_padding(ctx, 0);
+    int outlen = 0, tmplen = 0;
+    EVP_EncryptUpdate(ctx, out.data(), &outlen, buf.data(), (int)buf.size());
+    EVP_EncryptFinal_ex(ctx, out.data() + outlen, &tmplen);
+    outlen += tmplen;
+    EVP_CIPHER_CTX_free(ctx);
+    out.resize((size_t)outlen);
+    return out;
 }
 Bytes aes_cbc_decrypt_bytes(const Bytes& d, const Bytes& k, const Bytes& iv) {
-    return aes_cbc_decrypt(d, k, iv);
+    const EVP_CIPHER* cipher = cbc_cipher(k.size());
+    if (!cipher || iv.size() != BLOCK_SIZE_BYTES)
+        return aes_cbc_decrypt(d, k, iv);
+    if (d.empty()) return Bytes{};
+    // Python zero-pads a short final block to 16 bytes before decrypting,
+    // then truncates the output to the input length.
+    Bytes buf = d;
+    size_t rem = buf.size() % BLOCK_SIZE_BYTES;
+    if (rem) buf.insert(buf.end(), BLOCK_SIZE_BYTES - rem, 0);
+    Bytes out(buf.size());
+    EVP_CIPHER_CTX* ctx = EVP_CIPHER_CTX_new();
+    EVP_DecryptInit_ex(ctx, cipher, nullptr, k.data(), iv.data());
+    EVP_CIPHER_CTX_set_padding(ctx, 0);
+    int outlen = 0, tmplen = 0;
+    EVP_DecryptUpdate(ctx, out.data(), &outlen, buf.data(), (int)buf.size());
+    EVP_DecryptFinal_ex(ctx, out.data() + outlen, &tmplen);
+    outlen += tmplen;
+    EVP_CIPHER_CTX_free(ctx);
+    out.resize(d.size());
+    return out;
 }
 Bytes aes_gcm_decrypt_and_verify_bytes(const Bytes& d, const Bytes& k,
                                        const Bytes& tag, const Bytes& nonce) {
-    return aes_gcm_decrypt_and_verify(d, k, tag, nonce);
+    const EVP_CIPHER* cipher = gcm_cipher(k.size());
+    // Empty nonce: EVP rejects IVLEN 0, Python derives J0 via GHASH.
+    if (!cipher || nonce.empty())
+        return aes_gcm_decrypt_and_verify(d, k, tag, nonce);
+    // Python compares the tag against a 16-byte computed tag, so any
+    // non-16-byte tag is a mismatch by construction.
+    if (tag.size() != BLOCK_SIZE_BYTES)
+        throw std::invalid_argument("Mismatching authentication tag");
+    Bytes out(d.size());
+    EVP_CIPHER_CTX* ctx = EVP_CIPHER_CTX_new();
+    EVP_DecryptInit_ex(ctx, cipher, nullptr, nullptr, nullptr);
+    EVP_CIPHER_CTX_ctrl(ctx, EVP_CTRL_GCM_SET_IVLEN, (int)nonce.size(), nullptr);
+    EVP_DecryptInit_ex(ctx, nullptr, nullptr, k.data(), nonce.data());
+    int outlen = 0, tmplen = 0;
+    if (!d.empty())
+        EVP_DecryptUpdate(ctx, out.data(), &outlen, d.data(), (int)d.size());
+    EVP_CIPHER_CTX_ctrl(ctx, EVP_CTRL_GCM_SET_TAG, (int)tag.size(),
+                        const_cast<uint8_t*>(tag.data()));
+    int ok = EVP_DecryptFinal_ex(ctx, out.data() + outlen, &tmplen);
+    EVP_CIPHER_CTX_free(ctx);
+    if (ok <= 0)
+        throw std::invalid_argument("Mismatching authentication tag");
+    outlen += tmplen;
+    out.resize((size_t)outlen);
+    return out;
 }
 
 Bytes aes_decrypt_text(const std::string& data_b64, const std::string& password,

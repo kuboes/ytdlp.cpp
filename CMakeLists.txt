@@ -6,9 +6,9 @@ if(NOT CMAKE_BUILD_TYPE)
   set(CMAKE_BUILD_TYPE Release)
 endif()
 
-find_package(OpenSSL REQUIRED) # headers + libcrypto; AES core is a literal
-# port of the Python native path, OpenSSL is used only as a cross-check
-# in test_aes (EVP CBC must match the ported CBC).
+find_package(OpenSSL REQUIRED) # headers + libcrypto; List AES is a literal
+# port of the Python native path, *_bytes wrappers use EVP (see src/aes.cpp);
+# OpenSSL is also a cross-check in test_aes (EVP CBC must match the port).
 
 add_library(ytdlp_cpp
   src/aes.cpp
@@ -34,3 +34,7 @@ endforeach()
 # socks / progress tests need threads explicitly on some toolchains
 target_link_libraries(test_socks PRIVATE Threads::Threads)
 target_link_libraries(test_progress PRIVATE Threads::Threads)
+
+# Benchmarks: built but NOT registered with ctest.
+add_executable(bench_aes benchmarks/bench_aes.cpp)
+target_link_libraries(bench_aes PRIVATE ytdlp_cpp)

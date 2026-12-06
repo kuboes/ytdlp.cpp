@@ -3,8 +3,8 @@
 原本: yt-dlp `yt_dlp/` (https://github.com/yt-dlp/yt-dlp, HEAD `2dac3f3`, 2026.12.06)
 方針: コア (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/`
 / `utils/_utils.py` / `jsinterp.py`) はユーザーが担当。ここはコア以外だけ。
-C++17。外部依存は OpenSSL のみ（AES は Python 純粋実装の逐語ポートで、
-OpenSSL はテストのクロスチェックにだけ使う）。
+C++17。外部依存は OpenSSL のみ（AES の List 版は Python 純粋実装の逐語
+ポートで、`*_bytes` は OpenSSL EVP を使う。詳細は下の「AES」項）。
 
 ## ビルド・テスト
 
@@ -78,8 +78,22 @@ ctest --test-dir build --output-on-failure
   (HTTP 経由のみ)。SOCKS の `connect_ex` の戻り値の細部は未検証。
 - `webvtt` の `Magic` で `local`/`mpegts` が片方だけの断片は
   Python と挙動が違う (上記)。実物の HLS 断片では両方あるので実害は小さい。
-- AES は純粋実装なので OpenSSL EVP より遅い。速さが必要なら
-  `*_bytes` だけ EVP に切り替える余地がある (ベクタで縛ってから)。
+- AES: `*_bytes` (`aes_cbc_*_bytes`、`aes_gcm_decrypt_and_verify_bytes`)
+  だけ OpenSSL EVP に切り替えた (2026-12-07)。List 版 (`aes_cbc_*` /
+  `aes_ctr_*` / `aes_ecb_*` / `aes_gcm_decrypt_and_verify` / `aes_encrypt` /
+  `aes_decrypt` / `key_expansion` 等) は Python 純粋実装の逐語ポートのまま。
+  ベンチ (`benchmarks/bench_aes.cpp`、3回中央値、AES-256、ctest 対象外):
+  16 MiB で CBC 暗号化 2.29→346.73 MB/s (約151倍)、CBC 復号
+  2.35→1117.63 MB/s (約476倍)、GCM 復号＋検証 0.41→1479.08 MB/s
+  (約3607倍)。CTR/ECB に `*_bytes` は無く List 版のままなので
+  約2.4 MB/s で変わらず。切り替え時の癖の吸収: CBC 暗号化は EVP
+  パディング OFF＋最終部分ブロックだけ `pad_block()` で埋める
+  (16の倍数では余分なブロックを足さない Python の挙動を維持)。
+  CBC 復号は短い末尾ブロックを 0 埋めしてから復号し、入力長で切り詰める。
+  GCM は EVP のタグ検証を使い、不一致は従来通り
+  `invalid_argument("Mismatching authentication tag")`。16バイトでない
+  タグは Python 同様つねに不一致。変な鍵長・短い IV・空の GCM nonce は
+  EVP で表せないので純粋実装にフォールバックする。
   `unpad_pkcs7` はパディングを検証せず、末尾バイトが 0 または
   ブロック長以上のとき空を返す (Python の癖を逐語再現したもの。
   復号失敗ベクタを作るときは OpenSSL で失敗確定のものを選ぶこと)。

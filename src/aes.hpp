@@ -1,12 +1,12 @@
 // Port of yt_dlp/aes.py (HEAD 2dac3f3, 2026.12.06).
 // Python lists of ints are std::vector<uint8_t> here ("List"); bytes APIs
-// are the same type ("Bytes"). This port follows the *native* Python path
-// (Cryptodome.AES is None in this environment, verified 2026-12-06), so
-// *_bytes functions are defined via the list functions exactly like the
-// Python fallback. OpenSSL is present (headers + libcrypto) but is NOT
-// used for the core: the literal port is what guarantees bit-identical
-// output to the Python fallback, including its quirks (see aes.cpp).
-// OpenSSL is used only as a cross-check in the tests (EVP CBC).
+// are the same type ("Bytes"). The List functions are a literal port of the
+// *native* Python path (Cryptodome.AES is None in this environment, verified
+// 2026-12-06), quirks included (see aes.cpp). The *_bytes wrappers
+// (aes_cbc_*_bytes, aes_gcm_decrypt_and_verify_bytes) use OpenSSL EVP since
+// 2026-12-07 and match the port's observable behaviour, falling back to the
+// literal port for inputs EVP cannot express (odd key/IV sizes, empty GCM
+// nonce). OpenSSL is also used as a cross-check in the tests (EVP CBC).
 #pragma once
 #include <cstdint>
 #include <string>
