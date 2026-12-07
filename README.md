@@ -2,7 +2,8 @@
 
 原本: yt-dlp `yt_dlp/` (https://github.com/yt-dlp/yt-dlp, HEAD `2dac3f3`, 2026.12.06)
 方針: コア (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/`
-/ `utils/_utils.py` / `jsinterp.py`) はユーザーが担当。ここはコア以外だけ。
+/ `utils/_utils.py` / `jsinterp.py`) は 2026-12-07 の本人指示で Muse が
+担当することになった (従来はユーザー担当)。ここはコア以外だけ。
 C++17。外部依存は OpenSSL のみ（AES の List 版は Python 純粋実装の逐語
 ポートで、`*_bytes` は OpenSSL EVP を使う。詳細は下の「AES」項）。
 
@@ -29,8 +30,16 @@ ctest --test-dir build --output-on-failure
 | cache | `yt_dlp/cache.py` (91行) | `src/cache.{hpp,cpp}` | `tests/test_cache.cpp` (76 checks) |
 | utils_networking | `yt_dlp/utils/networking.py` (303行) | `src/utils_networking.{hpp,cpp}` | `tests/test_utils_networking.cpp` (143 checks) |
 | jsruntime | `yt_dlp/utils/_jsruntime.py` (153行) | `src/jsruntime.{hpp,cpp}` | `tests/test_jsruntime.cpp` (98 checks) |
+| postprocessor (共通基盤) | `yt_dlp/postprocessor/common.py` (215行) + `utils/_utils.py` の一部 (hyphenate_date / shell_quote / write_xattr / prepend_extension / cli_configuration_args) | `src/postprocessor.{hpp,cpp}`, `src/infodict.{hpp,cpp}` (JSON Value 型) | `tests/test_postprocessor.cpp` (54 checks) |
+| pp_exec | `yt_dlp/postprocessor/exec.py` (49行) | `src/pp_exec.{hpp,cpp}` | 同上 (ExecPP の parse_cmd / run / フック) |
+| pp_movefiles | `yt_dlp/postprocessor/movefilesafterdownload.py` (53行) | `src/pp_movefiles.{hpp,cpp}` | 同上 (移動・overwrites=false・欠損警告) |
+| pp_xattr | `yt_dlp/postprocessor/xattrpp.py` (79行) | `src/pp_xattr.{hpp,cpp}` | 同上 (実ファイルに setxattr して getxattr で検証) |
+| sponsorblock | `yt_dlp/postprocessor/sponsorblock.py` (105行) | `src/pp_sponsorblock.{hpp,cpp}` | `tests/test_sponsorblock.cpp` (38 checks) |
+| metadataparser | `yt_dlp/postprocessor/metadataparser.py` (128行) | `src/pp_metadataparser.{hpp,cpp}` | `tests/test_metadataparser.cpp` (41 checks) |
+| modify_chapters | `yt_dlp/postprocessor/modify_chapters.py` (336行) + `ffmpeg.py` の純粋部分 (`_quote_for_ffmpeg` / `_concat_spec`) | `src/pp_modify_chapters.{hpp,cpp}` | `tests/test_modify_chapters.cpp` (152 checks) |
+| plugins | `yt_dlp/plugins.py` (247行) | `src/plugins.{hpp,cpp}` | `tests/test_plugins.cpp` (31 checks) |
 
-合計 1,734 checks、全て通過 (2026-12-07)。
+合計 2,050 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -138,7 +147,9 @@ ctest --test-dir build --output-on-failure
     (該当なし)。
   - help の端末幅は `COLUMNS` → ioctl → 80 の順で取得 (Python の
     `shutil.get_terminal_size()` と同等)。
-- 次の候補: `options.py` (2,014行、最後の方)。
+- 次の候補: `postprocessor/embedthumbnail.py` (ffmpeg/mutagen 依存)、
+  コア (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/` /
+  `utils/_utils.py` / `jsinterp.py`)。
 - cache: store/load は JSON テキストを運ぶ (Python は任意オブジェクト)。
   `traverse_obj(data, 'yt-dlp_version')` はトップレベル文字列フィールド
   抽出だけを再実装。`expand_path` は POSIX のみ。store 失敗警告は
@@ -156,3 +167,38 @@ ctest --test-dir build --output-on-failure
   node/deno/bun/qjs は無いので、実プロバイダの試験はテスト内で作る
   シェルスクリプトで行う。JS の eval 実行自体は jsinterp.py (コア)
   の領域で、ここには無い。
+- postprocessor 共通基盤: `PostProcessor` の run は started/finished
+  フック付き (`run_wrapped`)。`_download_json` はリトライするが
+  スリープしない。`report_progress` はコンソールタイトル更新なし
+  (テンプレート評価だけ)。`ExecPP` の unsafe-expansion 検証は
+  `YoutubeDL.prepare_outtmpl(_exec=True)` (コア) 側なので未実装。
+  注入する `PpYdl::prepare_outtmpl` が投げれば同じ挙動になる。
+  `XAttrMetadataPP` は POSIX の `setxattr(2)` のみ (Windows ADS・
+  setfattr/xattr バイナリのフォールバックなし)。Apple キーは
+  darwin 以外では書かない (Python と同じ)。
+  `MoveFilesAfterDownloadPP` は `shutil.move` 相当 (rename、失敗時は
+  copy+remove)。`SponsorBlockPP` は `FFmpegPostProcessor` ではなく
+  `PostProcessor` 直継承 (run は ffmpeg を触らないため)。
+  duration 無し＋segment に videoDuration ありのとき Python は
+  TypeError だがこちらは segment を落とす。
+  `ModifyChaptersPP` も `PostProcessor` 直継承で、ffprobe・
+  force_keyframes・concat は注入式 `FfmpegRunner` 経由。
+  `SUPPORTED_EXTS` は ('srt', 'vtt', 'ass', 'lrc') を定数化。
+- metadataparser: Python `re` を `std::regex` (ECMAScript) へ翻訳
+  (`(?P<name>`→無名キャプチャ＋名前追跡、`(?s)`→`.` を `[\s\S]` に、
+  `(?i)`→icase)。lookbehind / `(?m)` 等はコンパイル時に
+  `invalid_argument`。置換の `\g<name>` / `\N` は手動展開。
+  `field_to_template` の検証は注入式バリデータ (既定は全受理)。
+  `evaluate_outtmpl` 未注入時は最小の `%(field)s` 置換にフォールバック。
+  `to_action` は lookbehind を使わず先頭の非エスケープ `:` で分割。
+  数値フィールドへの REPLACE 警告は型名が常に 'float'
+  (Value が int/float を区別しないため)。
+- plugins: Python の import 機構は無いので、モジュールのロードは
+  注入式 `ModuleLoader` 経由 (ホストが dlopen 等で実装する想定)。
+  ディレクトリ探索・zip (central directory のみ)・モジュール列挙・
+  クラス絞り込み・レジストリ統合は移植済み。`get_user_config_dirs` /
+  `get_system_config_dirs` / `get_executable_path` は options.cpp の
+  既存ポートを再利用。`iter_modules` の zip 内パッケージ
+  (`__init__.py` 付きディレクトリ) は未対応 (ファイル直置きのみ)。
+- embedthumbnail.py は未移植 (ffmpeg 実行＋mutagen/AtomicParsley
+  依存が大きく、コアの FFmpegPostProcessor 待ち)。
