@@ -86,7 +86,7 @@ int main() {
             {"https://mystation.radio.de", "RadioDe"},
             {"https://abc123.webcamera.pl", "Webcamerapl"},
         };
-        CHECK_EQ(all_extractors().size(), 523u);  // 46 group1 + 19 group2 + 30 group3 + 32 group4 + 30 group5 + 31 group6 + 30 group7 + 34 group8 + 19 group9 + 35 group10 + 31 group11 + 38 group12 + 38 group13 + 34 group14 + 34 group15 + 43 group16
+        CHECK_EQ(all_extractors().size(), 587u);  // 46 group1 + 19 group2 + 30 group3 + 32 group4 + 30 group5 + 31 group6 + 30 group7 + 34 group8 + 19 group9 + 35 group10 + 31 group11 + 38 group12 + 38 group13 + 34 group14 + 34 group15 + 43 group16 + 64 group17
         for (const auto& [url, key] : cases) {
             const InfoExtractor* ie = find_extractor(url);
             CHECK(ie != nullptr);

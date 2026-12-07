@@ -1,0 +1,2077 @@
+[XHamster] Extracting URL: https://xhamster.com/videos/femaleagent-shy-beauty-takes-the-bait-1509445
+=== xhamster ===
+{
+ "_format_sort_fields": [
+  "res",
+  "proto:m3u8",
+  "tbr"
+ ],
+ "age_limit": 18,
+ "categories": [
+  "Cat1",
+  "Cat2"
+ ],
+ "comment_count": 42,
+ "description": "XH desc",
+ "dislike_count": 5,
+ "display_id": "femaleagent-shy-beauty-takes-the-bait",
+ "duration": 893,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": 1234567.0,
+   "format_id": "mp4-720p",
+   "height": 720,
+   "http_headers": {
+    "Referer": "https://xhamster.com/videos/femaleagent-shy-beauty-takes-the-bait-1509445"
+   },
+   "url": "https://cdn.example.com/xh-720.mp4"
+  },
+  {
+   "ext": "mp4",
+   "filesize": 500000.0,
+   "format_id": "mp4-360p",
+   "height": 360,
+   "http_headers": {
+    "Referer": "https://xhamster.com/videos/femaleagent-shy-beauty-takes-the-bait-1509445"
+   },
+   "url": "https://cdn.example.com/xh-360.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/xh/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/xh/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/xh/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/xh/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "__needs_testing": true,
+   "ext": "mp4",
+   "filesize": 1234567.0,
+   "format_id": "mp4-720p",
+   "height": 720,
+   "http_headers": {
+    "Referer": "https://xhamster.com/videos/femaleagent-shy-beauty-takes-the-bait-1509445"
+   },
+   "url": "https://xhcdn.example.com/720p/video.mp4"
+  }
+ ],
+ "id": "1509445",
+ "like_count": 100,
+ "thumbnail": "https://cdn.example.com/xh-thumb.jpg",
+ "timestamp": 1350194821,
+ "title": "XH title",
+ "uploader": "XH user",
+ "uploader_id": "xhuser",
+ "uploader_url": "https://xhamster.com/users/xhuser",
+ "view_count": 12345
+}
+[XHamster] Extracting URL: http://xhamster.com/movies/5667973/.html
+=== xhamster_old ===
+{
+ "age_limit": null,
+ "categories": [
+  "Cat1",
+  "Cat2"
+ ],
+ "comment_count": 7,
+ "description": "Old XH desc\n",
+ "dislike_count": 5,
+ "display_id": null,
+ "duration": 330,
+ "formats": [
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/xh-old-720.mp4"
+  },
+  {
+   "format_id": "360p",
+   "height": 360,
+   "url": "https://cdn.example.com/xh-old-360.mp4"
+  },
+  {
+   "url": "https://cdn.example.com/xh-old-file.mp4"
+  }
+ ],
+ "id": "5667973",
+ "like_count": 100,
+ "thumbnail": "https://cdn.example.com/xh-old-thumb.jpg",
+ "title": "Old XH title",
+ "upload_date": "20210304",
+ "uploader": "OldUser",
+ "uploader_id": "olduser",
+ "view_count": 12345
+}
+[XHamsterEmbed] Extracting URL: http://xhamster.com/xembed.php?video=3328539
+=== xhamster_embed ===
+{
+ "_type": "url",
+ "ie_key": "XHamster",
+ "url": "https://xhamster.com/videos/test-video-3328539"
+}
+[XHamsterUser] Extracting URL: https://xhamster.com/users/testuser/videos
+=== xhamster_user ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "XHamster",
+   "url": "https://xhamster.com/videos/vid-one-111"
+  },
+  {
+   "_type": "url",
+   "ie_key": "XHamster",
+   "url": "https://xhamster.com/videos/vid-two-222"
+  },
+  {
+   "_type": "url",
+   "ie_key": "XHamster",
+   "url": "https://xhamster.com/videos/vid-three-333"
+  }
+ ],
+ "id": "testuser"
+}
+[youku] Extracting URL: http://v.youku.com/v_show/id_XOTUxMzg4NDMy.html
+=== youku ===
+{
+ "duration": 702.08,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": 12345678,
+   "format_id": "h3",
+   "height": 720,
+   "protocol": "m3u8_native",
+   "url": "https://cdn.example.com/youku-720.m3u8",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "filesize": 5000000,
+   "format_id": "h4",
+   "height": 360,
+   "protocol": "m3u8_native",
+   "url": "https://cdn.example.com/youku-360.m3u8",
+   "width": 640
+  }
+ ],
+ "id": "XOTUxMzg4NDMy",
+ "tags": [
+  "t1",
+  "t2"
+ ],
+ "thumbnail": "https://cdn.example.com/youku.jpg",
+ "title": "Youku title",
+ "uploader": "Youku user",
+ "uploader_id": "38465621",
+ "uploader_url": "https://www.youku.com/profile/index/?uid=UMTUzODYyNDg0"
+}
+[youku:show] Extracting URL: http://list.youku.com/show/id_zc7c670be07ff11e48b3f.html
+=== youku_show ===
+{
+ "_type": "playlist",
+ "description": "Show description here",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Youku",
+   "url": "http://v.youku.com/v_show/id_X111.html"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youku",
+   "url": "http://v.youku.com/v_show/id_X222.html"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youku",
+   "url": "http://v.youku.com/v_show/id_X333.html"
+  }
+ ],
+ "id": "zc7c670be07ff11e48b3f",
+ "title": "Show title"
+}
+[zan] Extracting URL: https://www.zan-live.com/en/live/play/1797/663
+=== zan ===
+{
+ "alt_title": "Zan OG title",
+ "description": "Zan event description",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zan/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zan-360.m3u8",
+   "width": 640
+  },
+  {
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zan/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zan-720.m3u8",
+   "width": 1280
+  }
+ ],
+ "id": "663",
+ "is_live": false,
+ "release_timestamp": 1645974000,
+ "thumbnail": "https://cdn.example.com/zan-thumb.jpg",
+ "title": "Zan detail title"
+}
+[zan] Extracting URL: https://www.zan-live.com/en/live/play/1797/664
+=== zan_multiangle ===
+{
+ "alt_title": "Zan OG title",
+ "description": "Zan event description",
+ "formats": [
+  {
+   "downloader_options": {
+    "ffmpeg_args_out": [
+     "-vf",
+     "crop=trunc((iw*1/2-11.25)/2)*2:trunc((ih*1/2-20)/2)*2:trunc(iw*0/2+5.625):trunc(ih*0/2+10)",
+     "-c:v",
+     "libx264",
+     "-c:a",
+     "copy"
+    ]
+   },
+   "ext": "mp4",
+   "format_id": "800-angle1",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 160,
+   "manifest_url": "https://cdn.example.com/zan/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8",
+   "quality": null,
+   "source_preference": -1,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zan-360.m3u8",
+   "width": 640
+  },
+  {
+   "downloader_options": {
+    "ffmpeg_args_out": [
+     "-vf",
+     "crop=trunc((iw*1/2-11.25)/2)*2:trunc((ih*1/2-20)/2)*2:trunc(iw*1/2+5.625):trunc(ih*0/2+10)",
+     "-c:v",
+     "libx264",
+     "-c:a",
+     "copy"
+    ]
+   },
+   "ext": "mp4",
+   "format_id": "800-angle2",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 160,
+   "manifest_url": "https://cdn.example.com/zan/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8",
+   "quality": null,
+   "source_preference": -2,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zan-360.m3u8",
+   "width": 640
+  },
+  {
+   "downloader_options": {
+    "ffmpeg_args_out": [
+     "-vf",
+     "crop=trunc((iw*1/2-11.25)/2)*2:trunc((ih*1/2-20)/2)*2:trunc(iw*0/2+5.625):trunc(ih*0/2+10)",
+     "-c:v",
+     "libx264",
+     "-c:a",
+     "copy"
+    ]
+   },
+   "ext": "mp4",
+   "format_id": "2500-angle1",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 340,
+   "manifest_url": "https://cdn.example.com/zan/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8",
+   "quality": null,
+   "source_preference": -1,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zan-720.m3u8",
+   "width": 1280
+  },
+  {
+   "downloader_options": {
+    "ffmpeg_args_out": [
+     "-vf",
+     "crop=trunc((iw*1/2-11.25)/2)*2:trunc((ih*1/2-20)/2)*2:trunc(iw*1/2+5.625):trunc(ih*0/2+10)",
+     "-c:v",
+     "libx264",
+     "-c:a",
+     "copy"
+    ]
+   },
+   "ext": "mp4",
+   "format_id": "2500-angle2",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 340,
+   "manifest_url": "https://cdn.example.com/zan/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8",
+   "quality": null,
+   "source_preference": -2,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zan-720.m3u8",
+   "width": 1280
+  }
+ ],
+ "id": "664",
+ "is_live": false,
+ "release_timestamp": 1645974000,
+ "thumbnail": "https://cdn.example.com/zan-thumb.jpg",
+ "title": "Zan detail title"
+}
+[yandexmusic:track] Extracting URL: http://music.yandex.ru/album/540508/track/4878838
+=== yandexmusic_track ===
+{
+ "abr": 192,
+ "acodec": "mp3",
+ "album": "Album title",
+ "album_artist": "Album Artist",
+ "artist": "Track Artist",
+ "disc_number": 1,
+ "duration": 193.04,
+ "ext": "mp3",
+ "filesize": 1234567,
+ "genre": "pop",
+ "id": "4878838",
+ "release_year": 2009,
+ "thumbnail": "http://avatars.yandex.net/get-music-content/123/abcorig",
+ "title": "Track Artist - Track title",
+ "track": "Track title",
+ "track_number": 3,
+ "url": "http://storage.mds.yandex.net/get-mp3/8a63a007def3da9d1b92dfe5e8d52c96/ts123/get-mp3/abc/def.mp3?track-id=4878838"
+}
+[yandexmusic:album] Extracting URL: http://music.yandex.ru/album/540508
+=== yandexmusic_album ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": 1,
+   "ie_key": "YandexMusicTrack",
+   "url": "http://music.yandex.ru/album/540508/track/1"
+  },
+  {
+   "_type": "url",
+   "id": 2,
+   "ie_key": "YandexMusicTrack",
+   "url": "http://music.yandex.ru/album/540508/track/2"
+  }
+ ],
+ "id": "540508",
+ "title": "Album Artist - Album title (2009)"
+}
+[yandexmusic:playlist] Extracting URL: http://music.yandex.ru/users/music.partners/playlists/1245
+=== yandexmusic_playlist ===
+{
+ "_type": "playlist",
+ "description": "PL desc",
+ "entries": [
+  {
+   "_type": "url",
+   "id": 1,
+   "ie_key": "YandexMusicTrack",
+   "url": "http://music.yandex.ru/album/540508/track/1"
+  },
+  {
+   "_type": "url",
+   "id": 2,
+   "ie_key": "YandexMusicTrack",
+   "url": "http://music.yandex.ru/album/540508/track/2"
+  },
+  {
+   "_type": "url",
+   "id": 3,
+   "ie_key": "YandexMusicTrack",
+   "url": "http://music.yandex.ru/album/540508/track/3"
+  }
+ ],
+ "id": "1245",
+ "title": "PL title"
+}
+[yandexmusic:artist:tracks] Extracting URL: https://music.yandex.ru/artist/617526/tracks
+=== yandexmusic_artist_tracks ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": 10,
+   "ie_key": "YandexMusicTrack",
+   "url": "http://music.yandex.ru/album/540508/track/10"
+  },
+  {
+   "_type": "url",
+   "id": 11,
+   "ie_key": "YandexMusicTrack",
+   "url": "http://music.yandex.ru/album/540508/track/11"
+  }
+ ],
+ "id": "617526",
+ "title": "Artist Name - Треки"
+}
+[yandexmusic:artist:albums] Extracting URL: https://music.yandex.ru/artist/617526/albums
+=== yandexmusic_artist_albums ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": 540508,
+   "ie_key": "YandexMusicAlbum",
+   "url": "http://music.yandex.ru/album/540508"
+  },
+  {
+   "_type": "url",
+   "id": 540509,
+   "ie_key": "YandexMusicAlbum",
+   "url": "http://music.yandex.ru/album/540509"
+  }
+ ],
+ "id": "617526",
+ "title": "Artist Name - Альбомы"
+}
+[yahoo:search] Extracting URL: yvsearch2:test query
+=== yahoo_search ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://news.yahoo.com/video/a-104538833.html"
+  },
+  {
+   "_type": "url",
+   "url": "https://news.yahoo.com/video/b-104538834.html"
+  }
+ ],
+ "id": "test query",
+ "title": "test query"
+}
+[zdf] Extracting URL: https://www.zdf.de/video/dokus/ein-tag-im-juli---ahrtalflut-2021-movie-100/terra-x-history-ein-tag-im-juli-ahrtalflut-2021-100
+=== zdf ===
+{
+ "__x_forwarded_for_ip": "53.233.247.69",
+ "_old_archive_ids": [
+  "zdf 260519_2015_sendung_his"
+ ],
+ "chapters": [
+  {
+   "start_time": 60.0,
+   "title": "Middle"
+  }
+ ],
+ "description": "ZDF desc",
+ "duration": 5304.0,
+ "episode_number": 5,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "filesize": 12345678,
+   "format_id": "http-h264_aac_mp4_http_na_na",
+   "format_note": "main",
+   "height": 720,
+   "language": "deu",
+   "language_preference": 10,
+   "preference": -1,
+   "tbr": null,
+   "url": "https://cdn.example.com/zdf-720.mp4",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "filesize": null,
+   "format_id": "http-h264_aac_mp4_http_na_na",
+   "format_note": "ad",
+   "height": 720,
+   "language": "deu",
+   "language_preference": -10,
+   "preference": -1,
+   "tbr": null,
+   "url": "https://cdn.example.com/zdf-720-ad.mp4",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "format_note": "main",
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "deu",
+   "language_preference": 10,
+   "manifest_url": "https://cdn.example.com/zdf/index.m3u8",
+   "preference": -1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zdf/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "format_note": "main",
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "deu",
+   "language_preference": 10,
+   "manifest_url": "https://cdn.example.com/zdf/index.m3u8",
+   "preference": -1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zdf/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "terra-x-history-ein-tag-im-juli-ahrtalflut-2021-100",
+ "is_live": false,
+ "season_number": 2023,
+ "series": "ZDF series",
+ "series_id": "series-100",
+ "subtitles": {
+  "deu": [
+   {
+    "url": "https://cdn.example.com/zdf-de.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "height": 1350,
+   "id": "2400x1350",
+   "preference": 0,
+   "url": "https://www.zdf.de/assets/img~2400x1350?cb=1",
+   "width": 2400
+  },
+  {
+   "id": "original",
+   "preference": 1,
+   "url": "https://www.zdf.de/assets/img~original?cb=1"
+  }
+ ],
+ "timestamp": 1779148800,
+ "title": "ZDF title"
+}
+[zdf] Extracting URL: https://www.zdfheute.de/video/heute-journal/wildberger-ki-einsatz-rede-texte-100.html
+=== zdf_fallback ===
+{
+ "__x_forwarded_for_ip": "53.238.208.100",
+ "_old_archive_ids": [
+  "zdf 260519_2015_sendung_his"
+ ],
+ "description": "FB desc",
+ "duration": 5304.0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "filesize": 12345678,
+   "format_id": "http-h264_aac_mp4_http_na_na",
+   "format_note": "main",
+   "height": 720,
+   "language": "deu",
+   "language_preference": 10,
+   "preference": -1,
+   "tbr": null,
+   "url": "https://cdn.example.com/zdf-720.mp4",
+   "vcodec": "avc1.64001f",
+   "width": null
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "filesize": null,
+   "format_id": "http-h264_aac_mp4_http_na_na",
+   "format_note": "ad",
+   "height": 720,
+   "language": "deu",
+   "language_preference": -10,
+   "preference": -1,
+   "tbr": null,
+   "url": "https://cdn.example.com/zdf-720-ad.mp4",
+   "vcodec": "avc1.64001f",
+   "width": null
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "format_note": "main",
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "deu",
+   "language_preference": 10,
+   "manifest_url": "https://cdn.example.com/zdf/index.m3u8",
+   "preference": -1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zdf/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "format_note": "main",
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "deu",
+   "language_preference": 10,
+   "manifest_url": "https://cdn.example.com/zdf/index.m3u8",
+   "preference": -1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zdf/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "wildberger-ki-einsatz-rede-texte-100",
+ "subtitles": {
+  "deu": [
+   {
+    "url": "https://cdn.example.com/zdf-de.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "height": 1350,
+   "id": "2400x1350",
+   "url": "https://cdn.example.com/fb.jpg",
+   "width": 2400
+  }
+ ],
+ "timestamp": 1781308800,
+ "title": "FB title"
+}
+[zdf:channel] Extracting URL: https://www.zdf.de/sport/das-aktuelle-sportstudio-220
+[zdf:channel] Downloading playlist das-aktuelle-sportstudio-220 - add --no-playlist to download just the video vid-x
+=== zdf_channel ===
+{
+ "__x_forwarded_for_ip": "53.222.54.118",
+ "_type": "playlist",
+ "description": "Channel desc",
+ "entries": [
+  {
+   "_type": "url",
+   "description": "Ep desc",
+   "episode_number": 1,
+   "id": "ep1",
+   "ie_key": "ZDF",
+   "season_number": 2026,
+   "timestamp": 1779148800,
+   "title": "Ep 1",
+   "url": "https://www.zdf.de/video/dokus/ep1"
+  }
+ ],
+ "id": "das-aktuelle-sportstudio-220",
+ "title": "Channel title"
+}
+[zingmp3] Extracting URL: https://mp3.zing.vn/bai-hat/Xa-Mai-Xa-Bao-Thy/ZWZB9WAB.html
+=== zingmp3 ===
+{
+ "__x_forwarded_for_ip": "14.161.91.211",
+ "album": "Album name",
+ "album_artist": "Artist One",
+ "artist": "Artist One",
+ "duration": 255,
+ "formats": [
+  {
+   "ext": "mp3",
+   "format_id": "128",
+   "tbr": 128,
+   "url": "https://cdn.example.com/zing-128.mp3",
+   "vcodec": "none"
+  },
+  {
+   "ext": "mp3",
+   "format_id": "320",
+   "tbr": 320,
+   "url": "https://cdn.example.com/zing-320.mp3",
+   "vcodec": "none"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zing/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zing/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zing/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zing/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "ZWZB9WAB",
+ "subtitles": {
+  "origin": [
+   {
+    "url": "https://cdn.example.com/zing.lrc"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/zing.jpg",
+ "title": "Song title",
+ "track": "Song title"
+}
+[zingmp3] Extracting URL: https://zingmp3.vn/video-clip/Suong-Hoa-Dua-Loi-K-ICM-RYO/ZO8ZF7C7.html
+=== zingmp3_video ===
+{
+ "__x_forwarded_for_ip": "14.163.233.54",
+ "album": "Video album",
+ "album_artist": "K-ICM, RYO",
+ "artist": "K-ICM, RYO",
+ "duration": 207,
+ "formats": [
+  {
+   "format_id": "mp4-720",
+   "height": 720,
+   "url": "https://cdn.example.com/zing-v-720.mp4"
+  },
+  {
+   "format_id": "mp4-1080",
+   "height": 1080,
+   "url": "https://cdn.example.com/zing-v-1080.mp4"
+  }
+ ],
+ "id": "ZO8ZF7C7",
+ "subtitles": {
+  "origin": [
+   {
+    "url": "https://cdn.example.com/zing.lrc"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/zing-v.jpg",
+ "title": "Video title",
+ "track": "Video title"
+}
+[zingmp3:album] Extracting URL: https://zingmp3.vn/album/Ca-Phe-Quan-Quen-Hoang-Dung-My-Anh-Da-LAB-Thinh-Suy/ZOC7WUZC.html
+=== zingmp3_album ===
+{
+ "__x_forwarded_for_ip": "14.182.131.103",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/Song-One/ZWZB9WAB.html"
+  },
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/Song-Two/ZWZB9WAC.html"
+  }
+ ],
+ "id": "ZOC7WUZC",
+ "title": "Album title"
+}
+[zingmp3:chart-home] Extracting URL: https://zingmp3.vn/zing-chart
+=== zingmp3_chart ===
+{
+ "__x_forwarded_for_ip": "14.176.161.74",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/A/ZWZB9WAB.html"
+  },
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/B/ZWZB9WAC.html"
+  }
+ ],
+ "id": "zing-chart"
+}
+[zingmp3:chart-home] Extracting URL: https://zingmp3.vn/top100
+=== zingmp3_top100 ===
+{
+ "__x_forwarded_for_ip": "14.187.145.29",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/A/ZWZB9WAB.html"
+  },
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/B/ZWZB9WAC.html"
+  }
+ ],
+ "id": "top100"
+}
+[zingmp3:chart-home] Extracting URL: https://zingmp3.vn/moi-phat-hanh
+=== zingmp3_new ===
+{
+ "__x_forwarded_for_ip": "14.182.59.86",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/A/ZWZB9WAB.html"
+  }
+ ],
+ "id": "moi-phat-hanh"
+}
+[zingmp3:week-chart] Extracting URL: https://zingmp3.vn/zing-chart-tuan/Bai-hat-Viet-Nam/IWZ9Z08I.html
+=== zingmp3_week ===
+{
+ "__x_forwarded_for_ip": "14.186.153.56",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/A/ZWZB9WAB.html"
+  },
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/B/ZWZB9WAC.html"
+  }
+ ],
+ "id": "IWZ9Z08I",
+ "title": "zing-chart-vn"
+}
+[zingmp3:chart-music-video] Extracting URL: https://zingmp3.vn/the-loai-video/Viet-Nam/IWZ9Z08I.html
+=== zingmp3_chart_mv ===
+{
+ "__x_forwarded_for_ip": "14.177.205.210",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/video-clip/A/ZO8ZF7C7.html"
+  },
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/video-clip/B/ZO8ZF7C8.html"
+  }
+ ],
+ "id": "IWZ9Z08I",
+ "title": "the-loai-video_Viet-Nam"
+}
+[zingmp3:user] Extracting URL: https://zingmp3.vn/Mr-Siro/bai-hat
+=== zingmp3_user_songs ===
+{
+ "__x_forwarded_for_ip": "14.179.235.18",
+ "_type": "playlist",
+ "description": "Bio here",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/A/ZWZB9WAB.html"
+  }
+ ],
+ "id": "IWZ98609",
+ "title": "Mr. Siro - bai-hat"
+}
+[zingmp3:user] Extracting URL: https://zingmp3.vn/Mr-Siro/album
+=== zingmp3_user_album ===
+{
+ "__x_forwarded_for_ip": "14.170.123.66",
+ "_type": "playlist",
+ "description": "Bio here",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/album/A/ZWZAEZZD.html"
+  }
+ ],
+ "id": "IWZ98609",
+ "title": "Mr. Siro - album"
+}
+[zingmp3:user] Extracting URL: https://zingmp3.vn/new-release/song
+=== zingmp3_new_release ===
+{
+ "__x_forwarded_for_ip": "14.169.197.129",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/A/ZWZB9WAB.html"
+  },
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/B/ZWZB9WAC.html"
+  }
+ ],
+ "id": "new-release-song"
+}
+[zingmp3:hub] Extracting URL: https://zingmp3.vn/hub/Nhac-Moi/IWZ9Z0CA.html
+=== zingmp3_hub ===
+{
+ "__x_forwarded_for_ip": "14.160.99.2",
+ "_type": "playlist",
+ "description": "Hub desc",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/A/ZWZB9WAB.html"
+  },
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/bai-hat/B/ZWZB9WAC.html"
+  }
+ ],
+ "id": "IWZ9Z0CA",
+ "title": "Hub title"
+}
+[zingmp3:liveradio] Extracting URL: https://zingmp3.vn/liveradio/IWZ979UB.html
+=== zingmp3_radio ===
+{
+ "__x_forwarded_for_ip": "14.161.65.146",
+ "description": "Radio desc",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zing-radio/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zing-radio/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zing-radio/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zing-radio/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "IWZ979UB",
+ "is_live": true,
+ "like_count": 56,
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/radio.jpg",
+ "title": "Radio title",
+ "view_count": 1234
+}
+[zingmp3:podcast-episode] Extracting URL: https://zingmp3.vn/pgr/Nhac-Moi-Moi-Ngay/68Z9W66B.html
+=== zingmp3_podcast ===
+{
+ "__x_forwarded_for_ip": "14.166.95.106",
+ "_type": "playlist",
+ "description": "Podcast desc",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/eps/Ep-One/ZZD9ACWI.html"
+  }
+ ],
+ "id": "68Z9W66B",
+ "title": "Podcast title"
+}
+[zingmp3:podcast] Extracting URL: https://zingmp3.vn/cgr
+=== zingmp3_podcast_cgr ===
+{
+ "__x_forwarded_for_ip": "14.188.226.82",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/pgr/Pod-One/68Z9W66B.html"
+  },
+  {
+   "_type": "url",
+   "url": "https://zingmp3.vn/pgr/Pod-Two/68Z9W66C.html"
+  }
+ ],
+ "id": "cgr"
+}
+[Zattoo] Extracting URL: https://zattoo.com/program/zdf/250170418
+=== zattoo ===
+{
+ "categories": [
+  "cat1"
+ ],
+ "creator": "ZDF HD",
+ "description": "Program desc",
+ "episode": "Episode title",
+ "episode_number": 1655,
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "250170418",
+ "release_year": 2022,
+ "season_number": null,
+ "subtitles": {},
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnail": "https://cdn.example.com/zattoo.jpg",
+ "title": "Program title"
+}
+[ZattooLive] Extracting URL: https://zattoo.com/live/srf1
+=== zattoo_live ===
+{
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "srf1",
+ "is_live": true,
+ "subtitles": {},
+ "title": "srf1"
+}
+[ZattooRecordings] Extracting URL: https://zattoo.com/recordings?recording=193615508
+=== zattoo_recordings ===
+{
+ "categories": [
+  "cat1"
+ ],
+ "creator": "ZDF HD",
+ "description": "Program desc",
+ "episode": "Episode title",
+ "episode_number": 1655,
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "250170418",
+ "release_year": 2022,
+ "season_number": null,
+ "subtitles": {},
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnail": "https://cdn.example.com/zattoo.jpg",
+ "title": "Program title"
+}
+[ZattooMovies] Extracting URL: https://zattoo.com/vod/movies/7521
+=== zattoo_movies ===
+{
+ "categories": [
+  "cat"
+ ],
+ "description": "Movie desc",
+ "duration": 5400,
+ "episode_number": null,
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "7521",
+ "release_year": 2021,
+ "season_number": null,
+ "subtitles": {},
+ "title": "Movie title"
+}
+[NetPlusTV] Extracting URL: https://netplus.tv/program/daserste/210177916
+=== netplus_video ===
+{
+ "categories": [
+  "cat1"
+ ],
+ "creator": "ZDF HD",
+ "description": "Program desc",
+ "episode": "Episode title",
+ "episode_number": 1655,
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-5000-A-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/zattoo/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "quality": 1,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zattoo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls7-3000-B-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zattoo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zattoo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "210177916",
+ "release_year": 2022,
+ "season_number": null,
+ "subtitles": {},
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnail": "https://cdn.example.com/zattoo.jpg",
+ "title": "Program title"
+}
