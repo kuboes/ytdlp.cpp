@@ -1,0 +1,2603 @@
+[Bet] Extracting URL: https://www.bet.com/video-clips/w9mk7v
+=== bet ===
+{
+ "channel": "BET",
+ "description": "Bet clip description",
+ "display_id": "w9mk7v",
+ "duration": 30.08,
+ "episode_number": 0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "3022d121-d191-43fd-b5fb-b2c26f335497",
+ "release_timestamp": 1755129600,
+ "season_number": 0,
+ "series": "Tyler Perry's Sistas",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.example.com/bet-thumb.jpg"
+  }
+ ],
+ "timestamp": 1755216000,
+ "title": "New Normal"
+}
+[mtv] Extracting URL: https://www.mtv.com/video-clips/syolsj
+=== mtv ===
+{
+ "channel": "BET",
+ "description": "Bet clip description",
+ "display_id": "syolsj",
+ "duration": 30.08,
+ "episode_number": 0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "3022d121-d191-43fd-b5fb-b2c26f335497",
+ "release_timestamp": 1755129600,
+ "season_number": 0,
+ "series": "Tyler Perry's Sistas",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.example.com/bet-thumb.jpg"
+  }
+ ],
+ "timestamp": 1755216000,
+ "title": "New Normal"
+}
+[Box] Extracting URL: https://mlssoccer.app.box.com/s/0evd2o3e08l60lr4ygukepvnkord1o1x/file/510727257538
+=== box_fileid ===
+{
+ "description": "Box file desc",
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "extra_param_to_segment_url": "access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F0evd2o3e08l60lr4ygukepvnkord1o1x",
+   "filesize": null,
+   "format_id": "v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/manifest.mpd?access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F0evd2o3e08l60lr4ygukepvnkord1o1x",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/manifest.mpd?access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F0evd2o3e08l60lr4ygukepvnkord1o1x",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "extra_param_to_segment_url": "access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F0evd2o3e08l60lr4ygukepvnkord1o1x",
+   "filesize": null,
+   "format_id": "v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/manifest.mpd?access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F0evd2o3e08l60lr4ygukepvnkord1o1x",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/manifest.mpd?access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F0evd2o3e08l60lr4ygukepvnkord1o1x",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "510727257538",
+ "timestamp": 1566295200,
+ "title": "Garber   St. Louis will be 28th MLS team  +scarving.mp4",
+ "uploader": "",
+ "uploader_id": "235196876"
+}
+[Box] Extracting URL: https://utexas.app.box.com/s/2x6vanv85fdl8j2eqlcxmv0gp1wvps6e
+=== box_shared ===
+{
+ "description": "Box file desc",
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "extra_param_to_segment_url": "access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F2x6vanv85fdl8j2eqlcxmv0gp1wvps6e",
+   "filesize": null,
+   "format_id": "v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/manifest.mpd?access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F2x6vanv85fdl8j2eqlcxmv0gp1wvps6e",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/manifest.mpd?access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F2x6vanv85fdl8j2eqlcxmv0gp1wvps6e",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "extra_param_to_segment_url": "access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F2x6vanv85fdl8j2eqlcxmv0gp1wvps6e",
+   "filesize": null,
+   "format_id": "v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/manifest.mpd?access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F2x6vanv85fdl8j2eqlcxmv0gp1wvps6e",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://dl.boxcloud.com/api/2.0/internal_files/510727257538/content/manifest.mpd?access_token=boxtoken1&shared_link=https%3A%2F%2Fapp.box.com%2Fs%2F2x6vanv85fdl8j2eqlcxmv0gp1wvps6e",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "510727257538",
+ "timestamp": 1566295200,
+ "title": "Garber   St. Louis will be 28th MLS team  +scarving.mp4",
+ "uploader": "",
+ "uploader_id": "235196876"
+}
+[BrainPOP] Extracting URL: https://www.brainpop.com/health/conflictresolution/martinlutherkingjr/movie?ref=null
+=== brainpop ===
+{
+ "description": "BrainPOP topic synopsis",
+ "display_id": "martinlutherkingjr",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "high_v2-hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "en",
+   "language_preference": 10,
+   "manifest_url": "https://hls.brainpop.com/health/conflictresolution/martinlutherkingjr/high.m3u8?tok123",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -1,
+   "tbr": 800.0,
+   "url": "https://hls.brainpop.com/health/conflictresolution/martinlutherkingjr/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "high_v2-hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "en",
+   "language_preference": 10,
+   "manifest_url": "https://hls.brainpop.com/health/conflictresolution/martinlutherkingjr/high.m3u8?tok123",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -1,
+   "tbr": 2500.0,
+   "url": "https://hls.brainpop.com/health/conflictresolution/martinlutherkingjr/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "high_v2",
+   "language": "en",
+   "language_preference": 10,
+   "quality": -1,
+   "url": "https://svideos.brainpop.com/health/conflictresolution/martinlutherkingjr/high?tok123"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "low_v2-hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "en",
+   "language_preference": 10,
+   "manifest_url": "https://hls.brainpop.com/health/conflictresolution/martinlutherkingjr/low.m3u8?tok123",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -2,
+   "tbr": 800.0,
+   "url": "https://hls.brainpop.com/health/conflictresolution/martinlutherkingjr/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "low_v2-hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "en",
+   "language_preference": 10,
+   "manifest_url": "https://hls.brainpop.com/health/conflictresolution/martinlutherkingjr/low.m3u8?tok123",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -2,
+   "tbr": 2500.0,
+   "url": "https://hls.brainpop.com/health/conflictresolution/martinlutherkingjr/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "low_v2",
+   "language": "en",
+   "language_preference": 10,
+   "quality": -2,
+   "url": "https://svideos.brainpop.com/health/conflictresolution/martinlutherkingjr/low?tok123"
+  }
+ ],
+ "id": "1f3259fa457292b4",
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.brainpop.com/subs/en.vtt"
+   }
+  ]
+ },
+ "title": "Martin Luther King, Jr."
+}
+[BrainPOPJr] Extracting URL: https://jr.brainpop.com/health/feelingsandsel/emotions/
+=== brainpop_jr ===
+{
+ "alt_title": "Feelings",
+ "description": "Jr synopsis",
+ "display_id": "emotions",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "high-hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://hls-jr.brainpop.com/health/feelingsandsel/emotions/high.m3u8?jrtok99",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -1,
+   "tbr": 800.0,
+   "url": "https://hls-jr.brainpop.com/health/feelingsandsel/emotions/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "high-hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://hls-jr.brainpop.com/health/feelingsandsel/emotions/high.m3u8?jrtok99",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -1,
+   "tbr": 2500.0,
+   "url": "https://hls-jr.brainpop.com/health/feelingsandsel/emotions/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "high",
+   "quality": -1,
+   "url": "https://svideos-jr.brainpop.com/health/feelingsandsel/emotions/high?jrtok99"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "low-hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://hls-jr.brainpop.com/health/feelingsandsel/emotions/low.m3u8?jrtok99",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -2,
+   "tbr": 800.0,
+   "url": "https://hls-jr.brainpop.com/health/feelingsandsel/emotions/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "low-hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://hls-jr.brainpop.com/health/feelingsandsel/emotions/low.m3u8?jrtok99",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -2,
+   "tbr": 2500.0,
+   "url": "https://hls-jr.brainpop.com/health/feelingsandsel/emotions/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "low",
+   "quality": -2,
+   "url": "https://svideos-jr.brainpop.com/health/feelingsandsel/emotions/low?jrtok99"
+  }
+ ],
+ "id": "347",
+ "title": "Emotions"
+}
+[abc.net.au] Extracting URL: https://www.abc.net.au/news/2015-10-23/nab-lifts-interest-rates-following-westpac-and-cba/6880080
+=== abc_audio ===
+{
+ "description": "ABC audio description",
+ "formats": [
+  {
+   "filesize": null,
+   "format_id": null,
+   "height": null,
+   "tbr": null,
+   "url": "https://abcmedia.example.com/audio.mp3",
+   "vcodec": "none",
+   "width": null
+  }
+ ],
+ "id": "6880080",
+ "thumbnail": "https://live-production.example.com/thumb.jpg",
+ "title": "NAB lifts interest rates, following Westpac and CBA - ABC listen"
+}
+[abc.net.au] Extracting URL: https://www.abc.net.au/btn/classroom/wwi-centenary/10527914
+=== abc_sources ===
+{
+ "description": "ABC video description",
+ "formats": [
+  {
+   "filesize": 123456,
+   "format_id": null,
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://abcmedia.example.com/v_720.mp4",
+   "vcodec": null,
+   "width": 1280
+  }
+ ],
+ "id": "10527914",
+ "thumbnail": "https://live-production.example.com/thumb2.jpg",
+ "title": "WWI Centenary - Behind The News"
+}
+[abc.net.au] Extracting URL: https://www.abc.net.au/btn/newsbreak/btn-newsbreak-20200814/12560476
+=== abc_youtube ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "http://www.youtube.com/watch?v=tDL8Ld4dK_8"
+  }
+ ]
+}
+[abc.net.au:iview] Extracting URL: https://iview.abc.net.au/show/utopia/series/1/video/CO1211V001S00
+=== abc_iview ===
+{
+ "__x_forwarded_for_ip": "1.135.230.224",
+ "description": "Utopia episode desc",
+ "duration": 1800,
+ "episode": "Wood For The Trees",
+ "episode_id": "CO1211V001S00",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/iview/1080.m3u8?hdnea=hdnea-token-xyz",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/iview/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/iview/1080.m3u8?hdnea=hdnea-token-xyz",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/iview/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "CO1211V001S00",
+ "is_live": false,
+ "season_number": 1,
+ "series": "Utopia",
+ "series_id": "CO1211V",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/iview/cap.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.iview.abc.net.au/thumbs/i/co/CO1211V001S00_5ad8353f4df09_1280.jpg",
+ "timestamp": 1690365600,
+ "title": "Series 1 Ep 1 Wood For The Trees",
+ "uploader_id": "abc1"
+}
+[abc.net.au:iview:showseries] Extracting URL: https://iview.abc.net.au/show/upper-middle-bogan
+[abc.net.au:iview:showseries] Downloading playlist upper-middle-bogan - add --no-playlist to download just the highlight video
+=== abc_showseries ===
+{
+ "__x_forwarded_for_ip": "1.137.178.69",
+ "_type": "playlist",
+ "description": "Umb series desc",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "ABCIView",
+   "url": "https://iview.abc.net.au/show/upper-middle-bogan/series/1/video/CO1108V001S00"
+  },
+  {
+   "_type": "url",
+   "ie_key": "ABCIView",
+   "url": "https://iview.abc.net.au/show/upper-middle-bogan/series/1/video/CO1108V002S00"
+  }
+ ],
+ "id": "124870-1",
+ "season": "Series 1",
+ "series": "Upper Middle Bogan",
+ "thumbnail": {
+  "images": [
+   {
+    "name": "seriesThumbnail",
+    "url": "https://cdn.example.com/umb.jpg"
+   }
+  ]
+ },
+ "title": "Series 1"
+}
+[ADN] Extracting URL: https://animationdigitalnetwork.com/video/558-fruits-basket/9841-episode-1-a-ce-soir
+=== adn ===
+{
+ "average_rating": 4.5,
+ "comment_count": 12,
+ "description": "ADN summary",
+ "duration": 1436,
+ "episode": "A ce soir !",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "vf-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "fr",
+   "manifest_url": "https://cdn.example.com/adn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/adn/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "vf-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "fr",
+   "manifest_url": "https://cdn.example.com/adn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/adn/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "vf-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "fr",
+   "manifest_url": "https://cdn.example.com/adn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/adn/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "vf-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "fr",
+   "manifest_url": "https://cdn.example.com/adn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/adn/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "vostfr-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/adn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/adn/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "vostfr-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/adn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/adn/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "9841",
+ "release_date": "20190405",
+ "season_number": 1,
+ "series": "Fruits Basket",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/adn-video.jpg",
+ "title": "Fruits Basket - Episode 1"
+}
+[ADNSeason] Extracting URL: https://animationdigitalnetwork.com/video/911-tokyo-mew-mew-new
+=== adn_season ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "101",
+   "ie_key": "ADN",
+   "url": "https://animationdigitalnetwork.com/video/911/101"
+  },
+  {
+   "_type": "url",
+   "id": "102",
+   "ie_key": "ADN",
+   "url": "https://animationdigitalnetwork.com/video/911/102"
+  }
+ ],
+ "id": "911",
+ "title": "Tokyo Mew Mew New"
+}
+[Clyp] Extracting URL: https://clyp.it/iynkjk4b
+=== clyp ===
+{
+ "description": "#Research",
+ "duration": 51.278,
+ "formats": [
+  {
+   "acodec": "ogg",
+   "format_id": "Ogg",
+   "url": "https://clyp.it/ogg/iynkjk4b.ogg",
+   "vcodec": "none"
+  },
+  {
+   "acodec": "mp3",
+   "format_id": "Mp3",
+   "url": "https://clyp.it/mp3/iynkjk4b.mp3",
+   "vcodec": "none"
+  },
+  {
+   "acodec": "ogg",
+   "format_id": "SecureOgg",
+   "url": "https://clyp.it/secure-ogg/iynkjk4b.ogg",
+   "vcodec": "none"
+  },
+  {
+   "acodec": "wav",
+   "format_id": "wavStreamUrl",
+   "url": "https://clyp.it/wav/iynkjk4b.wav",
+   "vcodec": "none"
+  }
+ ],
+ "id": "iynkjk4b",
+ "timestamp": 1435508781,
+ "title": "research"
+}
+[BuzzFeed] Extracting URL: http://www.buzzfeed.com/abagg/this-angry-ram-destroys-a-punching-bag-like-a-boss?utm_term=4ldqpia
+=== buzzfeed ===
+{
+ "_type": "playlist",
+ "description": "Rambro!",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://www.youtube.com/watch?v=aVCR29aE_OQ"
+  }
+ ],
+ "id": "this-angry-ram-destroys-a-punching-bag-like-a-boss",
+ "title": "This Angry Ram Destroys A Punching Bag Like A Boss"
+}
+[BYUtv] Extracting URL: http://www.byutv.org/watch/6587b9a3-89d2-42a6-a7f7-fd2f81840a7d/studio-c-season-5-episode-5
+=== byutv ===
+{
+ "description": "BYUtv desc",
+ "display_id": "studio-c-season-5-episode-5",
+ "duration": 1486.486,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/byutv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/byutv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/byutv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/byutv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "mp4",
+   "url": "https://cdn.example.com/byutv/video.mp4"
+  }
+ ],
+ "id": "6587b9a3-89d2-42a6-a7f7-fd2f81840a7d",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/byutv.jpg",
+ "title": "Season 5 Episode 5"
+}
+[CanalAlpha] Extracting URL: https://www.canalalpha.ch/play/le-journal/episode/24520/jeudi-28-octobre-2021
+=== canalalpha ===
+{
+ "description": "CanalAlpha desc",
+ "duration": 1125,
+ "formats": [
+  {
+   "ext": "mp4",
+   "height": 720,
+   "url": "https://cdn.example.com/ca/video.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/ca/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ca/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/ca/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ca/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "24520",
+ "subtitles": {},
+ "thumbnail": "https://static.canalalpha.ch/poster/journal/journal_20211028.jpg",
+ "title": "Jeudi 28 octobre 2021",
+ "upload_date": "20211028"
+}
+[Canalplus] Extracting URL: https://www.mycanal.fr/d17-emissions/lolywood/p/1397061
+=== canalplus ===
+{
+ "__x_forwarded_for_ip": "90.60.142.97",
+ "comment_count": 2,
+ "description": "CanalPlus desc",
+ "display_id": "lolywood",
+ "duration": 300,
+ "formats": [
+  {
+   "format_id": "HD",
+   "quality": 3,
+   "url": "https://cdn.example.com/cp/hd.mp4?secret=pqzerjlsmdkjfoiuerhsdlfknaes"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "HLS-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/cp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cp/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "HLS-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/cp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cp/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "1397061",
+ "like_count": 5,
+ "thumbnails": [
+  {
+   "id": "thumb",
+   "url": "https://cdn.example.com/cp/thumb.jpg"
+  }
+ ],
+ "title": "Euro 2016 : Je prefere te prevenir - Lolywood - Episode 34",
+ "upload_date": "20160602",
+ "view_count": 100
+}
+[CloudyCDN] Extracting URL: https://embed.cloudycdn.services/ltv/media/46k_d23-6000-105?
+=== cloudycdn ===
+{
+ "duration": 1442,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/cloudy/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cloudy/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/cloudy/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cloudy/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "46k_d23-6000-105",
+ "subtitles": {},
+ "thumbnail": "https://store.bstrm.net/tmsp00060/assets/media/660858/placeholder1700589200.jpg",
+ "timestamp": 1700560800,
+ "title": "D23-6000-105_cetstud"
+}
+[CrowdBunker] Extracting URL: https://crowdbunker.com/v/0z4Kms8pi8I
+=== crowdbunker ===
+{
+ "description": "CB desc",
+ "duration": 5386,
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/cb/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/cb/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cb/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/cb/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/cb/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cb/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/cb/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cb/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/cb/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cb/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "0z4Kms8pi8I",
+ "like_count": 42,
+ "subtitles": {
+  "fr": [
+   {
+    "url": "https://cdn.example.com/cb/fr.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "height": 720,
+   "url": "https://scw.divulg.org/cb-medias4/images/0z4Kms8pi8I/maxres.jpg",
+   "width": 1280
+  }
+ ],
+ "title": "117) Pass vax et solutions",
+ "upload_date": "20211218",
+ "uploader": "Jeremie Mercier",
+ "uploader_id": "UCeN_qQV829NYf0pvPJhW5dQ",
+ "view_count": 1000
+}
+[CrowdBunkerChannel] Extracting URL: https://crowdbunker.com/@Milan_UHRIN
+=== crowdbunker_channel ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "vid1",
+   "ie_key": "CrowdBunker",
+   "url": "https://crowdbunker.com/v/vid1"
+  },
+  {
+   "_type": "url",
+   "id": "vid2",
+   "ie_key": "CrowdBunker",
+   "url": "https://crowdbunker.com/v/vid2"
+  },
+  {
+   "_type": "url",
+   "id": "vid3",
+   "ie_key": "CrowdBunker",
+   "url": "https://crowdbunker.com/v/vid3"
+  }
+ ],
+ "id": "Milan_UHRIN"
+}
+[Chilloutzone] Extracting URL: https://www.chilloutzone.net/video/enemene-meck-alle-katzen-weg.html
+=== chilloutzone ===
+{
+ "description": "Ist das der Umkehrschluss?",
+ "duration": 24,
+ "ext": "mp4",
+ "height": 360,
+ "id": "enemene-meck-alle-katzen-weg",
+ "title": "Enemene Meck - Alle Katzen weg",
+ "url": "https://cdn.example.com/coz/video.mp4",
+ "width": 640
+}
+[Chilloutzone] Extracting URL: https://www.chilloutzone.net/video/eine-sekunde-bevor.html
+=== chilloutzone_yt ===
+{
+ "_type": "url",
+ "ie_key": "Youtube",
+ "url": "1YVQaAgHyRU"
+}
+[Bundestag] Extracting URL: https://dbtg.tv/cvid/7605304
+=== bundestag ===
+{
+ "description": "Befragung der Bundesregierung",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "instance-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cldf-wzw-od.r53.cdn.tv1.eu/13014bundestagod/_definst_/13014bundestag/ondemand/3777parlamentsfernsehen/archiv/app144277506/145293313/7605304/7605304_playlist.smil/playlist.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cldf-wzw-od.r53.cdn.tv1.eu/13014bundestagod/_definst_/13014bundestag/ondemand/3777parlamentsfernsehen/archiv/app144277506/145293313/7605304/7605304_playlist.smil/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "instance-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cldf-wzw-od.r53.cdn.tv1.eu/13014bundestagod/_definst_/13014bundestag/ondemand/3777parlamentsfernsehen/archiv/app144277506/145293313/7605304/7605304_playlist.smil/playlist.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cldf-wzw-od.r53.cdn.tv1.eu/13014bundestagod/_definst_/13014bundestag/ondemand/3777parlamentsfernsehen/archiv/app144277506/145293313/7605304/7605304_playlist.smil/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "audio1",
+   "url": "https://cdn.example.com/bt/7605304_aac_stereo_128kb_de_1.mp3",
+   "vcodec": "none"
+  },
+  {
+   "format_id": "download1",
+   "url": "https://cdn.example.com/bt/7605304_h264_1280x720_1500kb_de_1.mp4"
+  }
+ ],
+ "id": "7605304",
+ "title": "145. Sitzung vom 15.12.2023, TOP 24 Barrierefreiheit"
+}
+[media.ccc.de] Extracting URL: https://media.ccc.de/v/30C3_-_5443_-_en_-_saal_g_-_201312281830_-_introduction_to_processor_design_-_byterazor
+=== ccc ===
+{
+ "creator": "byterazor",
+ "description": "CCC desc",
+ "display_id": "30C3_-_5443_-_en_-_saal_g_-_201312281830_-_introduction_to_processor_design_-_byterazor",
+ "duration": 3710,
+ "formats": [
+  {
+   "filesize": 3890216960,
+   "format_id": "en-h264-hd",
+   "height": 720,
+   "language": "en",
+   "url": "https://cdn.example.com/ccc/video.mp4",
+   "vcodec": "h264",
+   "width": 1280
+  },
+  {
+   "filesize": 104857600,
+   "format_id": "en-mp3",
+   "height": null,
+   "language": "en",
+   "url": "https://cdn.example.com/ccc/audio.mp3",
+   "vcodec": "none",
+   "width": null
+  }
+ ],
+ "id": "1839",
+ "tags": [
+  "tag1"
+ ],
+ "thumbnail": "https://static.media.ccc.de/thumb.jpg",
+ "timestamp": 1388251800,
+ "title": "Introduction to Processor Design",
+ "view_count": 500
+}
+[media.ccc.de:lists] Extracting URL: https://media.ccc.de/c/30c3
+=== ccc_playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "CCC",
+   "url": "https://media.ccc.de/v/30C3_-_5443_-_en_-_saal_g_-_201312281830_-_introduction_to_processor_design_-_byterazor"
+  },
+  {
+   "_type": "url",
+   "ie_key": "CCC",
+   "url": "https://media.ccc.de/v/32c3-7368-shopshifting"
+  }
+ ],
+ "id": "30c3",
+ "title": "30C3"
+}
+[cpac] Extracting URL: https://www.cpac.ca/episode?id=fc7edcae-4660-47e1-ba61-5b7f29a9db0f
+=== cpac ===
+{
+ "categories": [
+  "Politics"
+ ],
+ "description": "CPAC desc",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language_preference": -1,
+   "manifest_url": "https://cdn.example.com/cpac/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cpac/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language_preference": -1,
+   "manifest_url": "https://cdn.example.com/cpac/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cpac/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "fc7edcae-4660-47e1-ba61-5b7f29a9db0f",
+ "is_live": false,
+ "thumbnail": "https://www.cpac.ca/img/cpac.jpg",
+ "timestamp": 1644919200,
+ "title": "News Conference to Celebrate National Kindness Week"
+}
+[cpac:playlist] Extracting URL: https://www.cpac.ca/program?id=6
+=== cpac_playlist ===
+{
+ "_type": "playlist",
+ "description": "CPAC program desc",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://www.cpac.ca/episode?id=aaaaaaaa-1111-2222-3333-444444444444"
+  },
+  {
+   "_type": "url",
+   "url": "https://www.cpac.ca/episode?id=bbbbbbbb-1111-2222-3333-444444444444"
+  },
+  {
+   "_type": "url",
+   "url": "https://www.cpac.ca/episode?id=cccccccc-1111-2222-3333-444444444444"
+  }
+ ],
+ "id": "id=6",
+ "title": "Headline Politics"
+}
+[Brilliantpala:Elearn] Extracting URL: https://elearn.brilliantpala.org/courses/98/contents/36683/
+=== brilliantpala ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/bpala/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/bpala/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/bpala/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/bpala/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "hls_aes": {
+    "uri": "https://elearn.brilliantpala.org/api/v2.5/video_contents/36683/key/"
+   },
+   "http_headers": {
+    "X-Key": "ae5deb822e0d71992900471a7199d0d95b8e7c9d05c40a8245a281fd2c1d6684"
+   },
+   "id": "23577",
+   "thumbnail": "https://d1j3vi2u94ebt0.cloudfront.net/cover.png",
+   "title": "Physical World, Units and Measurements  - 1"
+  }
+ ],
+ "id": "98-36683",
+ "title": "Physical World, Units and Measurements  - 1"
+}
+[CaracolTvPlay] Extracting URL: https://play.caracoltv.com/videoDetails/OTo4NGFmNjUwOWQ2ZmM0NTg2YWRiOWU0MGNhOWViOWJkYQ==
+=== caracoltv ===
+{
+ "description": "Caracol desc",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/caracol/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/caracol/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/caracol/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/caracol/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "series1",
+ "is_live": false,
+ "season_id": null,
+ "season_number": null,
+ "series_id": null,
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/caracol.jpg",
+   "width": 1280
+  }
+ ],
+ "title": "La teoria del promedio"
+}
+[CaracolTvPlay] Extracting URL: https://play.caracoltv.com/videoDetails/OTo3OWM4ZTliYzQxMmM0MTMxYTk4Mjk2YjdjNGQ4NGRkOQ==/ella?season=0
+=== caracoltv_seasons ===
+{
+ "_type": "playlist",
+ "description": "Ella desc",
+ "entries": [
+  {
+   "description": "Ep desc",
+   "episode_number": 1,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/caracol/ep1.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/caracol/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/caracol/ep1.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/caracol/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "ep1",
+   "is_live": false,
+   "season_id": "s1",
+   "season_number": 1,
+   "series_id": "OTo3OWM4ZTliYzQxMmM0MTMxYTk4Mjk2YjdjNGQ4NGRkOQ==",
+   "subtitles": {},
+   "thumbnails": [],
+   "title": "Ella Ep 1"
+  }
+ ],
+ "id": "OTo3OWM4ZTliYzQxMmM0MTMxYTk4Mjk2YjdjNGQ4NGRkOQ==",
+ "title": "Ella"
+}
+[Coub] Extracting URL: http://coub.com/view/5u5n1
+=== coub ===
+{
+ "age_limit": 0,
+ "duration": 4.6,
+ "formats": [
+  {
+   "acodec": "none",
+   "filesize": 1000,
+   "format_id": "html5-video-high",
+   "quality": 2,
+   "source_preference": 2,
+   "url": "https://cdn.example.com/coub/high.mp4",
+   "vcodec": null
+  },
+  {
+   "acodec": "none",
+   "filesize": 500,
+   "format_id": "html5-video-med",
+   "quality": 1,
+   "source_preference": 2,
+   "url": "https://cdn.example.com/coub/med.mp4",
+   "vcodec": null
+  },
+  {
+   "acodec": null,
+   "filesize": 100,
+   "format_id": "html5-audio-high",
+   "quality": 2,
+   "source_preference": 2,
+   "url": "https://cdn.example.com/coub/high.mp3",
+   "vcodec": "none"
+  },
+  {
+   "format_id": "iphone",
+   "source_preference": 1,
+   "url": "https://cdn.example.com/coub/iphone.mp4"
+  },
+  {
+   "format_id": "mobile-audio",
+   "source_preference": 0,
+   "url": "https://cdn.example.com/coub/mobile.mp3"
+  }
+ ],
+ "id": "5u5n1",
+ "like_count": 50,
+ "repost_count": 10,
+ "thumbnail": "https://cdn.example.com/coub.jpg",
+ "timestamp": 1428487200,
+ "title": "The Matrix Moonwalk",
+ "uploader": "Artyom Loskutnikov",
+ "uploader_id": "artyom.loskutnikov",
+ "view_count": 1000
+}
+[CCMA] Extracting URL: https://www.3cat.cat/3cat/lespot-de-la-marato-de-tv3/video/5630208/
+=== ccma ===
+{
+ "age_limit": 0,
+ "alt_title": "Full title",
+ "categories": [
+  "Divulgacio"
+ ],
+ "description": "CCMA desc",
+ "duration": 79,
+ "episode_number": 5,
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/ccma/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/ccma/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ccma/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/ccma/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/ccma/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ccma/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "format_id": "576p",
+   "height": 576,
+   "url": "https://cdn.example.com/ccma/video.mp4"
+  }
+ ],
+ "id": "5630208",
+ "series": "Dedicada",
+ "subtitles": {
+  "ca": [
+   {
+    "url": "https://cdn.example.com/ccma/ca.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "height": 720,
+   "url": "https://img.3cat.cat/thumb.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1478599200,
+ "title": "L'espot de La Marato 2016"
+}
+[CTVNews] Extracting URL: http://www.ctvnews.ca/video?clipId=901995
+=== ctvnews_clip ===
+{
+ "_type": "url",
+ "id": "901995",
+ "ie_key": "NineCNineMedia",
+ "url": "9c9media:ctvnews_web:901995"
+}
+[CTVNews] Extracting URL: http://www.ctvnews.ca/video?playlistId=1.2966224
+=== ctvnews_playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "901995",
+   "ie_key": "NineCNineMedia",
+   "url": "9c9media:ctvnews_web:901995"
+  },
+  {
+   "_type": "url",
+   "id": "901996",
+   "ie_key": "NineCNineMedia",
+   "url": "9c9media:ctvnews_web:901996"
+  }
+ ],
+ "id": "1.2966224"
+}
+[bibeltv:video] Extracting URL: https://www.bibeltv.de/mediathek/videos/344436-alte-wege
+=== bibeltv_video ===
+{
+ "_type": "video",
+ "description": "BibelTV desc",
+ "duration": 150,
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/bibel/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/bibel/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/bibel/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/bibel/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "url": "https://cdn.example.com/bibel/video.mp4"
+  }
+ ],
+ "id": "344436",
+ "like_count": 5,
+ "season_number": 1,
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://bibeltv.imgix.net/thumb.jpg"
+  }
+ ],
+ "timestamp": 1677837600,
+ "title": "Alte Wege",
+ "view_count": 100
+}
+[bibeltv:series] Extracting URL: https://www.bibeltv.de/mediathek/serien/333485-ein-wunder-fuer-jeden-tag
+=== bibeltv_series ===
+{
+ "_type": "playlist",
+ "description": "Series desc",
+ "entries": [
+  {
+   "_type": "url",
+   "description": "d1",
+   "duration": 60,
+   "id": "111",
+   "thumbnails": [],
+   "timestamp": 1672567200,
+   "title": "Vid One",
+   "url": "https://www.bibeltv.de/mediathek/videos/vid-one"
+  },
+  {
+   "_type": "url",
+   "description": "d2",
+   "duration": 60,
+   "id": "222",
+   "thumbnails": [],
+   "timestamp": 1672653600,
+   "title": "Vid Two",
+   "url": "https://www.bibeltv.de/mediathek/videos/vid-two"
+  }
+ ],
+ "id": "333485",
+ "title": "Ein Wunder fuer jeden Tag"
+}
+[bibeltv:live] Extracting URL: https://www.bibeltv.de/livestreams/bibeltv/
+=== bibeltv_live ===
+{
+ "formats": [],
+ "id": "bibeltv",
+ "is_live": true,
+ "subtitles": {},
+ "thumbnail": "https://streampreview.bibeltv.de/bibeltv.webp",
+ "title": "Bibel TV live"
+}
+[curiositystream] Extracting URL: http://app.curiositystream.com/video/2
+=== curiositystream ===
+{
+ "average_rating": 90,
+ "categories": [
+  "Technology",
+  "Interview"
+ ],
+ "channel": "Curiosity Stream",
+ "description": "CS desc",
+ "duration": 158,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/cs/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cs/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/cs/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cs/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "abr": 128,
+   "acodec": "aac",
+   "container": "mp4",
+   "filesize": 100000,
+   "format_id": "http",
+   "height": 720,
+   "url": "https://cdn.example.com/cs/video.mp4",
+   "vbr": 2500,
+   "vcodec": "h264",
+   "width": 1280
+  },
+  {
+   "abr": 128,
+   "acodec": "aac",
+   "container": "mp4",
+   "filesize": 100000,
+   "format_id": "http",
+   "height": 720,
+   "url": "https://cdn.example.com/cs/video.mp4",
+   "vbr": 2500,
+   "vcodec": "h264",
+   "width": 1280
+  }
+ ],
+ "id": "2",
+ "series_id": "2",
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/cs/en.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "tag1"
+ ],
+ "thumbnail": "https://img.curiositystream.com/big.jpg",
+ "title": "How Did You Develop The Internet?"
+}
+[curiositystream:collections] Extracting URL: https://curiositystream.com/collections/86
+=== curiositystream_collections ===
+{
+ "_type": "playlist",
+ "description": "CS collection desc",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "2",
+   "ie_key": "CuriosityStream",
+   "url": "https://curiositystream.com/video/2"
+  },
+  {
+   "_type": "url",
+   "id": "3",
+   "ie_key": "CuriosityStreamSeries",
+   "url": "https://curiositystream.com/series/3"
+  }
+ ],
+ "id": "86",
+ "title": "Staff Picks"
+}
+[curiositystream:series] Extracting URL: https://curiositystream.com/series/2
+=== curiositystream_series ===
+{
+ "_type": "playlist",
+ "description": "CS collection desc",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "2",
+   "ie_key": "CuriosityStream",
+   "url": "https://curiositystream.com/video/2"
+  },
+  {
+   "_type": "url",
+   "id": "3",
+   "ie_key": "CuriosityStreamSeries",
+   "url": "https://curiositystream.com/series/3"
+  }
+ ],
+ "id": "2",
+ "title": "Staff Picks"
+}
+[CSpan] Extracting URL: http://www.c-span.org/video/?c4486943/cspan-international-health-care-models
+=== cspan ===
+{
+ "description": "JW desc",
+ "duration": 3600,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "http_headers": {
+    "Referer": "http://www.c-span.org/video/?c4486943/cspan-international-health-care-models"
+   },
+   "manifest_url": "https://cdn.example.com/cspan/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cspan/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "http_headers": {
+    "Referer": "http://www.c-span.org/video/?c4486943/cspan-international-health-care-models"
+   },
+   "manifest_url": "https://cdn.example.com/cspan/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cspan/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "c4486943",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/cspan.jpg",
+ "thumbnails": [],
+ "title": "JW title"
+}
+[CSpanCongress] Extracting URL: https://www.c-span.org/congress/?chamber=house&date=2017-12-13&t=1513208380
+=== cspan_congress ===
+{
+ "age_limit": null,
+ "alt_title": null,
+ "channel": null,
+ "description": "Congress desc",
+ "duration": null,
+ "episode_number": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/cspan/congress.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cspan/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/cspan/congress.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cspan/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "genre": null,
+ "http_headers": {
+  "Referer": "https://www.c-span.org/"
+ },
+ "id": "house_2017-12-13",
+ "release_year": null,
+ "season_number": null,
+ "subtitles": {},
+ "thumbnail": null,
+ "timestamp": null,
+ "title": "Congressional Chronicle - Members of Congress, Hearings and More"
+}
+[CDA] Extracting URL: http://www.cda.pl/video/5749950c
+=== cda ===
+{
+ "age_limit": 0,
+ "average_rating": 4.5,
+ "description": "CDA desc",
+ "duration": 39,
+ "formats": [
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/cda/video.mp4"
+  }
+ ],
+ "id": "5749950c",
+ "thumbnail": "https://cdn.example.com/cda.jpg",
+ "title": "Oto dlaczego przed zakretem nalezy zwolnic.",
+ "uploader": "crash404"
+}
+[CDAFolder] Extracting URL: https://www.cda.pl/domino264/folder/31188385
+=== cda_folder ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "5749950c",
+   "ie_key": "CDA",
+   "url": "https://www.cda.pl/video/5749950c"
+  },
+  {
+   "_type": "url",
+   "id": "57413289",
+   "ie_key": "CDA",
+   "url": "https://www.cda.pl/video/57413289"
+  }
+ ],
+ "id": "31188385",
+ "title": "SERIA DRUGA"
+}
+[ClipRs] Extracting URL: http://www.clip.rs/premijera-frajle-predstavljaju-novi-spot-za-pesmu-moli-me-moli/3732
+=== cliprs ===
+{
+ "description": "Onet desc",
+ "display_id": "premijera-frajle-predstavljaju-novi-spot-za-pesmu-moli-me-moli",
+ "duration": 229,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/onet/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/onet/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/onet/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/onet/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "abr": 128.0,
+   "format_id": "mp4",
+   "height": 720,
+   "url": "https://cdn.example.com/onet/video.mp4",
+   "vbr": 2500.0,
+   "width": 1280
+  }
+ ],
+ "id": "1488842.1399140381",
+ "timestamp": 1459850400,
+ "title": "PREMIJERA Frajle predstavljaju novi spot"
+}
+[onet.tv] Extracting URL: http://onet.tv/k/openerfestival/open-er-festival-2016-najdziwniejsze-wymagania-gwiazd/qbpyqc
+=== onet ===
+{
+ "description": "Onet desc",
+ "display_id": "open-er-festival-2016-najdziwniejsze-wymagania-gwiazd",
+ "duration": 229,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/onet/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/onet/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/onet/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/onet/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "abr": 128.0,
+   "format_id": "mp4",
+   "height": 720,
+   "url": "https://cdn.example.com/onet/video.mp4",
+   "vbr": 2500.0,
+   "width": 1280
+  }
+ ],
+ "id": "qbpyqc",
+ "timestamp": 1459850400,
+ "title": "PREMIJERA Frajle predstavljaju novi spot"
+}
+[OnetMVP] Extracting URL: onetmvp:1488842.1399140381
+=== onetmvp ===
+{
+ "description": "Onet meta desc",
+ "duration": 229,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/onet/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/onet/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/onet/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/onet/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "abr": 128.0,
+   "format_id": "mp4",
+   "height": 720,
+   "url": "https://cdn.example.com/onet/video.mp4",
+   "vbr": 2500.0,
+   "width": 1280
+  }
+ ],
+ "id": "1488842.1399140381",
+ "timestamp": 1459850400,
+ "title": "PREMIJERA Frajle"
+}

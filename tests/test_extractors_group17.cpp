@@ -1123,6 +1123,6 @@ int main() {
         CHECK_EQ(fmt_count(info), 4u);
     }
 
-    CHECK_EQ(all_extractors().size(), 618u);
+    CHECK_EQ(all_extractors().size(), 665u);
     return test_finish("test_extractors_group17");
 }
