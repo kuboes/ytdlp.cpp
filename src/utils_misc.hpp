@@ -184,6 +184,11 @@ public:
     RetryManager(int retries, ErrorCallback error_callback);
     bool next();
     void set_error(const std::string& error);
+    // HttpFD's NextFragment: keep looping without invoking the error
+    // callback, and do not count this attempt as a retry (Python:
+    // retry.error = None; retry.attempt -= 1).
+    void clear_error();
+    void decrement_attempt();
     int attempt() const { return attempt_; }
 
 private:

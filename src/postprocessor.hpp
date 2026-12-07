@@ -25,27 +25,13 @@
 
 #include "infodict.hpp"
 #include "update.hpp"
+#include "utils_errors.hpp"
 
 namespace ytdlp {
 
-class PostProcessingError : public std::runtime_error {
-public:
-    explicit PostProcessingError(const std::string& msg) : std::runtime_error(msg) {}
-};
-
-// utils/_utils.py XAttrMetadataError: errno + message, reason derived
-// from the code/message ('NO_SPACE' / 'VALUE_TOO_LONG' / other).
-class XAttrMetadataError : public PostProcessingError {
-public:
-    XAttrMetadataError(int code, const std::string& msg);
-    std::string reason;  // 'NO_SPACE', 'VALUE_TOO_LONG', or 'UNSUPPORTED'
-    int code = 0;
-};
-
-class XAttrUnavailableError : public PostProcessingError {
-public:
-    explicit XAttrUnavailableError(const std::string& msg) : PostProcessingError(msg) {}
-};
+// (PostProcessingError, XAttrMetadataError, XAttrUnavailableError and
+// SameFileError live in utils_errors.hpp; this header used to define
+// its own copies, which clashed in any TU including both.)
 
 // Minimal YoutubeDL surface used by postprocessors.
 struct PpYdl {
@@ -68,6 +54,19 @@ struct PpYdl {
     Downloader urlopen;
     // Delete downloaded files (nullptr: direct unlink).
     std::function<void(const std::vector<std::string>&)> delete_downloaded_files;
+    // YoutubeDL.prepare_filename(info, dir_type) (ffmpeg PPs: 'chapter',
+    // 'pl_video', 'infojson'). Default: "" (caller falls back).
+    std::function<std::string(const Value&, const std::string&)> prepare_filename =
+        [](const Value&, const std::string&) { return std::string(); };
+    // YoutubeDL._ensure_dir_exists(path). Default: true.
+    std::function<bool(const std::string&)> ensure_dir_exists =
+        [](const std::string&) { return true; };
+    // YoutubeDL.sanitize_info(info, clean). Default: identity.
+    std::function<Value(const Value&, bool)> sanitize_info =
+        [](const Value& info, bool) { return info; };
+    // YoutubeDL._playlist_infodict(info). Default: empty object.
+    std::function<Value(const Value&)> playlist_infodict =
+        [](const Value&) { return Value::object({}); };
 
     Value get_param(const std::string& name, Value def = Value()) const;
     bool has_compat_opt(const std::string& name) const;

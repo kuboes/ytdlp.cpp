@@ -1183,6 +1183,13 @@ void RetryManager::set_error(const std::string& error) {
     state_ = State::kSet;
     error_ = error;
 }
+void RetryManager::clear_error() {
+    state_ = State::kNone;
+    error_.clear();
+}
+void RetryManager::decrement_attempt() {
+    if (attempt_ > 0) --attempt_;
+}
 void report_retry(const std::string& e, int count, int retries, std::optional<double> sleep_seconds,
                   const std::function<void(const std::string&)>& warn,
                   const std::function<void(const std::string&)>& info) {

@@ -5,7 +5,9 @@
 (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/` /
 `utils/_utils.py` / `jsinterp.py`) も含めて全部 Muse が移植する。
 未着手は `YoutubeDL.py` 本体・`extractor/`・`downloader/` の残り
-(`common.py` 以外)・`postprocessor/ffmpeg.py`。
+(`rtmp.py` / `websocket.py` / `mhtml.py` / `niconico.py` /
+`fc2.py` / `soop.py` / `bunnycdn.py` / `youtube_live_chat.py` —
+ライブ系・外部プロトコル特化のもの)。`postprocessor/` は全9ファイル完了。
 C++17。外部依存は OpenSSL のみ（AES の List 版は Python 純粋実装の逐語
 ポートで、`*_bytes` は OpenSSL EVP を使う。詳細は下の「AES」項）。
 
@@ -58,6 +60,16 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | utils_legacy | `yt_dlp/utils/_legacy.py` (269行)・`_deprecated.py` (89行) の移植可な部分 | `src/utils_legacy.{hpp,cpp}` | `tests/test_utils_legacy.cpp` (49 checks) |
 | networking | `yt_dlp/networking/` (`common.py` / `exceptions.py` / `impersonate.py` / `websocket.py` / `_helper.py`＋4ハンドラは能力スタブ) | `src/networking.{hpp,cpp}` | `tests/test_networking.cpp` (162 checks) |
 | downloader_common | `yt_dlp/downloader/common.py` (520行、`FileDownloader`、YdlHooks 注入式) | `src/downloader_common.{hpp,cpp}` | `tests/test_downloader_common.cpp` (100 checks) |
+| downloader_http | `yt_dlp/downloader/http.py` (376行) | `src/downloader_http.{hpp,cpp}` (UrlOpener 注入式) | `tests/test_downloader_http.cpp` (39 checks) |
+| downloader_fragment | `yt_dlp/downloader/fragment.py` (526行) | `src/downloader_fragment.{hpp,cpp}` | `tests/test_downloader_fragment.cpp` (33 checks) |
+| downloader_external | `yt_dlp/downloader/external.py` (593行) | `src/downloader_external.{hpp,cpp}` (curl/axel/wget/aria2c/httpie/ffmpeg、ProcessRunner 注入式) | `tests/test_downloader_external.cpp` (84 checks) |
+| downloader_registry | `yt_dlp/downloader/__init__.py` (130行) + `utils/_utils.py` の `determine_protocol` | `src/downloader_registry.{hpp,cpp}`, `src/utils_url.{hpp,cpp}` | `tests/test_downloader_registry.cpp` (43 checks) |
+| downloader_hls | `yt_dlp/downloader/hls.py` (409行) | `src/downloader_hls.{hpp,cpp}` (WebVTT の pack/finish 付き) | `tests/test_downloader_hls.cpp` (78 checks) |
+| downloader_dash | `yt_dlp/downloader/dash.py` (95行) | `src/downloader_dash.{hpp,cpp}` | `tests/test_downloader_dash.cpp` (30 checks) |
+| downloader_f4m | `yt_dlp/downloader/f4m.py` (427行) | `src/downloader_f4m.{hpp,cpp}` (FLV/ABST パーサ内蔵) | `tests/test_downloader_f4m.cpp` (47 checks) |
+| downloader_ism | `yt_dlp/downloader/ism.py` (283行) | `src/downloader_ism.{hpp,cpp}` (PIFF ヘッダ生成付き) | `tests/test_downloader_ism.cpp` (36 checks) |
+| pp_ffmpeg | `yt_dlp/postprocessor/ffmpeg.py` (1,182行) | `src/pp_ffmpeg.{hpp,cpp}` (全サブクラス、ProcessRunner 注入式) | `tests/test_pp_ffmpeg.cpp` (116 checks) |
+| embedthumbnail | `yt_dlp/postprocessor/embedthumbnail.py` | `src/pp_embedthumbnail.{hpp,cpp}` (AtomicParsley 注入式、mutagen は未対応) | `tests/test_embedthumbnail.cpp` (28 checks) |
 | utils_html | `yt_dlp/utils/_utils.py` の HTML 系 | `src/utils_html.{hpp,cpp}`, `src/html_entities.hpp` (CPython の `html.entities` から生成) | `tests/test_utils_html.cpp` (84 checks) |
 | traversal | `yt_dlp/utils/traversal.py` (477行) | `src/traversal.{hpp,cpp}` | `tests/test_traversal.cpp` (174 checks) |
 | postprocessor (共通基盤) | `yt_dlp/postprocessor/common.py` (215行) + `utils/_utils.py` の一部 (hyphenate_date / shell_quote / write_xattr / prepend_extension / cli_configuration_args) | `src/postprocessor.{hpp,cpp}`, `src/infodict.{hpp,cpp}` (JSON Value 型) | `tests/test_postprocessor.cpp` (54 checks) |
@@ -69,7 +81,7 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | modify_chapters | `yt_dlp/postprocessor/modify_chapters.py` (336行) + `ffmpeg.py` の純粋部分 (`_quote_for_ffmpeg` / `_concat_spec`) | `src/pp_modify_chapters.{hpp,cpp}` | `tests/test_modify_chapters.cpp` (152 checks) |
 | plugins | `yt_dlp/plugins.py` (247行) | `src/plugins.{hpp,cpp}` | `tests/test_plugins.cpp` (31 checks) |
 
-合計 4,094 checks、全て通過 (2026-12-07)。
+合計 4,628 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -203,9 +215,8 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
   - help の端末幅は `COLUMNS` → ioctl → 80 の順で取得 (Python の
     `shutil.get_terminal_size()` と同等)。
 - 次の候補: `YoutubeDL.py` 本体、`extractor/`、`downloader/` の残り
-  (`http.py` / `fragment.py` / `hls.py` 等)、`postprocessor/ffmpeg.py`
-  (FFmpegPostProcessor)、`postprocessor/embedthumbnail.py`
-  (ffmpeg/mutagen 依存)。
+  (`rtmp.py` / `websocket.py` / `mhtml.py` / `niconico.py` /
+  `fc2.py` / `soop.py` / `bunnycdn.py` / `youtube_live_chat.py`)。
 - **networking** (2026-12-07 第3弾): 例外階層・`Request`・`Response`・
   `RequestHandler`・`RequestDirector`・`ImpersonateTarget`・
   `WebSocketResponse`・`_helper` (`get_redirect_method` /
@@ -352,5 +363,30 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
   `get_system_config_dirs` / `get_executable_path` は options.cpp の
   既存ポートを再利用。`iter_modules` の zip 内パッケージ
   (`__init__.py` 付きディレクトリ) は未対応 (ファイル直置きのみ)。
-- embedthumbnail.py は未移植 (ffmpeg 実行＋mutagen/AtomicParsley
-  依存が大きく、コアの FFmpegPostProcessor 待ち)。
+- **downloader / pp_ffmpeg / embedthumbnail** (2026-12-07 第4弾):
+  `http.py`・`fragment.py`・`external.py`・`__init__.py` (レジストリ)
+  ・`hls.py`・`dash.py`・`f4m.py`・`ism.py`・`ffmpeg.py` (全サブクラス)
+  ・`embedthumbnail.py` を移植。ネットワーク実行と ffmpeg 実行は
+  注入式 (テストは fake トランスポート / fake ProcessRunner、実
+  ネットワーク・実 ffmpeg を叩くテストはなし)。
+  既知の差分:
+  - `FileDownloader::report_error` は非 throw のフック (Python の
+    `trouble` は `ignoreerrors` でなければ `DownloadError` を投げる)。
+    このためライブ DASH はエラーを報告して続行する (Python は中断)。
+  - HLS の `write_pages` (m3u8 ページ書き出し) 未実装。外部フラグメント
+    への委譲は `supports_manifest` が常に false のため実質起きない
+    (Python の既定も None を返すため同じ)。
+  - F4M ライブの 404/410 継続 (live window 追従) は未移植。失敗した
+    フラグメントは false を返す。
+  - `FFmpegFD` のパイプ入力 (`-` / `pipe:` URL、`on_process_started`)
+    は `ProcessRunner` が stdin を流せないため空 stdin で実行する。
+    ffmpeg 未検出時の `call_downloader` は -1 を返す (Python は
+    `False` で、`== 0` と比較され成功扱いになる Python 側の癖)。
+  - `EmbedThumbnailPP` は mutagen が無いため ogg/opus/flac は
+    Python と同じ文言の `EmbedThumbnailPPError` を投げる
+    ('module mutagen was not found...')。AtomicParsley 経由は移植済み。
+  - `FFmpegPostProcessor` のバージョン/機能キャッシュはプログラム
+    パス単位の静的キャッシュ (nullopt もキャッシュ)。1プロセス内で
+    ffmpeg あり/なしの fake を混ぜるテストは書けない。
+  - テストは `stdin` を `/dev/null` から与えること (`/dev/fd/0` 経由で
+    stdin を読む分岐があり、パイプ stdin だとブロックする)。

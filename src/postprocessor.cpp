@@ -51,18 +51,6 @@ std::string shlex_quote_one(const std::string& s) {
 
 }  // namespace
 
-XAttrMetadataError::XAttrMetadataError(int code, const std::string& msg)
-    : PostProcessingError(msg), code(code) {
-    if (code == ENOSPC || code == EDQUOT || msg.find("No space left") != std::string::npos ||
-        msg.find("Disk quota exceeded") != std::string::npos) {
-        reason = "NO_SPACE";
-    } else if (code == E2BIG || msg.find("Argument list too long") != std::string::npos) {
-        reason = "VALUE_TOO_LONG";
-    } else {
-        reason = "UNSUPPORTED";
-    }
-}
-
 Value PpYdl::get_param(const std::string& name, Value def) const {
     const Value* v = params.find(name);
     return v ? *v : def;

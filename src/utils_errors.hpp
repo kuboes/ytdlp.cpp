@@ -2,6 +2,7 @@
 // C++: std::runtime_error subclasses carrying the Python fields the
 // ports need (expected / cause / video_id). No Python traceback.
 #pragma once
+#include <cerrno>
 #include <optional>
 #include <stdexcept>
 #include <string>
@@ -85,13 +86,23 @@ struct ContentTooShortError : YoutubeDLError {
     ContentTooShortError(long long d, long long e)
         : YoutubeDLError("Content too short"), downloaded(d), expected(e) {}
 };
-struct XAttrMetadataError : YoutubeDLError {
+struct XAttrMetadataError : PostProcessingError {
     int code = 0;
+    std::string reason;  // 'NO_SPACE', 'VALUE_TOO_LONG', or 'UNSUPPORTED'
     XAttrMetadataError(int code_ = 0, const std::string& msg = "Unknown error")
-        : YoutubeDLError(msg), code(code_) {}
+        : PostProcessingError(msg), code(code_) {
+        if (code == ENOSPC || code == EDQUOT || msg.find("No space left") != std::string::npos ||
+            msg.find("Disk quota exceeded") != std::string::npos) {
+            reason = "NO_SPACE";
+        } else if (code == E2BIG || msg.find("Argument list too long") != std::string::npos) {
+            reason = "VALUE_TOO_LONG";
+        } else {
+            reason = "UNSUPPORTED";
+        }
+    }
 };
-struct XAttrUnavailableError : YoutubeDLError {
-    explicit XAttrUnavailableError(const std::string& msg = "") : YoutubeDLError(msg) {}
+struct XAttrUnavailableError : PostProcessingError {
+    explicit XAttrUnavailableError(const std::string& msg = "") : PostProcessingError(msg) {}
 };
 struct UnsafeExecExpansionError : YoutubeDLError {
     explicit UnsafeExecExpansionError(const std::string& msg = "") : YoutubeDLError(msg) {}

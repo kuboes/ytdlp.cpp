@@ -744,4 +744,20 @@ std::string clean_podcast_url(const std::string& url) {
     return out;
 }
 
+std::string determine_protocol(const Value& info_dict) {
+    const Value* proto = info_dict.find("protocol");
+    if (proto && proto->is_string()) return proto->as_string();
+    std::string url = info_dict.get_string("url");
+    auto clean = sanitize_url(url);
+    std::string u = clean ? *clean : url;
+    if (u.rfind("rtmp", 0) == 0) return "rtmp";
+    auto ext = determine_ext(u);
+    if (ext && *ext == "m3u8") {
+        const Value* live = info_dict.find("is_live");
+        return (live && live->truthy()) ? "m3u8" : "m3u8_native";
+    }
+    if (ext && *ext == "f4m") return "f4m";
+    return url_parse(u).scheme;
+}
+
 }  // namespace ytdlp

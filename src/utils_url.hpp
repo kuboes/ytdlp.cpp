@@ -43,6 +43,9 @@ std::optional<std::string> urljoin_opt(const std::optional<std::string>& base,
 
 std::optional<std::string> determine_ext(const std::string& url,
                                          std::optional<std::string> default_ext = std::string("unknown_video"));
+// utils/_utils.py determine_protocol: explicit 'protocol' wins; rtmp
+// prefix, m3u8 (live -> 'm3u8', else 'm3u8_native'), f4m, else URL scheme.
+std::string determine_protocol(const Value& info_dict);
 // smuggle/unsmuggle: data is a JSON Value (object).
 std::string smuggle_url(const std::string& url, const Value& data);
 std::pair<std::string, std::optional<Value>> unsmuggle_url(const std::string& smug_url,
