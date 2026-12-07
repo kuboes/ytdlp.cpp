@@ -137,13 +137,23 @@ bool try_strptime(const std::string& s, const std::string& fmt, DateTime& out) {
 std::optional<DateTime> parse_rfc2822(const std::string& s) {
     // e.g. "Wednesday 31 December 1969 18:01:26 MDT" (weekday already stripped
     // by unified_timestamp) or "31 Dec 1969 18:01:26 +0000".
-    static const std::regex re(R"(^\s*(?:\w+,?\s+)?(\d{1,2})\s+([A-Za-z]+)\s+(\d{2,4})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?\s*([A-Za-z+-][A-Za-z0-9:+-]*)?\s*$)");
+    // Python's unified_timestamp falls back to email.utils.parsedate_tz,
+    // which also accepts month-first ("May 19 2021 00:00:00 GMT").
+    static const std::regex re_day(R"(^\s*(?:\w+,?\s+)?(\d{1,2})\s+([A-Za-z]+)\s+(\d{2,4})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?\s*([A-Za-z+-][A-Za-z0-9:+-]*)?\s*$)");
+    static const std::regex re_month(R"(^\s*(?:\w+,?\s+)?([A-Za-z]+)\s+(\d{1,2})\s+(\d{2,4})\s+(\d{1,2}):(\d{2})(?::(\d{2}))?\s*([A-Za-z+-][A-Za-z0-9:+-]*)?\s*$)");
     std::smatch m;
-    if (!std::regex_match(s, m, re)) return std::nullopt;
-    auto it = month_map().find(lower_str(m[2].str()));
+    bool month_first = false;
+    if (std::regex_match(s, m, re_day)) {
+        month_first = false;
+    } else if (std::regex_match(s, m, re_month)) {
+        month_first = true;
+    } else {
+        return std::nullopt;
+    }
+    auto it = month_map().find(lower_str(m[month_first ? 1 : 2].str()));
     if (it == month_map().end()) return std::nullopt;
     DateTime dt;
-    dt.day = std::stoi(m[1].str());
+    dt.day = std::stoi(m[month_first ? 2 : 1].str());
     dt.month = it->second;
     dt.year = std::stoi(m[3].str());
     if (dt.year < 100) dt.year += dt.year < 69 ? 2000 : 1900;
