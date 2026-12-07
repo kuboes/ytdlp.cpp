@@ -3,14 +3,15 @@
 原本: yt-dlp `yt_dlp/` (https://github.com/yt-dlp/yt-dlp, HEAD `2dac3f3`, 2026.12.06)
 方針: 2026-12-07 の本人指示「もう全部c++にしちゃえ」で、コア
 (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/` /
-`utils/_utils.py` / `jsinterp.py`) も含めて全部 Muse が移植する。
-`YoutubeDL.py` は第6弾で抽出コア (`extract_info` /
+`utils/_utils.py` / `jsinterp.py`) も含めて全部 Muse が移植する。`YoutubeDL.py` は第6弾で抽出コア (`extract_info` /
 `process_ie_result` / `build_format_selector` / `_check_formats` 等)
-まで完了。`extractor/common.py` (4,195行) は純粋ヘルパから着手
-(`url_result` / `playlist_result` / `_search_regex` / OG・meta 系 /
-`_remove_duplicate_formats` / `_search_json` / `_search_nextjs_data`
-等)。未着手は `extractor/` のサイト別ファイルと `common.py` の
-ネットワーク依存部分 (webpage 取得・マニフェスト解析)・`downloader/` の残り
+まで完了。`extractor/common.py` (4,195行) は第6弾で純粋ヘルパ、
+第7弾でネットワーク依存部分 (`request_webpage` / `download_webpage` /
+`download_json` / `download_xml`、m3u8・JWPlayer 解析、`_search_nuxt_*` /
+`_search_nextjs_v13_data`、`_yes_playlist` / `_configuration_arg`) まで
+完了。サイト別抽出器は第7弾で第1グループ 46 サイトを移植済み
+(残り約 894 ファイル)。未着手は `common.py` の残りマニフェスト解析
+(mpd/smil/f4m/ism/akamai/wowza)・`downloader/` の残り
 (`rtmp.py` / `websocket.py` / `mhtml.py` / `niconico.py` /
 `fc2.py` / `soop.py` / `bunnycdn.py` / `youtube_live_chat.py` —
 ライブ系・外部プロトコル特化のもの)。`postprocessor/` は全9ファイル完了。
@@ -79,6 +80,10 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | youtubedl (第1・2弾) | `yt_dlp/YoutubeDL.py` (4,552行) の報告・出力コア＋outtmpl 純粋ヘルパ＋テンプレートエンジン (`prepare_outtmpl` / `evaluate_outtmpl` / `prepare_filename` / `percent_format` / `format_resolution`、Python オラクル付き)＋`sort_formats` | `src/youtubedl.{hpp,cpp}` (YdlSinks 注入式) | `tests/test_youtubedl.cpp` (243 checks) |
 | youtubedl_extract (第6弾) | `yt_dlp/YoutubeDL.py` の抽出コア (`extract_info` / `process_ie_result` / `process_playlist` / `build_format_selector` / `_check_formats` / `process_video_result` / `process_info` / `download` / アーカイブ / 書き出し群、Python オラクル付き)。サイト抽出器は未移植のため `add_default_info_extractors()` は no-op、テストは fake 抽出器・fake ダウンローダ・fake urlopener を注入 | `src/youtubedl_extract.cpp` (UrlOpener・ダウンローダ工場・match_filter・postprocessor 工場を注入式に) | `tests/test_youtubedl_extract.cpp` (213 checks) |
 | extractor_common (第6弾) | `yt_dlp/extractor/common.py` (4,195行) の純粋ヘルパ (`url_result` / `playlist_result` / `playlist_from_matches` / `_search_regex` / `_html_search_regex` / OG・meta 系 / `_hidden_inputs` / `_remove_duplicate_formats` / `_proto_relative_url` / `_int` / `_float` / `_generic_id` / `_generic_title` / `_merge_subtitles` / `_availability` / `_extract_chapters_from_description` / `_parse_json` / `_search_json` / `_search_nextjs_data`、Python オラクル付き) | `src/extractor_common.{hpp,cpp}` (警告は WarnFn 注入式) | `tests/test_extractor_common.cpp` (130 checks) |
+| devalue (第7弾) | `yt_dlp/utils/jslib/devalue.py` (238行、Nuxt の `__NUXT_DATA__` 用シリアライズ形式) | `src/devalue.{hpp,cpp}` | `tests/test_devalue.cpp` (36 checks) |
+| extractor_net (第7弾) | `yt_dlp/extractor/common.py` のネットワーク依存部分: `request_webpage` / `download_webpage` / `download_json` / `download_xml` / `xml_find_text` / `is_valid_url` (注入式フェッチャ経由)、`_search_nextjs_v13_data`、`_search_nuxt_data` / `_search_nuxt_json` / `resolve_nuxt_array`、`_yes_playlist` / `_configuration_arg`、JWPlayer (`find_jwplayer_data` / `parse_jwplayer_data` / `extract_jwplayer_data` / `_parse_jwplayer_formats`)、m3u8 (`parse_m3u8_formats_and_subtitles` / `extract_m3u8_formats(_and_subtitles)` / `parse_m3u8_vod_duration`、Python オラクル付き) | `src/extractor_net.{hpp,cpp}` | `tests/test_extractor_net.cpp` (88 checks) |
+| extractor_base (第7弾) | `yt_dlp/extractor/common.py` の `InfoExtractor` 基底のうち URL マッチング・dispatch 部分 (`ie_key` / `valid_url` / `working` / `suitable` / `match_id` / `match_valid_url` / `real_extract`、`all_extractors` / `find_extractor` / `extract_url`)。`ExtractContext` にフェッチャ・params・警告/画面関数・マニフェスト回调を注入 | `src/extractor_base.{hpp,cpp}` | `tests/test_extractor_base.cpp` (108 checks) |
+| extractors_group1 (第7弾) | サイト別抽出器 第1グループ 46 サイト: HrefLiRedirect、Formula1、OutsideTV、FOX9、FOX9News、DBTV、Rtmp、ViewSource、TeachingChannel、TheStar、MaoriTV、Canal1、Lenta、Lemonde、MyVidster、NRLTV、Ku6、EbaumsWorld、AdobeConnect、NZZ、CAM4、AtScaleConfEvent、Caltrans、HGTVComShow、Filmweb、Glide、SztvHu、ThisAmericanLife、AcademicEarthCourse、SkylineWebcams、Gazeta、WeiqiTV、Motorsport、JeuxVideo、Sexu、ElTreceTV、Karaoketv、Groupon、RTRFM、CloserToTruth、Soundgasm、SoundgasmProfile、Lcp、Photobucket、RadioDe、Webcamerapl。取得は注入式フェッチャ、テストは fixture (保存した HTML/JSON)＋Python オラクル。実サイトへのアクセスなし | `src/extractors_group1.{hpp,cpp}` | `tests/test_extractors_group1.cpp` (220 checks) |
 | format_sorter | `yt_dlp/utils/_utils.py` の `FormatSorter` (5318-5699行)＋`_fill_sorting_fields` | `src/format_sorter.{hpp,cpp}` | `tests/test_format_sorter.cpp` (84 checks) |
 | utils_html | `yt_dlp/utils/_utils.py` の HTML 系 | `src/utils_html.{hpp,cpp}`, `src/html_entities.hpp` (CPython の `html.entities` から生成) | `tests/test_utils_html.cpp` (84 checks) |
 | traversal | `yt_dlp/utils/traversal.py` (477行) | `src/traversal.{hpp,cpp}` | `tests/test_traversal.cpp` (178 checks) |
@@ -91,7 +96,7 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | modify_chapters | `yt_dlp/postprocessor/modify_chapters.py` (336行) + `ffmpeg.py` の純粋部分 (`_quote_for_ffmpeg` / `_concat_spec`) | `src/pp_modify_chapters.{hpp,cpp}` | `tests/test_modify_chapters.cpp` (152 checks) |
 | plugins | `yt_dlp/plugins.py` (247行) | `src/plugins.{hpp,cpp}` | `tests/test_plugins.cpp` (31 checks) |
 
-合計 5,304 checks、全て通過 (2026-12-07)。
+合計 5,756 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -489,3 +494,24 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
   `None.lower()` で落ちる)。`_check_formats` は未移植
   (実ダウンロードを伴うため、注入式のテスタが必要)。次は
   `extract_info` / `process_ie_result` / `build_format_selector`。
+- **extractor_net / devalue / extractor_base / extractors_group1 第7弾** (2026-12-07):
+  `common.py` のネットワーク依存部分とサイト別抽出器 第1グループ 46 サイト。
+  既知の乖離: devalue は Date→ISO 文字列そのまま、RegExp→パターン文字列
+  (フラグ無視、Python 通り)、BigInt→double、ArrayBuffer/DataView→生バイト文字列、
+  型付き配列→数値の配列。`download_xml` は生テキストのみ返し
+  ElementTree 相当は未移植のため `xml_find_text` はフラットな
+  `<tag>...</tag>` 検索のみ (属性・名前空間・同名タグのネスト・CDATA 非対応)。
+  `_search_nuxt_data` は Python の正規表現通り IIFE 呼び出しが外側括弧の
+  内側にある形だけ受理。`find_jwplayer_data` は Python の lookbehind＋
+  条件分岐付き正規表現を `std::regex` で表せないため手書きスキャナで近似
+  (`.load([...])` は先頭のオブジェクトだけ見る)。`parse_m3u8_vod_duration`
+  は不正な `#EXTINF` 行を 0 扱い (Python は例外)。`match_id` は不一致時に
+  nullopt を返す (Python は例外)。`_yes_playlist` の文字列値は単一値扱い
+  (Python は文字に分解)。`sexu` は高さラベルに `NNNp` が無いとき null
+  (Python は `int(None)` で落ちる)。backreference-in-lookahead の
+  パターンは引用符ごとの2本に書き換え (soundgasm/karaoketv/lcp)。
+  未移植: マニフェスト解析 mpd/smil/f4m/ism/akamai/wowza、検索フレームワーク
+  (`SearchInfoExtractor`、googlesearch が要る)、`_WORKING=False` の扱い
+  (LcpIE は _WORKING=False のまま移植)。trunews は上流の Zype API キーが
+  この環境で伏せ字のため未移植。残り約 894 サイト、downloader ライブ系
+  (rtmp/websocket/mhtml/niconico/fc2/soop/bunnycdn/youtube_live_chat)。
