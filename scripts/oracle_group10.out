@@ -1,0 +1,1022 @@
+[abcnews:video] Extracting URL: http://abcnews.go.com/ThisWeek/video/week-exclusive-irans-foreign-minister-zarif-20411932
+=== abcnews_video ===
+{
+ "description": "ABC description",
+ "display_id": "week-exclusive-irans-foreign-minister-zarif",
+ "duration": 180,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/abc.m3u8"
+  }
+ ],
+ "id": "20411932",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/abc.jpg",
+   "width": 640
+  }
+ ],
+ "timestamp": 1380457800,
+ "title": "ABC Title"
+}
+[abcnews] Extracting URL: https://abcnews.go.com/Entertainment/peter-billingsley-child-actor-christmas-story-hollywood-power/story?id=51286501
+=== abcnews ===
+{
+ "_type": "playlist",
+ "description": "Story subhead",
+ "entries": [
+  {
+   "_type": "url",
+   "description": "Featured desc",
+   "duration": 180,
+   "id": "38897857",
+   "ie_key": "AbcNewsVideo",
+   "thumbnail": "https://cdn.example.com/feat.jpg",
+   "timestamp": 1462449600,
+   "title": "Featured Name",
+   "url": "http://abcnews.go.com/video/embed?id=38897857"
+  },
+  {
+   "_type": "url",
+   "description": "Inline desc",
+   "duration": 180,
+   "id": "38897857",
+   "ie_key": "AbcNewsVideo",
+   "thumbnail": "https://cdn.example.com/inline.jpg",
+   "url": "http://abcnews.go.com/video/embed?id=38897857"
+  },
+  {
+   "_type": "url",
+   "url": "https://www.youtube.com/embed/xyz123"
+  }
+ ],
+ "id": "51286501",
+ "title": "Story Headline"
+}
+[abcotvs] Extracting URL: http://abc7news.com/entertainment/east-bay-museum-celebrates-vintage-synthesizers/472581/
+=== abcotvs ===
+{
+ "description": "ABCOTVS description here",
+ "display_id": "east-bay-museum-celebrates-vintage-synthesizers",
+ "duration": 120,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/abc7.m3u8"
+  },
+  {
+   "abr": 128,
+   "format_id": "https",
+   "height": 360,
+   "url": "https://cdn.example.com/abc7.mp4",
+   "width": 640
+  }
+ ],
+ "id": "472548",
+ "thumbnail": "https://cdn.example.com/abc7.jpg",
+ "timestamp": 1421118520,
+ "title": "East Bay museum celebrates synthesized music"
+}
+[abcotvs:clips] Extracting URL: https://clips.abcotvs.com/kabc/video/214814
+=== abcotvs_clips ===
+{
+ "description": "Clips description here",
+ "duration": 300,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/clips.m3u8"
+  }
+ ],
+ "id": "214814",
+ "thumbnail": "https://cdn.example.com/clips.jpg",
+ "timestamp": 1472756695,
+ "title": "SpaceX launch pad explosion destroys rocket, satellite"
+}
+[adobetv] Extracting URL: https://video.tv.adobe.com/v/2456
+=== adobetv ===
+{
+ "description": "New experience with Acrobat DC",
+ "formats": [
+  {
+   "duration": 248.522,
+   "filesize": 12345000,
+   "format_id": "mp4-720p",
+   "height": 720,
+   "tbr": 1000,
+   "url": "https://cdn.example.com/adobe-720.mp4",
+   "width": 1280
+  },
+  {
+   "duration": 248.522,
+   "ext": "mp4",
+   "filesize": 0,
+   "format_id": "hls-hls",
+   "format_index": null,
+   "has_drm": false,
+   "height": 0,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 0,
+   "url": "https://cdn.example.com/adobe.m3u8",
+   "width": 0
+  }
+ ],
+ "id": "2456",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/adobe-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/adobe.jpg",
+ "title": "New experience with Acrobat DC"
+}
+[AeonCo] Extracting URL: https://aeon.co/videos/raw-solar-storm-footage-is-the-punk-rock-antidote-to-sleek-james-webb-imagery
+=== aeonco ===
+{
+ "_type": "url",
+ "url": "https://player.vimeo.com/video/1284717#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Faeon.co%2F%22%7D"
+}
+[agalega:videos] Extracting URL: https://www.agalega.gal/videos/288664-lr-ninguencheconta
+=== agalega ===
+{
+ "description": "Agalega description here",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/ag.m3u8"
+  }
+ ],
+ "id": "288664",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/ag.jpg",
+ "title": "Roberto e Angel Martin"
+}
+[AlJazeera] Extracting URL: https://balkans.aljazeera.net/videos/2021/11/6/pojedini-domovi-u-sarajevu-jos-pod-vodom-mjestanima-se-dostavlja-hrana
+=== aljazeera ===
+{
+ "_type": "url_transparent",
+ "ie_key": "BrightcoveNew",
+ "url": "https://players.brightcove.net/911432371001/csvTfAlKW_default/index.html?videoId=6280641530001"
+}
+[AlJazeera] Extracting URL: https://www.aljazeera.com/videos/2021/11/6/fallback-video
+=== aljazeera_fallback ===
+{
+ "_type": "url_transparent",
+ "ie_key": "BrightcoveNew",
+ "url": "https://players.brightcove.net/12345/abc_default/index.html?videoId=999"
+}
+[Allocine] Extracting URL: http://www.allocine.fr/article/fichearticle_gen_carticle=18635087.html
+=== allocine_model ===
+{
+ "description": "Allocine description here",
+ "display_id": "18635087",
+ "duration": 39,
+ "formats": [
+  {
+   "format_id": "ld.mp4",
+   "quality": -1,
+   "url": "https://cdn.example.com/19546517_ld.mp4"
+  },
+  {
+   "format_id": "hd.mp4",
+   "quality": -1,
+   "url": "https://cdn.example.com/19546517_hd.mp4"
+  }
+ ],
+ "id": "19546517",
+ "thumbnail": "https://cdn.example.com/allocine.jpg",
+ "timestamp": 1404302400,
+ "title": "Allocine Title",
+ "view_count": 123
+}
+[Allocine] Extracting URL: http://www.allocine.fr/video/player_gen_cmedia=19540403&cfilm=222257.html
+=== allocine_api ===
+{
+ "description": "Allocine API description here",
+ "display_id": "19540403",
+ "duration": null,
+ "formats": [
+  {
+   "format_id": "ld",
+   "quality": 0,
+   "url": "https://cdn.example.com/allocine-ld.mp4"
+  },
+  {
+   "format_id": "hd",
+   "quality": 2,
+   "url": "https://cdn.example.com/allocine-hd.mp4"
+  }
+ ],
+ "id": "19540403",
+ "thumbnail": "https://cdn.example.com/allocine2.jpg",
+ "timestamp": null,
+ "title": "Allocine API Title",
+ "view_count": null
+}
+[altcensored] Extracting URL: https://www.altcensored.com/watch?v=k0srjLSkga8
+=== altcensored ===
+{
+ "_type": "url_transparent",
+ "categories": [
+  "News & Politics"
+ ],
+ "ie_key": "ArchiveOrg",
+ "url": "https://archive.org/details/youtube-k0srjLSkga8",
+ "view_count": 1234
+}
+[altcensored:channel] Extracting URL: https://www.altcensored.com/channel/UCFPTO55xxHqFqkzRZHu4kcw
+=== altcensored_channel ===
+{
+ "_type": "playlist",
+ "entries": "<yt_dlp.utils.InAdvancePagedList object at 0x7a903ed538f0>",
+ "id": "UCFPTO55xxHqFqkzRZHu4kcw",
+ "title": "Virginie Vota"
+}
+[Alura] Extracting URL: https://cursos.alura.com.br/course/clojure-mutabilidade-com-atoms-e-refs/task/60095
+=== alura ===
+{
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/alura.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/alura-hd.mp4.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "60095",
+ "title": "Referências, ref-set e alter"
+}
+[AluraCourse] Extracting URL: https://cursos.alura.com.br/course/clojure-mutabilidade-com-atoms-e-refs
+=== alura_course ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url_transparent",
+   "chapter": "Chapter One",
+   "chapter_number": 1,
+   "id": "clojure-mutabilidade-com-atoms-e-refs",
+   "ie_key": "AluraCourse",
+   "url": "https://cursos.alura.com.br/course/clojure-mutabilidade-com-atoms-e-refs/task/60095"
+  }
+ ],
+ "id": "clojure-mutabilidade-com-atoms-e-refs",
+ "title": "Course Title Here"
+}
+[AmadeusTV] Extracting URL: http://www.amadeus.tv/library/65091a87ff85af59d9fc54c3
+=== amadeustv ===
+{
+ "description": "Amadeus desc",
+ "display_id": "65091a87ff85af59d9fc54c3",
+ "duration": 1264.8,
+ "formats": [],
+ "id": "5576678021301411311",
+ "timestamp": 1695009600,
+ "title": "Amadeus Title",
+ "view_count": 42
+}
+[Amara] Extracting URL: https://amara.org/en/videos/jVx79ZKGK1ky/info/why-jury-trials-are-becoming-less-common/?tab=video
+=== amara ===
+{
+ "_type": "url_transparent",
+ "description": "Amara description here",
+ "duration": 300,
+ "id": "jVx79ZKGK1ky",
+ "ie_key": "Youtube",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "json",
+    "url": "https://amara.org/api/videos/jVx79ZKGK1ky/languages/en/subtitles/?format=json"
+   },
+   {
+    "ext": "srt",
+    "url": "https://amara.org/api/videos/jVx79ZKGK1ky/languages/en/subtitles/?format=srt"
+   },
+   {
+    "ext": "vtt",
+    "url": "https://amara.org/api/videos/jVx79ZKGK1ky/languages/en/subtitles/?format=vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/amara.jpg",
+ "timestamp": 1471089600,
+ "title": "Why jury trials are becoming less common",
+ "url": "https://www.youtube.com/watch?v=h6ZuVdvYnfE"
+}
+[aol.com] Extracting URL: https://www.aol.com/video/view/u-s--official-warns-of-largest-ever-irs-phone-scam/518167793/
+=== aol ===
+{
+ "description": "AOL description here",
+ "duration": 300,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/aol.m3u8"
+  },
+  {
+   "format_id": "360p",
+   "height": 360,
+   "url": "https://cdn.example.com/aol-640x360.mp4",
+   "width": 640
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/aol-hls.m3u8"
+  }
+ ],
+ "id": "518167793",
+ "timestamp": 1395405060,
+ "title": "AOL Title",
+ "uploader": "Newsy Studio",
+ "view_count": 1234
+}
+[APA] Extracting URL: http://uvp.apa.at/embed/293f6d17-692a-44e3-9fd5-7b178f3a1029
+=== apa ===
+{
+ "description": "APA description here",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/apa.m3u8"
+  },
+  {
+   "format_id": "progressive",
+   "height": 720,
+   "url": "https://cdn.example.com/apa-720.mp4"
+  }
+ ],
+ "id": "293f6d17-692a-44e3-9fd5-7b178f3a1029",
+ "thumbnail": "https://cdn.example.com/apa.jpg",
+ "title": "APA Title"
+}
+[APA] Extracting URL: http://uvp.apa.at/embed/293f6d17-692a-44e3-9fd5-7b178f3a1029
+=== apa_jw ===
+{
+ "_type": "url",
+ "id": "293f6d17-692a-44e3-9fd5-7b178f3a1029",
+ "ie_key": "JWPlatform",
+ "url": "jwplatform:abcd1234"
+}
+[Aparat] Extracting URL: http://www.aparat.com/v/wP8On
+=== aparat ===
+{
+ "description": "Aparat description here",
+ "duration": 231,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "http-720p",
+   "height": 720,
+   "url": "https://cdn.example.com/aparat-720.mp4"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/aparat.m3u8"
+  }
+ ],
+ "id": "wP8On",
+ "thumbnail": "https://cdn.example.com/aparat.jpg",
+ "thumbnails": [],
+ "timestamp": 1387368000,
+ "title": "Aparat Title"
+}
+[apple:music:connect] Extracting URL: https://music.apple.com/us/post/1018290019
+=== appleconnect ===
+{
+ "duration": 177.911,
+ "formats": [
+  {
+   "ext": "m4v",
+   "format_id": "sdVideo",
+   "height": 480,
+   "quality": 1,
+   "url": "https://cdn.example.com/apple-sd.m4v"
+  },
+  {
+   "ext": "m4v",
+   "format_id": "720pHdVideo",
+   "height": 720,
+   "quality": 4,
+   "url": "https://cdn.example.com/apple-720.m4v"
+  }
+ ],
+ "id": "1018290019",
+ "thumbnail": "https://cdn.example.com/apple.jpg",
+ "title": "Energy",
+ "upload_date": "20150710",
+ "uploader": "Drake",
+ "webpage_url": "https://music.apple.com/us/post/1018290019"
+}
+[apple:podcasts] Extracting URL: https://podcasts.apple.com/us/podcast/urbana-podcast-724-by-david-penn/id1531349107?i=1000748574256
+=== applepodcasts ===
+{
+ "description": "Podcast description here",
+ "duration": 3602,
+ "episode": "URBANA PODCAST 724 BY DAVID PENN",
+ "episode_number": 724,
+ "id": "1000748574256",
+ "series": "Urbana Radio Show",
+ "thumbnail": "https://cdn.example.com/pod-thumb.jpg",
+ "timestamp": 1770379200,
+ "title": "URBANA PODCAST 724 BY DAVID PENN",
+ "url": "https://cdn.example.com/podcast.m4a",
+ "vcodec": "none"
+}
+[ArcPublishing] Extracting URL: arcpublishing:adn:8c99cb6e-b29c-4bc9-9173-7bf9979225ab
+=== arcpublishing ===
+{
+ "description": "Arc description here",
+ "duration": 2016,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/arc.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/arc_720_2500.m3u8",
+   "vbr": 2500,
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "filesize": 123456,
+   "format_id": "mp4-2500",
+   "height": 720,
+   "quality": -10,
+   "url": "https://cdn.example.com/arc-720.mp4",
+   "vbr": 2500,
+   "width": 1280
+  }
+ ],
+ "id": "8c99cb6e-b29c-4bc9-9173-7bf9979225ab",
+ "is_live": false,
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/arc-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/arc.jpg",
+ "timestamp": 1752840000,
+ "title": "Arc Title"
+}
+[video.arnes.si] Extracting URL: https://video.arnes.si/watch/a1qrWTOQfVoU?t=10
+=== arnes ===
+{
+ "channel": "Polona Oblak",
+ "channel_id": "q6pc04hw24cj",
+ "channel_url": "https://video.arnes.si/?channel=q6pc04hw24cj",
+ "creator": "Polona Oblak",
+ "description": "Arnes description here",
+ "duration": 596.75,
+ "formats": [
+  {
+   "format_id": "MP4",
+   "format_note": "MP4",
+   "height": 720,
+   "url": "https://video.arnes.si/api/asset/abc/play.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "a1qrWTOQfVoU",
+ "license": "PRIVATE",
+ "start_time": 10,
+ "tags": [
+  "linearna_algebra"
+ ],
+ "thumbnail": "https://video.arnes.si/thumb.jpg",
+ "timestamp": 1585051200,
+ "title": "Arnes Title",
+ "view_count": 100
+}
+[AsobiStage] Extracting URL: https://asobistage.asobistore.jp/event/315passionhour_2022summer/archive/frame
+=== asobistage ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "formats": [
+    {
+     "ext": null,
+     "format_id": "",
+     "format_index": null,
+     "has_drm": false,
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "url": "https://cdn.example.com/asobi.m3u8"
+    }
+   ],
+   "id": "12345",
+   "is_live": false,
+   "thumbnail": "https://cdn.example.com/asobi-ch.jpg",
+   "title": "315passion_FRAME_only"
+  }
+ ],
+ "id": "315passionhour_2022summer/archive/frame",
+ "thumbnail": "https://cdn.example.com/asobi.jpg",
+ "title": "315 Event Title"
+}
+[AtresPlayer] Extracting URL: https://www.atresplayer.com/lasexta/programas/el-objetivo/clips/mbappe-describe-como-entrenador-a-carlo-ancelotti-sabe-cuando-tiene-que-ser-padre-jefe-amigo-entrenador_67f2dfb2fb6ab0e4c7203849/
+=== atresplayer ===
+{
+ "channel": "laSexta",
+ "description": "Meta description here",
+ "display_id": "mbappe-describe-como-entrenador-a-carlo-ancelotti-sabe-cuando-tiene-que-ser-padre-jefe-amigo-entrenador",
+ "duration": 31,
+ "episode_number": 5,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/atres.m3u8"
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/atres.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/atres.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/atres.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/atres.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "67f2dfb2fb6ab0e4c7203849",
+ "season": "Temporada 12",
+ "season_number": 12,
+ "series": "El Objetivo",
+ "subtitles": {},
+ "tags": [
+  "Tag1",
+  "Tag2"
+ ],
+ "thumbnail": "https://cdn.example.com/atres-poster-1920x1080.jpg",
+ "timestamp": 1743970079,
+ "title": "Meta Title"
+}
+[AudiMedia] Extracting URL: https://www.audi-mediacenter.com/en/audimediatv/60-seconds-of-audi-sport-104-2015-wec-bahrain-rookie-test-1467
+=== audimedia ===
+{
+ "description": "Audi description here",
+ "duration": 74022,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/audi.m3u8"
+  },
+  {
+   "abr": 128,
+   "format_id": "http-720",
+   "height": 720,
+   "url": "https://cdn.example.com/audi-720k.mp4",
+   "vbr": 1000,
+   "width": 1280
+  }
+ ],
+ "id": "1565",
+ "thumbnail": "https://cdn.example.com/audi.jpg",
+ "timestamp": 1448366400,
+ "title": "60 Seconds of Audi Sport",
+ "view_count": 100
+}
+[audiomack] Extracting URL: http://www.audiomack.com/song/roosh-williams/extraordinary
+=== audiomack ===
+{
+ "id": "310086",
+ "title": "Extraordinary",
+ "uploader": "Roosh Williams",
+ "url": "https://cdn.example.com/audiomack.mp3"
+}
+[audiomack:album] Extracting URL: http://www.audiomack.com/album/flytunezcom/tha-tour-part-2-mixtape
+=== audiomack_album ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "id": "812251",
+   "title": "Song One",
+   "uploader": "Artist1",
+   "url": "https://cdn.example.com/track1.mp3"
+  },
+  {
+   "id": "812252",
+   "title": "Song Two",
+   "uploader": "Artist2",
+   "url": "https://cdn.example.com/track2.mp3"
+  }
+ ],
+ "id": "812251",
+ "title": "Tha Tour: Part 2"
+}
+[BannedVideo] Extracting URL: https://banned.video/watch?id=5e7a859644e02200c6ef5f11
+=== bannedvideo ===
+{
+ "__post_extractor": null,
+ "availability": null,
+ "channel": "Channel One",
+ "channel_id": "ch1",
+ "comments": [
+  {
+   "author": "user1",
+   "author_id": "u1",
+   "id": "c1",
+   "like_count": 5,
+   "parent": "root",
+   "text": "Great video",
+   "timestamp": 1585137600
+  }
+ ],
+ "description": "Banned description here",
+ "duration": 300.5,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "direct",
+   "quality": 1,
+   "url": "https://cdn.example.com/banned.mp4"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/banned.m3u8"
+  }
+ ],
+ "id": "5e7a859644e02200c6ef5f11",
+ "is_live": false,
+ "tags": [
+  "tag1"
+ ],
+ "thumbnail": "https://cdn.example.com/banned.jpg",
+ "timestamp": 1585051200,
+ "title": "Test Title",
+ "view_count": 100
+}
+[Beatport] Extracting URL: https://beatport.com/track/synesthesia-original-mix/5379371
+=== beatport ===
+{
+ "display_id": "synesthesia-original-mix",
+ "formats": [
+  {
+   "abr": 96,
+   "acodec": "aac",
+   "asr": 44100,
+   "ext": "mp4",
+   "format_id": "mp4",
+   "url": "https://cdn.example.com/beatport.mp4",
+   "vcodec": "none"
+  }
+ ],
+ "id": "5379371",
+ "thumbnails": [
+  {
+   "height": 100,
+   "id": "small",
+   "url": "https://cdn.example.com/beatport-small.jpg",
+   "width": 100
+  }
+ ],
+ "title": "Froxic - Synesthesia (Original Mix)"
+}
+[Beeg] Extracting URL: https://beeg.com/-0983946056129650
+=== beeg ===
+{
+ "age_limit": 18,
+ "description": "Beeg description here",
+ "display_id": "2540839",
+ "duration": 927,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "720",
+   "format_index": null,
+   "has_drm": false,
+   "height": 720,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://video.beeg.com/beeg720.m3u8"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "360",
+   "format_index": null,
+   "has_drm": false,
+   "height": 360,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://video.beeg.com/beeg360.m3u8"
+  }
+ ],
+ "id": "0983946056129650",
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "timestamp": 1643630400,
+ "title": "Beeg Title"
+}
+[BioBioChileTV] Extracting URL: http://tv.biobiochile.cl/notas/2015/10/21/sobre-camaras-y-camarillas-parlamentarias.shtml
+=== biobio ===
+{
+ "_type": "url_transparent",
+ "id": "sobre-camaras-y-camarillas-parlamentarias",
+ "thumbnail": "https://cdn.example.com/biobio.jpg",
+ "title": "Sobre Cámaras y camarillas parlamentarias",
+ "uploader": "Fernando Atria",
+ "url": "//rudo.video/vod/abc123XYZ"
+}
+[BitChute] Extracting URL: https://www.bitchute.com/video/UGlrF9o9b-Q/
+=== bitchute ===
+{
+ "channel": "BitChute",
+ "channel_id": "1VBwRfyNcKdX",
+ "channel_url": "https://www.bitchute.com/channel/bitchute/",
+ "description": "BitChute description here",
+ "duration": 16,
+ "formats": [
+  {
+   "url": "https://cdn.example.com/bitchute.mp4"
+  }
+ ],
+ "id": "UGlrF9o9b-Q",
+ "is_live": false,
+ "tags": [
+  "bitchute"
+ ],
+ "thumbnail": "https://cdn.example.com/bc.jpg",
+ "timestamp": 1483444800,
+ "title": "BitChute Title",
+ "uploader": "BitChute",
+ "uploader_id": "I5NgtHZn9vPj",
+ "uploader_url": "https://www.bitchute.com/profile/I5NgtHZn9vPj/",
+ "view_count": 100
+}
+[BitChuteChannel] Extracting URL: https://www.bitchute.com/channel/bitchute/
+=== bitchute_channel ===
+{
+ "_type": "playlist",
+ "description": "Channel description here",
+ "entries": "<yt_dlp.utils.OnDemandPagedList object at 0x7a903ed61310>",
+ "id": "bitchute",
+ "playlist_count": 2,
+ "title": "BitChute - Channel Title"
+}
+[BlackboardCollaborate] Extracting URL: https://us-lti.bbcollab.com/collab/ui/session/playback/load/0a633b6a88824deb8c918f470b22b256
+=== blackboard ===
+{
+ "duration": 1896,
+ "formats": [
+  {
+   "aspect_ratio": 1.78,
+   "ext": "mp4",
+   "url": "https://cdn.example.com/bbc.mp4"
+  }
+ ],
+ "id": "0a633b6a88824deb8c918f470b22b256",
+ "subtitles": {
+  "en": [
+   {
+    "name": "English",
+    "url": "https://cdn.example.com/bbc-en.vtt"
+   }
+  ],
+  "live_chat": [
+   {
+    "url": "https://cdn.example.com/bbc-chat.vtt"
+   }
+  ]
+ },
+ "timestamp": 1620302400,
+ "title": "HESI A2 Information Session - Thursday, May 6, 2021 - recording_1"
+}
+[BlackboardCollaborateLaunch] Extracting URL: https://us.bbcollab.com/launch/eyJhbGciOiJIUzI1NiJ9.eyJyZXNvdXJjZUFjY2Vzc1RpY2tldCI6IHsicmVzb3VyY2VJZCI6ICIwYTYzM2I2YTg4ODI0ZGViOGM5MThmNDcwYjIyYjI1NiJ9fQ.sig
+=== blackboard_launch ===
+{
+ "_type": "url",
+ "id": "0a633b6a88824deb8c918f470b22b256",
+ "ie_key": "BlackboardCollaborate",
+ "url": "https://us-lti.bbcollab.com/collab/ui/session/playback/load/0a633b6a88824deb8c918f470b22b256"
+}
