@@ -285,7 +285,11 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 - plugins: Python の import 機構は無いので、モジュールのロードは
   注入式 `ModuleLoader` 経由 (ホストが dlopen 等で実装する想定)。
   ディレクトリ探索・zip (central directory のみ)・モジュール列挙・
-  クラス絞り込み・レジストリ統合は移植済み。`get_user_config_dirs` /
+  クラス絞り込み・レジストリ統合は移植済み。テストは
+  `../yt-dlp-src/test/testdata/yt_dlp_plugins/` (Python 原本の隣に
+  置いた `yt-dlp-src` ツリー) を読むため、fresh clone 単体では
+  plugins テストだけ失敗する (2026-12-07 確認: 21/22)。ローカルの
+  `~/workspace/yt-dlp-cpp/` 配置では 22/22 全通過。`get_user_config_dirs` /
   `get_system_config_dirs` / `get_executable_path` は options.cpp の
   既存ポートを再利用。`iter_modules` の zip 内パッケージ
   (`__init__.py` 付きディレクトリ) は未対応 (ファイル直置きのみ)。
