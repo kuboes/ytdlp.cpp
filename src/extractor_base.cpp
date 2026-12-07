@@ -221,12 +221,14 @@ InfoExtractor::match_valid_url(const std::string& url) const {
 // Group registration (defined in extractors_group*.cpp).
 void register_group1_extractors(std::vector<std::shared_ptr<InfoExtractor>>& out);
 void register_group2_extractors(std::vector<std::shared_ptr<InfoExtractor>>& out);
+void register_group3_extractors(std::vector<std::shared_ptr<InfoExtractor>>& out);
 
 std::vector<std::shared_ptr<InfoExtractor>> all_extractors() {
     static std::vector<std::shared_ptr<InfoExtractor>> kExtractors = [] {
         std::vector<std::shared_ptr<InfoExtractor>> out;
         register_group1_extractors(out);
         register_group2_extractors(out);
+        register_group3_extractors(out);
         return out;
     }();
     return kExtractors;

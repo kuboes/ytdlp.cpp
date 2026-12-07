@@ -297,14 +297,69 @@ std::optional<std::string> determine_ext(const std::string& url, std::optional<s
     return default_ext;
 }
 
-std::string smuggle_url(const std::string& url, const Value& data) {
-    auto [clean, old_data] = unsmuggle_url(url, Value::object({}));
+// json.dumps with Python's default separators (', ', ': '), for smuggle_url.
+// Mirrors infodict's dump_into but with the spaces Python puts after
+// ':' and ',' (Value::dump is compact, which urlencodes differently).
+void json_dumps_py_into(const Value& v, std::string& out) {
+    switch (v.type()) {
+        case Value::Type::Null: out += "null"; break;
+        case Value::Type::Bool: out += v.as_bool() ? "true" : "false"; break;
+        case Value::Type::Number: {
+            double d = v.as_number();
+            if (!std::isfinite(d)) throw std::invalid_argument("non-finite number in JSON");
+            if (d == std::trunc(d) && std::fabs(d) < 9007199254740992.0) {
+                char buf[32];
+                std::snprintf(buf, sizeof buf, "%lld", static_cast<long long>(d));
+                out += buf;
+            } else {
+                char buf[40];
+                std::snprintf(buf, sizeof buf, "%.17g", d);
+                out += buf;
+            }
+            break;
+        }
+        case Value::Type::String: out += json_escape(v.as_string()); break;
+        case Value::Type::Array: {
+            out += '[';
+            bool first = true;
+            for (const auto& item : v.as_array()) {
+                if (!first) out += ", ";
+                first = false;
+                json_dumps_py_into(item, out);
+            }
+            out += ']';
+            break;
+        }
+        case Value::Type::Object: {
+            out += '{';
+            bool first = true;
+            for (const auto& kv : v.as_object()) {
+                if (!first) out += ", ";
+                first = false;
+                out += json_escape(kv.first);
+                out += ": ";
+                json_dumps_py_into(kv.second, out);
+            }
+            out += '}';
+            break;
+        }
+    }
+}
+
+std::string json_dumps_py(const Value& v) {
+    std::string out;
+    json_dumps_py_into(v, out);
+    return out;
+}
+
+std::string smuggle_url(const std::string& url, const Value& data) {    auto [clean, old_data] = unsmuggle_url(url, Value::object({}));
     Value merged = Value::object({});
     if (old_data && old_data->is_object())
         for (auto& kv : old_data->as_object()) merged.set(kv.first, kv.second);
     if (data.is_object())
         for (auto& kv : data.as_object()) merged.set(kv.first, kv.second);
-    std::string fragment = url_encode({{"__youtubedl_smuggle", {merged.dump()}}});
+    // Python: json.dumps(data) with the default separators (', ', ': ').
+    std::string fragment = url_encode({{"__youtubedl_smuggle", {json_dumps_py(merged)}}});
     return clean + "#" + fragment;
 }
 std::pair<std::string, std::optional<Value>> unsmuggle_url(const std::string& smug_url,
