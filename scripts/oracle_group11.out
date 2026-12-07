@@ -1,0 +1,1332 @@
+[EUScreen] Extracting URL: https://euscreen.eu/item.html?id=EUS_0EBCBF356BFC4E12A014023BA41BD98C
+=== euscreen ===
+{
+ "alt_title": "Collapse of the Heysel Stadium",
+ "description": "Orig summary\nEnglish summary",
+ "duration": 318,
+ "episode": "-",
+ "formats": [
+  {
+   "url": "https://cdn.example.com/eu.mp4"
+  }
+ ],
+ "id": "EUS_0EBCBF356BFC4E12A014023BA41BD98C",
+ "series": "JA2 DERNIERE",
+ "thumbnail": "https://cdn.example.com/eu-meta.jpg",
+ "title": "L'effondrement du stade du Heysel",
+ "uploader": "INA /  France"
+}
+[ukcolumn] Extracting URL: https://www.ukcolumn.org/ukcolumn-news/uk-column-news-28th-april-2021
+=== ukcolumn ===
+{
+ "_type": "url_transparent",
+ "ie_key": "Youtube",
+ "title": "UK Column News - 28th April 2021",
+ "url": "https://www.youtube.com/embed/Fzbnb9t7XAw"
+}
+[LearningOnScreen] Extracting URL: https://learningonscreen.ac.uk/ondemand/index.php/prog/005D81B2?bcast=22757013
+=== learningonscreen ===
+{
+ "duration": 3600,
+ "formats": [
+  {
+   "ext": "mp4",
+   "http_headers": {
+    "Origin": "https://learningonscreen.ac.uk",
+    "Referer": "https://learningonscreen.ac.uk/"
+   },
+   "url": "https://stream.learningonscreen.ac.uk/planet.mp4",
+   "vcodec": null
+  }
+ ],
+ "id": "005D81B2",
+ "subtitles": {},
+ "thumbnail": null,
+ "timestamp": 1164499200,
+ "title": "Planet Earth"
+}
+[JStream] Extracting URL: jstream:www50:eqd638pvwx:752
+=== jstream ===
+{
+ "duration": 672.0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hd-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://eqd638pvwx.eq.webcdn.stream.ne.jp/www50/eqd638pvwx/jmc_pub/auto_hd.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://eqd638pvwx.eq.webcdn.stream.ne.jp/www50/eqd638pvwx/jmc_pub/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hd-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://eqd638pvwx.eq.webcdn.stream.ne.jp/www50/eqd638pvwx/jmc_pub/auto_hd.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://eqd638pvwx.eq.webcdn.stream.ne.jp/www50/eqd638pvwx/jmc_pub/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "eqd638pvwx:752",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/js.jpg",
+ "title": "Test JStream Video"
+}
+[LaXarxaMes] Extracting URL: https://www.laxarxames.cat/player/3459421
+=== laxarxames ===
+{
+ "_type": "url",
+ "id": "3459421",
+ "ie_key": "BrightcoveNew",
+ "title": "Resum | UA Horta",
+ "url": "https://players.brightcove.net/5779379807001/default_default/index.html?videoId=6339612436112"
+}
+[PornFlip] Extracting URL: https://www.pornflip.com/dzv9Mtw1qj2/sv/brazzers-double-dare-two-couples-fucked-jenna-reid-maya-bijou
+=== pornflip ===
+{
+ "age_limit": 18,
+ "description": "Flip description here",
+ "dislike_count": 7,
+ "duration": 476,
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/userscontent.net/dash/123/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/userscontent.net/dash/123/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/userscontent.net/dash/123/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/userscontent.net/dash/123/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/userscontent.net/dash/123/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/userscontent.net/dash/123/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "dzv9Mtw1qj2",
+ "like_count": 42,
+ "thumbnail": "https://cdn.example.com/pf.jpg",
+ "timestamp": 1617840000,
+ "title": "Flip Title Here",
+ "uploader": "Brazzers",
+ "view_count": 12345
+}
+[PerformGroup] Extracting URL: http://player.performgroup.com/eplayer/eplayer.html#d478c41c5d192f56b9aa859de8.1w4crrej5w14e1ed4s1ce4ykab
+=== performgroup ===
+{
+ "description": "Perform desc",
+ "duration": 120,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/perf.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/perf.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "abr": 0,
+   "filesize": 123456,
+   "format_id": "http-2",
+   "fps": 25,
+   "height": 720,
+   "tbr": 2,
+   "url": "https://cdn.example.com/perf-720.mp4",
+   "vbr": 2,
+   "vcodec": "h264",
+   "width": 1280
+  }
+ ],
+ "id": "xgrwobuzumes1lwjxtcdpwgxd",
+ "thumbnail": "https://cdn.example.com/pf.jpg",
+ "timestamp": 1511533477,
+ "title": "Liga MX Title"
+}
+[Craftsy] Extracting URL: https://www.craftsy.com/class/the-midnight-quilt-show-season-5/
+=== craftsy ===
+{
+ "_type": "playlist",
+ "description": "Craftsy class description",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "111",
+   "ie_key": "BrightcoveNew",
+   "title": "Lesson One",
+   "url": "http://players.brightcove.net/12345/default_default/index.html?videoId=111"
+  },
+  {
+   "_type": "url",
+   "id": "222",
+   "ie_key": "BrightcoveNew",
+   "title": "Lesson Two",
+   "url": "http://players.brightcove.net/12345/default_default/index.html?videoId=222"
+  }
+ ],
+ "id": "the-midnight-quilt-show-season-5",
+ "title": "The Midnight Quilt Show Season 5"
+}
+[Folketinget] Extracting URL: http://www.ft.dk/webtv/video/20141/eru/td.1165642.aspx?as=1#player
+=== folketinget ===
+{
+ "description": "Folketinget description here",
+ "duration": 3960,
+ "formats": [
+  {
+   "format_id": "928000",
+   "tbr": 928000,
+   "url": "https://cdn.example.com/folk-928.mp4"
+  },
+  {
+   "format_id": "512000",
+   "tbr": 512000,
+   "url": "https://cdn.example.com/folk-512.mp4"
+  }
+ ],
+ "height": 432,
+ "id": "1165642",
+ "timestamp": 1416486600,
+ "title": "Folketinget Title",
+ "view_count": 123,
+ "width": 768
+}
+[Internazionale] Extracting URL: https://www.internazionale.it/video/2015/02/19/richard-linklater-racconta-una-scena-di-boyhood
+=== internazionale ===
+{
+ "description": "Internazionale description",
+ "display_id": "richard-linklater-racconta-una-scena-di-boyhood",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://video.internazionale.it/2015/02/19/265968.m3u8"
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://video.internazionale.it/2015/02/19/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://video.internazionale.it/2015/02/19/265968.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://video.internazionale.it/2015/02/19/265968.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://video.internazionale.it/2015/02/19/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://video.internazionale.it/2015/02/19/265968.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://video.internazionale.it/2015/02/19/265968.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "265968",
+ "thumbnail": "https://cdn.example.com/int.jpg",
+ "timestamp": 1424343600,
+ "title": "Richard Linklater racconta una scena di Boyhood"
+}
+[DeuxM] Extracting URL: https://2m.ma/fr/replay/single/6351d439b15e1a613b3debe8
+=== deuxm ===
+{
+ "description": "2M description",
+ "id": "6351d439b15e1a613b3debe8",
+ "thumbnail": "https://cdn.example.com/2m.jpg",
+ "title": "Grand Angle Title",
+ "url": "https://cdn.example.com/2m.mp4"
+}
+[DeuxMNews] Extracting URL: https://2m.ma/fr/news/Kan-Ya-Mkan-d%C3%A9poussi%C3%A8re-l-histoire-du-phare-du-Cap-Beddouza-20221028
+=== deuxm_news ===
+{
+ "description": "2M news content",
+ "id": "635c5d1233b83834e35b282e",
+ "thumbnail": "https://cdn.example.com/2m-news.jpg",
+ "title": "Kan Ya Mkan Title",
+ "url": "https://cdn.example.com/2m-news.mp4"
+}
+[FrancaisFacile] Extracting URL: https://francaisfacile.rfi.fr/fr/actualit%C3%A9/20250305-r%C3%A9concilier-les-jeunes-avec-la-lecture-gr%C3%A2ce-aux-r%C3%A9seaux-sociaux
+=== francaisfacile ===
+{
+ "description": "LD description here",
+ "display_id": "20250305-réconcilier-les-jeunes-avec-la-lecture-grâce-aux-réseaux-sociaux",
+ "duration": 103.15,
+ "id": "WBMZ58952-FLE-FR-20250305",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/ff.jpg"
+  }
+ ],
+ "timestamp": 1741168800,
+ "title": "JSON Title",
+ "url": "https://cdn.example.com/ff.mp3",
+ "vcodec": "none"
+}
+[nts.live] Extracting URL: https://www.nts.live/shows/yu-su/episodes/yu-su-2nd-april-2024
+=== nts ===
+{
+ "_type": "url_transparent",
+ "description": "NTS description",
+ "genres": [
+  "Deep House",
+  "Jazz"
+ ],
+ "modified_timestamp": 1712534400,
+ "timestamp": 1712016000,
+ "title": "NTS Episode Title",
+ "url": "https://cdn.example.com/nts.mp3"
+}
+[SnapchatSpotlight] Extracting URL: https://www.snapchat.com/spotlight/W7_EDlXWTBiXAEEniNoMPwAAYYWtidGhudGZpAX1TKn0JAX1TKnXJAAAAAA
+=== snapchat ===
+{
+ "description": "Snap desc 2",
+ "duration": 4.665,
+ "ext": "mp4",
+ "height": 1280,
+ "id": "W7_EDlXWTBiXAEEniNoMPwAAYYWtidGhudGZpAX1TKn0JAX1TKnXJAAAAAA",
+ "repost_count": 6,
+ "tags": [
+  "#dramaspotlight"
+ ],
+ "thumbnail": "https://cdn.example.com/snap.jpg",
+ "timestamp": 1637777831.369,
+ "title": "Views",
+ "uploader": "shreypatel57",
+ "uploader_url": "https://www.snapchat.com/add/shreypatel57",
+ "url": "https://cdn.example.com/snap.mp4",
+ "view_count": 101,
+ "width": 720
+}
+[startrek] Extracting URL: https://www.startrek.com/en-un/videos/official-trailer-star-trek-lower-decks-season-4
+=== startrek ===
+{
+ "alt_title": "Alt subhead",
+ "categories": [
+  "TRAILERS"
+ ],
+ "description": "Startrek description here",
+ "id": "official-trailer-star-trek-lower-decks-season-4",
+ "release_timestamp": 1690020000,
+ "series": "Star Trek: Lower Decks",
+ "series_id": "star-trek-lower-decks",
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/st-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/st.jpg",
+ "title": "Official Trailer | Star Trek",
+ "url": "https://cdn.example.com/st.mp4"
+}
+[tvaplus] Extracting URL: https://www.tvaplus.ca/tva/alerte-amber/saison-1/episode-01-1000036619
+=== tva ===
+{
+ "_type": "url_transparent",
+ "channel": "TVA",
+ "description": "TVA description",
+ "duration": 2625.963,
+ "episode": "Mon dernier jour",
+ "episode_number": 1,
+ "id": "6084352463001",
+ "ie_key": "BrightcoveNew",
+ "season_number": 1,
+ "series": "Alerte Amber",
+ "title": "Mon dernier jour",
+ "url": "https://players.brightcove.net/5481942443001/default_default/index.html?videoId=6084352463001#__youtubedl_smuggle=%7B%22geo_countries%22%3A+%5B%22CA%22%5D%7D"
+}
+[23video] Extracting URL: https://video.twentythree.net/v.ihtml/player.html?showDescriptions=0&source=site&photo%5fid=20448876&autoPlay=1
+=== twentythreevideo ===
+{
+ "comment_count": 3,
+ "duration": 300,
+ "formats": [
+  {
+   "filesize": 1111,
+   "format_id": "audio",
+   "url": "https://video.twentythree.net/audio/123.mp3",
+   "vcodec": "none"
+  },
+  {
+   "filesize": 2222,
+   "format_id": "mobile_high",
+   "height": 360,
+   "url": "https://video.twentythree.net/v/mobile.mp4",
+   "width": 640
+  },
+  {
+   "filesize": 3333,
+   "format_id": "hd",
+   "height": 720,
+   "url": "https://video.twentythree.net/v/hd.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "20448876",
+ "thumbnails": [
+  {
+   "filesize": 100,
+   "height": 16,
+   "id": "quad16",
+   "url": "https://video.twentythree.net/t/16.jpg",
+   "width": 16
+  },
+  {
+   "filesize": 200,
+   "height": 100,
+   "id": "small",
+   "url": "https://video.twentythree.net/t/small.jpg",
+   "width": 100
+  }
+ ],
+ "timestamp": 1513855354,
+ "title": "Video Marketing Minute",
+ "uploader": "Rasmus Bysted",
+ "uploader_id": "12258964",
+ "view_count": 42
+}
+[NewsPicks] Extracting URL: https://newspicks.com/movie-series/11/?movieId=1813
+=== newspicks ===
+{
+ "cast": [
+  "User One",
+  "User Two"
+ ],
+ "description": "Newspicks description",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/np.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/np.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "1813",
+ "release_timestamp": 1642413600,
+ "series": "HORIE ONE",
+ "series_id": "11",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/np.jpg",
+ "timestamp": 1642413620,
+ "title": "Newspicks Movie Title"
+}
+[Ivoox] Extracting URL: https://www.ivoox.com/dex-08x30-rostros-del-mal-los-asesinos-en-audios-mp3_rf_143594959_1.html
+=== ivoox ===
+{
+ "channel": "DIAS EXTRAÑOS",
+ "description": "LD ivoox desc",
+ "formats": [
+  {
+   "http_headers": {
+    "Referer": "https://www.ivoox.com/dex-08x30-rostros-del-mal-los-asesinos-en-audios-mp3_rf_143594959_1.html"
+   },
+   "url": "https://ivoox.com/audios/143594959.mp3"
+  }
+ ],
+ "id": "143594959",
+ "thumbnail": "https://cdn.example.com/iv.jpg",
+ "thumbnails": [],
+ "timestamp": 1742688000,
+ "title": "LD Ivoox Title",
+ "uploader": "Santiago Camacho",
+ "vcodec": "none"
+}
+[24tv.ua] Extracting URL: https://24tv.ua/news/showPlayer.do?objectId=2074790&videoUrl=2022/07/2074790&w=640&h=360
+=== tv24ua ===
+{
+ "description": "TV24UA description",
+ "formats": [
+  {
+   "ext": "mp4",
+   "url": "https://cdn.example.com/tv24.mp4"
+  },
+  {
+   "ext": null,
+   "format_id": "",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/tv24.m3u8"
+  }
+ ],
+ "id": "2074790",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/tv24-poster.jpg",
+ "title": "TV24UA Title Here"
+}
+[croatian.film] Extracting URL: https://www.croatian.film/hr/films/72472
+=== croatianfilm ===
+{
+ "__x_forwarded_for_ip": "93.142.60.0",
+ "_type": "url",
+ "id": "1078340774",
+ "ie_key": "Vimeo",
+ "url": "https://player.vimeo.com/video/1078340774#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Fwww.croatian.film%2Fhr%2Ffilms%2F72472%22%7D"
+}
+[MyVideoGe] Extracting URL: https://www.myvideo.ge/v/3941048
+=== myvideoge ===
+{
+ "description": "MyVideoGe description",
+ "dislike_count": 7,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "SD",
+   "height": null,
+   "quality": 0,
+   "tbr": null,
+   "url": "https://cdn.example.com/mv-sd.mp4",
+   "width": null
+  },
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "HD",
+   "height": null,
+   "quality": 1,
+   "tbr": null,
+   "url": "https://cdn.example.com/mv-hd.mp4",
+   "width": null
+  }
+ ],
+ "id": "3941048",
+ "like_count": 56,
+ "thumbnail": "https://cdn.example.com/mv.jpg",
+ "title": "The best prikol",
+ "upload_date": "20200611",
+ "uploader": "chixa33",
+ "view_count": 1234
+}
+[Fifa] Extracting URL: https://www.fifa.com/fifaplus/en/watch/7on10qPcnyLajDDU3ntg6y
+=== fifa ===
+{
+ "categories": [
+  "FIFA Tournaments"
+ ],
+ "description": "FIFA match description",
+ "duration": 8165,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/fifa.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/fifa.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "7on10qPcnyLajDDU3ntg6y",
+ "release_timestamp": 1152403200,
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/fifa.jpg",
+ "title": "Italy v France | Final"
+}
+[Gab] Extracting URL: https://gab.com/SomeBitchIKnow/posts/107163961867310434
+=== gab ===
+{
+ "comment_count": 2,
+ "description": "Gab post content",
+ "duration": 60,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "asr": 128,
+   "fps": 30,
+   "height": 360,
+   "tbr": 1000,
+   "url": "https://cdn.example.com/gab.mp4",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "asr": 128,
+   "fps": 30,
+   "height": 360,
+   "tbr": 500,
+   "url": "https://cdn.example.com/gab-play.mp4",
+   "width": 640
+  }
+ ],
+ "id": "107163961867310434-0",
+ "like_count": 10,
+ "repost_count": 3,
+ "timestamp": 1635163200,
+ "title": "L on Gab",
+ "uploader": "SomeBitchIKnow",
+ "uploader_id": "946600",
+ "uploader_url": "https://gab.com/SomeBitchIKnow"
+}
+[Pornotube] Extracting URL: http://www.pornotube.com/orientation/straight/video/4964/title/weird-hot-and-wet-science
+=== pornotube ===
+{
+ "age_limit": 18,
+ "categories": [
+  "Adult Humor",
+  "Blondes"
+ ],
+ "description": "Pornotube description",
+ "duration": 360,
+ "id": "4964",
+ "thumbnail": "http://pic.aebn.net/dis/t/M123/M123_00000005.jpg",
+ "timestamp": 1417582800,
+ "title": "Weird Hot and Wet Science",
+ "uploader": "Alpha Blue Archives",
+ "url": "https://cdn.example.com/pt.mp4"
+}
+[toggo] Extracting URL: https://www.toggo.de/weihnachtsmann--co-kg/folge/ein-geschenk-fuer-zwei
+[brightcove:new] Extracting URL: http://players.brightcove.net/6057955896001/default_default/index.html?videoId=6084352463001
+=== toggo: ERROR ExtractorError: [brightcove:new] ein-geschenk-fuer-zwei: no fixture: https://players.brightcove.net/6057955896001/default_default/index.min.js; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+[tvnoe] Extracting URL: https://www.tvnoe.cz/porad/43216-outdoor-films-s-mudr-tomasem-kempnym-pomahat-potrebnym-nejen-u-nas
+=== tvnoe ===
+{
+ "description": "TVNoe description here",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tvnoe.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tvnoe.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/tvnoe.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tvnoe.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/tvnoe.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tvnoe.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "43216-outdoor-films-s-mudr-tomasem-kempnym-pomahat-potrebnym-nejen-u-nas",
+ "release_date": "20250531",
+ "series": "Outdoor Films s MUDr. Tomášem Kempným",
+ "thumbnail": "https://www.tvnoe.cz/poster.jpg",
+ "title": "Pomáhat potřebným nejen u nás"
+}
+[GMANetworkVideo] Extracting URL: https://www.gmanetwork.com/fullepisodes/home/running_man_philippines/168677/running-man-philippines-catch-the-thief-full-chapter-2/video?section=home
+=== gmanetwork ===
+{
+ "_type": "url",
+ "id": "28BqW0AXPe0",
+ "ie_key": "Youtube",
+ "url": "28BqW0AXPe0"
+}
+[Ixigua] Extracting URL: https://www.ixigua.com/6996881461559165471/
+=== ixigua ===
+{
+ "description": "Ixigua description",
+ "dislike_count": 3,
+ "duration": 1030,
+ "formats": [],
+ "id": "6996881461559165471",
+ "like_count": 11,
+ "tags": [
+  "video_car"
+ ],
+ "timestamp": 1629088414,
+ "title": "Ixigua Title Here",
+ "uploader": "Ixigua Uploader",
+ "uploader_id": "6480145787",
+ "view_count": 222
+}
+[n-tv.de] Extracting URL: http://www.n-tv.de/mediathek/videos/panorama/Schnee-und-Glaette-fuehren-zu-zahlreichen-Unfaellen-und-Staus-article14438086.html
+=== ntvde ===
+{
+ "alt_title": "Winterchaos",
+ "description": "NTV description here",
+ "duration": 67,
+ "formats": [
+  {
+   "format_id": "http",
+   "url": "https://cdn.example.com/ntv.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/ntv.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/ntv.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/ntv.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ntv.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/ntv.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ntv.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "14438086",
+ "thumbnail": "https://cdn.example.com/ntv.jpg",
+ "timestamp": 1422892797,
+ "title": "Schnee und Glaette Title"
+}
