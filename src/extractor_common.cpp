@@ -134,7 +134,17 @@ Value playlist_from_matches(const std::vector<std::string>& matches,
     Value::Array entries;
     for (const std::string& m : matches) {
         if (!seen.insert(m).second) continue;  // orderedSet
-        entries.push_back(url_result(m, ie_key, std::nullopt, std::nullopt, false, video_kwargs));
+        // Python: url_result(m, ie, **video_kwargs); url_transparent is a
+        // keyword-only arg of url_result, not a plain extra field.
+        bool transparent = false;
+        Value kwargs = video_kwargs.deep_copy();
+        if (kwargs.is_object()) {
+            if (const Value* t = kwargs.find("url_transparent")) {
+                if (t->is_bool()) transparent = t->as_bool();
+                kwargs.erase("url_transparent");
+            }
+        }
+        entries.push_back(url_result(m, ie_key, std::nullopt, std::nullopt, transparent, kwargs));
     }
     return playlist_result(Value(std::move(entries)), playlist_id, playlist_title,
                            std::nullopt, false, extra);
