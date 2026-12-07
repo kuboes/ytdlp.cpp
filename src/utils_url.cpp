@@ -259,7 +259,16 @@ std::optional<std::string> urljoin(const std::string& base, const std::string& p
                 size_t slash = b.path.rfind('/');
                 merged = (slash == std::string::npos ? "" : b.path.substr(0, slash + 1)) + r.path;
             }
-            out.path = remove_dot_segments(merged);
+            // urllib.parse.urljoin collapses consecutive slashes in the
+            // merged (relative) path: urljoin('http://a/b//', 'c') is
+            // 'http://a/b/c', while an absolute '/x//y' path is kept
+            // verbatim. (The merge branch is the only place it happens.)
+            std::string collapsed;
+            for (char c : merged) {
+                if (c == '/' && !collapsed.empty() && collapsed.back() == '/') continue;
+                collapsed += c;
+            }
+            out.path = remove_dot_segments(collapsed);
             out.query = r.query;
         }
     }

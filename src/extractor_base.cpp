@@ -1,13 +1,32 @@
 #include "extractor_base.hpp"
 
+#include "extractor_manifests.hpp"
 #include "pp_metadataparser.hpp"  // PyRegex
 
 namespace ytdlp {
 
+namespace {
+
+ManifestDeps deps_from_ctx(const ExtractContext& ctx) {
+    ManifestDeps d;
+    d.fetch = ctx.fetch;
+    d.warn = ctx.warn;
+    const Value* v = ctx.params.find("dynamic_mpd");
+    if (v && v->is_bool()) d.dynamic_mpd = v->as_bool();
+    const Value* ig = ctx.params.find("ignore_no_formats_error");
+    if (ig && ig->is_bool()) d.ignore_no_formats_error = ig->as_bool();
+    return d;
+}
+
+}  // namespace
+
 std::optional<std::string> ExtractContext::webpage(
     const std::string& url, const std::optional<std::string>& video_id,
-    bool fatal, const std::optional<std::string>& errnote) const {
-    return download_webpage(fetch, url, video_id, errnote, fatal);
+    bool fatal, const std::optional<std::string>& errnote,
+    const std::map<std::string, std::string>& query,
+    const std::map<std::string, std::string>& headers) const {
+    return download_webpage(fetch, url, video_id, errnote, fatal, std::nullopt, headers,
+                            query);
 }
 
 std::optional<Value> ExtractContext::json(
@@ -37,6 +56,64 @@ std::pair<std::vector<Value>, Value> ExtractContext::m3u8_formats_and_subtitles(
     const M3u8Opts& opts) const {
     return extract_m3u8_formats_and_subtitles(fetch, url, video_id, opts, std::nullopt,
                                               std::nullopt, {}, {}, warn);
+}
+
+std::vector<Value> ExtractContext::mpd_formats(
+    const std::string& url, const std::optional<std::string>& video_id,
+    const ManifestOpts& opts) const {
+    return extract_mpd_formats(fetch, url, video_id, deps_from_ctx(*this), opts);
+}
+
+std::pair<std::vector<Value>, Value> ExtractContext::mpd_formats_and_subtitles(
+    const std::string& url, const std::optional<std::string>& video_id,
+    const ManifestOpts& opts) const {
+    return extract_mpd_formats_and_subtitles(fetch, url, video_id, deps_from_ctx(*this),
+                                             opts);
+}
+
+std::vector<Value> ExtractContext::smil_formats(
+    const std::string& url, const std::optional<std::string>& video_id,
+    const ManifestOpts& opts) const {
+    return extract_smil_formats(fetch, url, video_id, deps_from_ctx(*this), opts);
+}
+
+Value ExtractContext::smil_info(const std::string& url,
+                                const std::optional<std::string>& video_id,
+                                const ManifestOpts& opts) const {
+    return extract_smil_info(fetch, url, video_id, deps_from_ctx(*this), opts);
+}
+
+std::vector<Value> ExtractContext::f4m_formats(
+    const std::string& url, const std::optional<std::string>& video_id,
+    const ManifestOpts& opts) const {
+    return extract_f4m_formats(fetch, url, video_id, deps_from_ctx(*this), opts);
+}
+
+std::vector<Value> ExtractContext::ism_formats(
+    const std::string& url, const std::optional<std::string>& video_id,
+    const ManifestOpts& opts) const {
+    return extract_ism_formats(fetch, url, video_id, deps_from_ctx(*this), opts);
+}
+
+std::vector<Value> ExtractContext::akamai_formats(
+    const std::string& url, const std::optional<std::string>& video_id,
+    const std::map<std::string, std::string>& hosts, const ManifestOpts& opts) const {
+    return extract_akamai_formats(fetch, url, video_id, deps_from_ctx(*this), hosts, opts);
+}
+
+std::vector<Value> ExtractContext::wowza_formats(
+    const std::string& url, const std::optional<std::string>& video_id,
+    const std::string& m3u8_entry_protocol,
+    const std::vector<std::string>& skip_protocols) const {
+    return extract_wowza_formats(fetch, url, video_id, deps_from_ctx(*this),
+                                 m3u8_entry_protocol, skip_protocols);
+}
+
+std::vector<Value> ExtractContext::html5_entries(
+    const std::string& base_url, const std::string& webpage,
+    const std::optional<std::string>& video_id, const ManifestOpts& opts) const {
+    return parse_html5_media_entries(base_url, webpage, video_id, deps_from_ctx(*this),
+                                     opts);
 }
 
 std::optional<Value> ExtractContext::search(
@@ -74,6 +151,28 @@ ExtractContext make_context(const WebpageFetcher& fetch, const Value& params,
         opts.m3u8_id = m3u8_id;
         return extract_m3u8_formats_and_subtitles(fetch, url, video_id, opts,
                                                   std::nullopt, std::nullopt, {}, {}, warn);
+    };
+    // Same fatal=False wiring for MPD and SMIL (JWPlayer path in Python).
+    ctx.manifests.mpd = [fetch, warn](const std::string& url,
+                                     const std::optional<std::string>& video_id,
+                                     const std::optional<std::string>& mpd_id) {
+        ManifestDeps deps;
+        deps.fetch = fetch;
+        deps.warn = warn;
+        ManifestOpts opts;
+        opts.fatal = false;
+        opts.mpd_id = mpd_id;
+        return extract_mpd_formats_and_subtitles(fetch, url, video_id, deps, opts);
+    };
+    ctx.manifests.smil = [fetch, warn](const std::string& url,
+                                       const std::optional<std::string>& video_id,
+                                       const std::optional<std::string>&) {
+        ManifestDeps deps;
+        deps.fetch = fetch;
+        deps.warn = warn;
+        ManifestOpts opts;
+        opts.fatal = false;
+        return extract_smil_formats_and_subtitles(fetch, url, video_id, deps, opts);
     };
     return ctx;
 }
@@ -121,11 +220,13 @@ InfoExtractor::match_valid_url(const std::string& url) const {
 
 // Group registration (defined in extractors_group*.cpp).
 void register_group1_extractors(std::vector<std::shared_ptr<InfoExtractor>>& out);
+void register_group2_extractors(std::vector<std::shared_ptr<InfoExtractor>>& out);
 
 std::vector<std::shared_ptr<InfoExtractor>> all_extractors() {
     static std::vector<std::shared_ptr<InfoExtractor>> kExtractors = [] {
         std::vector<std::shared_ptr<InfoExtractor>> out;
         register_group1_extractors(out);
+        register_group2_extractors(out);
         return out;
     }();
     return kExtractors;

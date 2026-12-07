@@ -86,7 +86,7 @@ int main() {
             {"https://mystation.radio.de", "RadioDe"},
             {"https://abc123.webcamera.pl", "Webcamerapl"},
         };
-        CHECK_EQ(all_extractors().size(), 46u);
+        CHECK_EQ(all_extractors().size(), 65u);  // 46 group1 + 19 group2
         for (const auto& [url, key] : cases) {
             const InfoExtractor* ie = find_extractor(url);
             CHECK(ie != nullptr);

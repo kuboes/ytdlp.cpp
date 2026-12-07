@@ -10,8 +10,8 @@
 //
 // Only extractors whose Python _real_extract is expressible with the
 // ported helpers are here. Extractors that need unported machinery
-// (SMIL/MPD/F4M/Wowza manifests, _parse_html5_media_entries, the search
-// framework, login/auth flows) are left out; see README.
+// (login/auth flows, JS evaluation beyond jsinterp, _search_nextjs_*
+// beyond the ported parts) are left out; see README.
 #pragma once
 
 #include <map>
@@ -21,6 +21,7 @@
 #include <vector>
 
 #include "extractor_common.hpp"
+#include "extractor_manifests.hpp"
 #include "extractor_net.hpp"
 #include "infodict.hpp"
 
@@ -34,7 +35,7 @@ struct ExtractContext {
     ScreenFn screen;
     // Manifest callbacks for _parse_jwplayer_formats etc. Defaults to the
     // m3u8 extractor (fatal=False, like Python's jwplayer path); mpd/smil
-    // stay empty until those parsers are ported.
+    // are wired the same way by make_context (see extractor_manifests).
     ManifestExtractors manifests;
 
     // Download helpers (Python: _download_webpage / _download_json /
@@ -42,7 +43,9 @@ struct ExtractContext {
     std::optional<std::string> webpage(
         const std::string& url, const std::optional<std::string>& video_id,
         bool fatal = true,
-        const std::optional<std::string>& errnote = std::nullopt) const;
+        const std::optional<std::string>& errnote = std::nullopt,
+        const std::map<std::string, std::string>& query = {},
+        const std::map<std::string, std::string>& headers = {}) const;
     std::optional<Value> json(
         const std::string& url, const std::optional<std::string>& video_id,
         bool fatal = true, const std::optional<std::string>& errnote = std::nullopt,
@@ -59,6 +62,40 @@ struct ExtractContext {
     std::pair<std::vector<Value>, Value> m3u8_formats_and_subtitles(
         const std::string& url, const std::optional<std::string>& video_id,
         const M3u8Opts& opts = {}) const;
+    // Python: _extract_mpd_formats / _extract_mpd_formats_and_subtitles
+    // (opts carries mpd_id / fatal), _extract_smil_formats / _extract_smil_info,
+    // _extract_f4m_formats, _extract_ism_formats, _extract_akamai_formats,
+    // _extract_wowza_formats, _parse_html5_media_entries.
+    std::vector<Value> mpd_formats(
+        const std::string& url, const std::optional<std::string>& video_id,
+        const ManifestOpts& opts = {}) const;
+    std::pair<std::vector<Value>, Value> mpd_formats_and_subtitles(
+        const std::string& url, const std::optional<std::string>& video_id,
+        const ManifestOpts& opts = {}) const;
+    std::vector<Value> smil_formats(
+        const std::string& url, const std::optional<std::string>& video_id,
+        const ManifestOpts& opts = {}) const;
+    Value smil_info(const std::string& url,
+                    const std::optional<std::string>& video_id,
+                    const ManifestOpts& opts = {}) const;
+    std::vector<Value> f4m_formats(
+        const std::string& url, const std::optional<std::string>& video_id,
+        const ManifestOpts& opts = {}) const;
+    std::vector<Value> ism_formats(
+        const std::string& url, const std::optional<std::string>& video_id,
+        const ManifestOpts& opts = {}) const;
+    std::vector<Value> akamai_formats(
+        const std::string& url, const std::optional<std::string>& video_id,
+        const std::map<std::string, std::string>& hosts = {},
+        const ManifestOpts& opts = {}) const;
+    std::vector<Value> wowza_formats(
+        const std::string& url, const std::optional<std::string>& video_id,
+        const std::string& m3u8_entry_protocol = "m3u8_native",
+        const std::vector<std::string>& skip_protocols = {}) const;
+    std::vector<Value> html5_entries(
+        const std::string& base_url, const std::string& webpage,
+        const std::optional<std::string>& video_id,
+        const ManifestOpts& opts = {}) const;
     // Python: _search_regex / _html_search_regex / _search_json wrappers
     // that pass this context's warn sink.
     std::optional<Value> search(const std::vector<std::string>& patterns,

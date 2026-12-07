@@ -61,6 +61,11 @@ int main() {
     CHECK_EQ(urljoin("http://foo.de/", "//foo.de/a/b/c.txt").value_or(""), "//foo.de/a/b/c.txt");
     CHECK_EQ(urljoin_opt(std::nullopt, std::string("http://foo.de/a/b/c.txt")).value_or(""), "http://foo.de/a/b/c.txt");
     CHECK_EQ(urljoin_opt(std::nullopt, std::string("//foo.de/a/b/c.txt")).value_or(""), "//foo.de/a/b/c.txt");
+    // urllib.parse.urljoin collapses '//' in the merged (relative) path
+    // only; an absolute '/x//y' path keeps its double slash.
+    CHECK_EQ(urljoin("https://cdn.example.com/smil//", "movie.mp4").value_or(""),
+             "https://cdn.example.com/smil/movie.mp4");
+    CHECK_EQ(urljoin("http://foo.de/b/", "/x//y").value_or(""), "http://foo.de/x//y");
     CHECK_EQ(urljoin_opt(std::string(""), std::string("http://foo.de/a/b/c.txt")).value_or(""), "http://foo.de/a/b/c.txt");
     CHECK(urljoin("http://foo.de/", "") == std::nullopt);
     CHECK_EQ(urljoin("http://foo.de/a/b/c.txt", ".././../d.txt").value_or(""), "http://foo.de/d.txt");
