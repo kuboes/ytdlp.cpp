@@ -745,7 +745,35 @@ std::optional<Value> parse_json_ie(const std::string& json_string,
         return parse_json(src);
     } catch (const std::exception& e) {
         if (!ignore_extra) return fail(e.what());
-        // ignore_extra: retry with the text truncated at the last '}'.
+        // ignore_extra (Python: raw_decode, first JSON value only):
+        // truncate at the end of the first balanced value, then retry.
+        size_t start = src.find_first_not_of(" \t\r\n");
+        if (start != std::string::npos && (src[start] == '{' || src[start] == '[')) {
+            char open = src[start];
+            char close = open == '{' ? '}' : ']';
+            int depth = 0;
+            bool in_str = false;
+            bool esc = false;
+            for (size_t i = start; i < src.size(); ++i) {
+                char c = src[i];
+                if (in_str) {
+                    if (esc) esc = false;
+                    else if (c == '\\') esc = true;
+                    else if (c == '"') in_str = false;
+                    continue;
+                }
+                if (c == '"') in_str = true;
+                else if (c == open) ++depth;
+                else if (c == close && --depth == 0) {
+                    try {
+                        return parse_json(src.substr(0, i + 1));
+                    } catch (const std::exception&) {
+                        break;
+                    }
+                }
+            }
+        }
+        // Legacy fallback: retry with the text truncated at the last '}'.
         size_t last = src.rfind('}');
         if (last != std::string::npos && last + 1 < src.size()) {
             try {
