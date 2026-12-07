@@ -58,7 +58,9 @@ int main() {
     CHECK_EQ(urljoin("http://foo.de", "/a/b/c.txt").value_or(""), "http://foo.de/a/b/c.txt");
     CHECK_EQ(urljoin("http://foo.de", "a/b/c.txt").value_or(""), "http://foo.de/a/b/c.txt");
     CHECK_EQ(urljoin("http://foo.de/", "http://foo.de/a/b/c.txt").value_or(""), "http://foo.de/a/b/c.txt");
-    CHECK_EQ(urljoin("http://foo.de/", "//foo.de/a/b/c.txt").value_or(""), "//foo.de/a/b/c.txt");
+    // Protocol-relative inherits the base scheme (urllib.parse.urljoin);
+    // the old expectation ("//foo.de/...") was wrong vs Python.
+    CHECK_EQ(urljoin("http://foo.de/", "//foo.de/a/b/c.txt").value_or(""), "http://foo.de/a/b/c.txt");
     CHECK_EQ(urljoin_opt(std::nullopt, std::string("http://foo.de/a/b/c.txt")).value_or(""), "http://foo.de/a/b/c.txt");
     CHECK_EQ(urljoin_opt(std::nullopt, std::string("//foo.de/a/b/c.txt")).value_or(""), "//foo.de/a/b/c.txt");
     // urllib.parse.urljoin collapses '//' in the merged (relative) path

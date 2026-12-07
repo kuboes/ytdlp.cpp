@@ -45,10 +45,16 @@ int main() {
     CHECK(!never.suitable("https://example.com/anything"));
     CHECK_THROWS(never.match_valid_url("https://example.com/anything"));
     // Registry is non-empty and every entry has a usable key + pattern.
+    // Embed-only extractors (Python _VALID_URL = False) have no pattern.
+    static const std::vector<std::string> kEmbedOnly = {
+        "SibnetEmbed", "Viously", "CamtasiaEmbed", "ElementorEmbed",
+    };
     CHECK(!all_extractors().empty());
     for (const auto& e : all_extractors()) {
         CHECK(!e->ie_key().empty());
-        CHECK(!e->valid_url().empty());
+        bool embed_only = false;
+        for (const auto& k : kEmbedOnly) embed_only |= (e->ie_key() == k);
+        CHECK(embed_only || !e->valid_url().empty());
     }
     // Dispatch through a real registered extractor.
     auto ctx = make_context([](const FetchRequest&) -> std::optional<FetchResult> {

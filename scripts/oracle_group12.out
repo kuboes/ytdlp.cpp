@@ -1,0 +1,1352 @@
+=== sibnet ===
+[
+ {
+  "_type": "url",
+  "url": "https://video.sibnet.ru/shell.php?videoid=1887072"
+ }
+]
+=== viously ===
+[
+ {
+  "categories": [
+   "motors"
+  ],
+  "description": "Turbo description here",
+  "duration": 3716,
+  "formats": [
+   {
+    "acodec": "mp4a.40.2",
+    "dynamic_range": null,
+    "ext": "mp4",
+    "format_id": "800",
+    "format_index": null,
+    "fps": null,
+    "has_drm": false,
+    "height": 360,
+    "manifest_url": "https://www.viously.com/video/hls/F_xQzS2jwb3/index.m3u8",
+    "preference": null,
+    "protocol": "m3u8_native",
+    "quality": null,
+    "tbr": 800.0,
+    "url": "https://www.viously.com/video/hls/F_xQzS2jwb3/low.m3u8",
+    "vcodec": "avc1.4d401e",
+    "width": 640
+   },
+   {
+    "acodec": "mp4a.40.2",
+    "dynamic_range": null,
+    "ext": "mp4",
+    "format_id": "2500",
+    "format_index": null,
+    "fps": null,
+    "has_drm": false,
+    "height": 720,
+    "manifest_url": "https://www.viously.com/video/hls/F_xQzS2jwb3/index.m3u8",
+    "preference": null,
+    "protocol": "m3u8_native",
+    "quality": null,
+    "tbr": 2500.0,
+    "url": "https://www.viously.com/video/hls/F_xQzS2jwb3/high.m3u8",
+    "vcodec": "avc1.64001f",
+    "width": 1280
+   }
+  ],
+  "id": "F_xQzS2jwb3",
+  "timestamp": 1679961600,
+  "title": "Turbo du 07/09/2014 : Renault Twingo 3"
+ }
+]
+=== camtasia: ERROR AttributeError: 'xml.etree.ElementTree.Element' object has no attribute 'getchildren'
+=== elementor ===
+[
+ {
+  "_type": "url",
+  "ie_key": "Youtube",
+  "url": "https://www.youtube.com/watch?v=KgzuxwuQwM4"
+ },
+ {
+  "_type": "url",
+  "ie_key": "Youtube",
+  "url": "https://www.youtube.com/watch?v=AAAAAAAAAAA"
+ },
+ {
+  "_type": "url",
+  "ie_key": "Vimeo",
+  "url": "https://vimeo.com/123456789"
+ },
+ {
+  "id": "tab1",
+  "title": "Tab One",
+  "url": "https://cdn.example.com/el-hosted.mp4"
+ }
+]
+[ivideon] Extracting URL: https://www.ivideon.com/tv/camera/100-916ca13b5c4ad9f564266424a026386d/0/
+=== ivideon ===
+{
+ "description": "Cashier camera description",
+ "formats": [
+  {
+   "ext": "flv",
+   "format_id": "low",
+   "quality": 0,
+   "url": "https://streaming.ivideon.com/flv/live?server=100-916ca13b5c4ad9f564266424a026386d&camera=0&sessionId=demo&q=0"
+  },
+  {
+   "ext": "flv",
+   "format_id": "mid",
+   "quality": 1,
+   "url": "https://streaming.ivideon.com/flv/live?server=100-916ca13b5c4ad9f564266424a026386d&camera=0&sessionId=demo&q=1"
+  },
+  {
+   "ext": "flv",
+   "format_id": "hi",
+   "quality": 2,
+   "url": "https://streaming.ivideon.com/flv/live?server=100-916ca13b5c4ad9f564266424a026386d&camera=0&sessionId=demo&q=2"
+  }
+ ],
+ "id": "100-916ca13b5c4ad9f564266424a026386d",
+ "is_live": true,
+ "title": "Kassa 2024-01-02 03:04"
+}
+[Saitosan] Extracting URL: http://www.saitosan.net/bview.html?id=10031846
+=== saitosan ===
+{
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/sai/av.m3u8"
+  }
+ ],
+ "id": "10031846",
+ "is_live": true,
+ "thumbnail": "https://cdn.example.com/sai/thumb",
+ "title": "Test Saitosan",
+ "uploader": "Test Saitosan"
+}
+[NetAppVideo] Extracting URL: https://media.netapp.com/video-detail/da25fc01-82ad-5284-95bc-26920200a222/seamless-storage-for-modern-kubernetes-deployments
+=== netapp_video ===
+{
+ "_type": "url_transparent",
+ "description": "NetApp video description",
+ "id": "1843620950167202073",
+ "ie_key": "BrightcoveNew",
+ "timestamp": 1758189600,
+ "title": "Seamless storage for modern Kubernetes deployments",
+ "url": "https://players.brightcove.net/6255154784001/default_default/index.html?videoId=1843620950167202073"
+}
+[NetAppCollection] Extracting URL: https://media.netapp.com/collection/9820e190-f2a6-47ac-9c0a-98e5e64234a4
+=== netapp_collection ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url_transparent",
+   "description": "First video",
+   "id": "111",
+   "ie_key": "BrightcoveNew",
+   "timestamp": 1758189600,
+   "title": "Collection Video One",
+   "url": "https://players.brightcove.net/6255154784001/default_default/index.html?videoId=111"
+  },
+  {
+   "_type": "url_transparent",
+   "description": "Second video",
+   "id": "222",
+   "ie_key": "BrightcoveNew",
+   "timestamp": 1758276000,
+   "title": "Collection Video Two",
+   "url": "https://players.brightcove.net/6255154784001/default_default/index.html?videoId=222"
+  }
+ ],
+ "id": "9820e190-f2a6-47ac-9c0a-98e5e64234a4",
+ "title": "Featured sessions"
+}
+[Funker530] Extracting URL: https://funker530.com/video/azov-patrol-caught-in-open-under-automatic-grenade-launcher-fire/
+=== funker530 ===
+{
+ "_type": "url_transparent",
+ "description": "Funker description here",
+ "ie_key": "RumbleEmbed",
+ "url": "https://rumble.com/embed/v5pv5f"
+}
+[IslamChannel] Extracting URL: https://watch.islamchannel.tv/watch/38604310
+=== islamchannel ===
+{
+ "description": "Islam description here",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/islam/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/islam/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/islam/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/islam/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "38604310",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "ext": "jpg",
+   "id": "unscaled",
+   "preference": 2,
+   "url": "https://cdn.example.com/islam-poster.jpg"
+  },
+  {
+   "ext": "jpg",
+   "id": "orig",
+   "preference": 1,
+   "url": "https://cdn.example.com/islam-poster.jpg?x=1"
+  }
+ ],
+ "title": "Omar - Young Omar"
+}
+[KelbyOne] Extracting URL: https://members.kelbyone.com/course/glyn-dewis-mastering-selections/
+=== kelbyone ===
+{
+ "_type": "playlist",
+ "description": "Kelby course description",
+ "entries": [
+  {
+   "description": "Kelby trailer description",
+   "duration": 90,
+   "formats": [
+    {
+     "ext": null,
+     "format_id": "",
+     "format_index": null,
+     "has_drm": false,
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "url": "https://cdn.example.com/kelby.m3u8"
+    },
+    {
+     "format_id": "720p",
+     "height": 720,
+     "url": "https://cdn.example.com/kelby-720.mp4",
+     "width": 1280
+    },
+    {
+     "format_id": "Audio",
+     "url": "https://cdn.example.com/kelby-audio.mp4",
+     "vcodec": "none"
+    }
+   ],
+   "id": "MkiOnLqK",
+   "subtitles": {
+    "en": [
+     {
+      "url": "https://cdn.example.com/kelby-en.vtt"
+     }
+    ]
+   },
+   "thumbnail": "https://cdn.example.com/kelby.jpg",
+   "thumbnails": [
+    {
+     "url": "https://cdn.example.com/kelby-thumb.jpg",
+     "width": 720
+    }
+   ],
+   "timestamp": 1601568639,
+   "title": "Trailer - Mastering Selections in Photoshop"
+  }
+ ],
+ "id": "glyn-dewis-mastering-selections",
+ "title": "Mastering Selections in Photoshop"
+}
+[mangomolo:video] Extracting URL: https://player.mangomolo.com/v1/video?id=29431242&user_id=168&signature=x
+=== mangomolo_video ===
+{
+ "duration": 300,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/mango/playlist.m3u8"
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/mango/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/mango/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mango/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/mango/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/mango/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mango/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "format_id": "rtmp",
+   "protocol": "rtmp",
+   "url": "rtmp://cdn.example.com/mango"
+  }
+ ],
+ "id": "29431242",
+ "is_live": false,
+ "title": "29431242",
+ "uploader_id": "168"
+}
+[mangomolo:live] Extracting URL: https://player.mangomolo.com/v1/live?channelid=MTIzNDU%3D
+=== mangomolo_live ===
+{
+ "duration": 300,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8",
+   "quality": null,
+   "url": "https://cdn.example.com/mango/playlist.m3u8"
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/mango/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/mango/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mango/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/mango/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/mango/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mango/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "format_id": "rtmp",
+   "protocol": "rtmp",
+   "url": "rtmp://cdn.example.com/mango"
+  }
+ ],
+ "id": "12345",
+ "is_live": true,
+ "title": "12345",
+ "uploader_id": "168"
+}
+=== mangomolo_embed ===
+[
+ {
+  "_type": "url_transparent",
+  "id": "29431242",
+  "ie_key": "MangomoloVideo",
+  "uploader": "example.com",
+  "url": "https://player.mangomolo.com/v1/video?id=29431242&user_id=168"
+ }
+]
+[PandaTv] Extracting URL: https://www.pandalive.co.kr/play/bebenim
+=== pandatv ===
+{
+ "channel": "PandaUser",
+ "concurrent_view_count": 1234,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/panda/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/panda/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/panda/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/panda/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "http_headers": {
+  "Origin": "https://www.pandalive.co.kr"
+ },
+ "id": "bebenim",
+ "is_live": true,
+ "like_count": 56,
+ "release_timestamp": 1704164645,
+ "thumbnail": "https://cdn.example.com/panda.jpg",
+ "title": "Panda Live Title"
+}
+[Vidly] Extracting URL: https://vid.ly/2i3o9j/embed
+=== vidly ===
+{
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "http-sd",
+   "url": "https://cdn.example.com/vidly-sd.mp4"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "http-hd",
+   "url": "https://cdn.example.com/vidly-hd.mp4"
+  },
+  {
+   "ext": null,
+   "format_id": "",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://d3fenhwk93s16g.cloudfront.net/2i3o9j/hls.m3u8"
+  }
+ ],
+ "id": "2i3o9j",
+ "title": "2i3o9j"
+}
+[Whyp] Extracting URL: https://www.whyp.it/tracks/18337/home-page-example-track-b4kq7
+=== whyp ===
+{
+ "description": "Whyp track description",
+ "display_id": "example-track",
+ "duration": 135.63,
+ "formats": [
+  {
+   "filesize": 12345,
+   "format_id": "audio",
+   "http_headers": {
+    "Referer": "https://whyp.it/"
+   },
+   "quality": -1,
+   "url": "https://cdn.example.com/whyp-audio.flac",
+   "vcodec": "none"
+  },
+  {
+   "filesize": 111,
+   "format_id": "lossy",
+   "http_headers": {
+    "Referer": "https://whyp.it/"
+   },
+   "quality": -1,
+   "url": "https://cdn.example.com/whyp-lossy.mp3",
+   "vcodec": "none"
+  },
+  {
+   "filesize": 222,
+   "format_id": "lossless",
+   "http_headers": {
+    "Referer": "https://whyp.it/"
+   },
+   "quality": 10,
+   "url": "https://cdn.example.com/whyp-lossless.flac",
+   "vcodec": "none"
+  }
+ ],
+ "id": "18337",
+ "thumbnail": "https://cdn.example.com/whyp.jpg",
+ "timestamp": 1643191200,
+ "title": "Example Track",
+ "uploader": "Brad",
+ "uploader_id": "1"
+}
+[Canalsurmas] Extracting URL: https://www.canalsurmas.es/videos/44006-el-gran-queo-1-lora-del-rio-sevilla-20072014
+=== canalsurmas ===
+{
+ "description": "Canal description here",
+ "duration": 123.4,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/canal/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/canal/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/canal/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/canal/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "url": "https://cdn.example.com/canal-direct.mp4"
+  }
+ ],
+ "id": "44006",
+ "subtitles": {},
+ "tags": [
+  "sevilla",
+  "lora"
+ ],
+ "thumbnail": "https://cdn.example.com/canal.jpg",
+ "timestamp": 1648116000,
+ "title": "Lora del Rio (Sevilla)"
+}
+[CtsNews] Extracting URL: http://news.cts.com.tw/cts/international/201501/201501291578109.html
+=== ctsnews ===
+{
+ "description": "CTS description here",
+ "id": "201501291578109",
+ "thumbnail": "https://cdn.example.com/cts.jpg",
+ "timestamp": 1422504000,
+ "title": "CTS News Title",
+ "url": "https://cdn.example.com/cts.mp4"
+}
+[CtsNews] Extracting URL: http://news.cts.com.tw/cts/money/201501/201501291578003.html
+[CtsNews] Not CTSPlayer video, trying Youtube...
+=== ctsnews_yt ===
+{
+ "_type": "url",
+ "ie_key": "Youtube",
+ "url": "https://www.youtube.com/embed/OVbfO7d0_hQ"
+}
+[DailyMail] Extracting URL: http://www.dailymail.co.uk/video/tvshowbiz/video-1295863/test.html
+=== dailymail ===
+{
+ "description": "DM description here",
+ "formats": [
+  {
+   "container": "MP4",
+   "ext": null,
+   "format_id": "https-2",
+   "height": 720,
+   "protocol": "https",
+   "tbr": 2,
+   "url": "https://cdn.example.com/dm-720.mp4",
+   "vcodec": "h264",
+   "width": 1280
+  },
+  {
+   "container": "M2TS",
+   "ext": "mp4",
+   "format_id": "hls-1",
+   "height": 360,
+   "protocol": "m3u8_native",
+   "tbr": 1,
+   "url": "https://cdn.example.com/dm-hls.m3u8",
+   "vcodec": "h264",
+   "width": 640
+  }
+ ],
+ "id": "1295863",
+ "thumbnail": "https://cdn.example.com/dm.jpg",
+ "title": "DM Title Here"
+}[debug] Using fake IP 53.225.173.5 (DE) as X-Forwarded-For
+WARNING: [MBN] unable to extract content cls cd; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+
+[Ina] Extracting URL: https://www.ina.fr/video/I12055569/francois-hollande-je-crois-que-c-est-clair-video.html
+=== ina ===
+{
+ "description": "Ina description here",
+ "duration": 123,
+ "ext": "mp4",
+ "id": "I12055569",
+ "thumbnail": "https://cdn.example.com/ina.jpg",
+ "title": "Ina Title Here",
+ "upload_date": "20070712",
+ "url": "https://cdn.example.com/ina.mp4"
+}
+[ListenNotes] Extracting URL: https://www.listennotes.com/podcasts/thriving-on-overload/tim-oreilly-on-noticing-KrDgvNb_u1n/
+=== listennotes ===
+{
+ "cast": [
+  "Tim O'Reilly",
+  "Ross Dawson"
+ ],
+ "channel": "Amplifying Cognition",
+ "channel_id": "ed84wITivxF",
+ "channel_url": "https://www.listennotes.com/podcasts/amplifying-cognition-ross-dawson-ed84wITivxF/",
+ "description": "ListenNotes description here",
+ "duration": 2215,
+ "episode_id": "e1312583fa7b4e24acfbb5131050be00",
+ "id": "KrDgvNb_u1n",
+ "thumbnail": "https://cdn.example.com/ln.jpg",
+ "title": "Tim O'Reilly on noticing",
+ "url": "https://cdn.example.com/ln.mp3"
+}
+[Noz] Extracting URL: http://www.noz.de/video/25151/32-test
+=== noz ===
+{
+ "description": "Noz description here",
+ "duration": 215,
+ "formats": [
+  {
+   "format_id": "http-1",
+   "format_name": "HD",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/noz-720.mp4",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/noz.m3u8"
+  }
+ ],
+ "id": "25151",
+ "thumbnail": "https://cdn.example.com/noz.jpg",
+ "title": "Noz Title Here"
+}
+[Tele13] Extracting URL: http://www.t13.cl/videos/actualidad/el-circulo-de-hierro-de-michelle-bachelet-en-su-regreso-a-la-moneda
+=== tele13 ===
+{
+ "description": "Tele13 description here",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "SD",
+   "quality": 1,
+   "url": "https://cdn.example.com/t13-sd.mp4"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/t13.m3u8"
+  }
+ ],
+ "id": "el-circulo-de-hierro-de-michelle-bachelet-en-su-regreso-a-la-moneda",
+ "thumbnail": "https://cdn.example.com/t13.jpg",
+ "title": "Tele13 Title Here"
+}
+[CamFMShow] Extracting URL: https://camfm.co.uk/shows/soul-mining/
+=== camfm_show ===
+{
+ "_type": "playlist",
+ "description": "CamFM show description here",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "CamFMEpisode",
+   "url": "https://camfm.co.uk/player/43336"
+  },
+  {
+   "_type": "url",
+   "ie_key": "CamFMEpisode",
+   "url": "https://camfm.co.uk/player/43337"
+  }
+ ],
+ "id": "soul-mining",
+ "thumbnail": "https://camfm.co.uk/images/soul.jpg",
+ "title": "Soul Mining"
+}
+[CamFMEpisode] Extracting URL: https://camfm.co.uk/player/43336
+=== camfm_episode ===
+{
+ "categories": [],
+ "description": "Show\nEpisode description here >Aired at 19:00 Tue 16/05/2023Entertainment",
+ "formats": [
+  {
+   "ext": "mp3",
+   "http_headers": {
+    "Referer": "https://audio.camfm.co.uk"
+   },
+   "url": "https://audio.camfm.co.uk/ep43336.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "43336",
+ "series": "AITAA: Am I the Agony Aunt?y",
+ "thumbnail": "https://cdn.example.com/camfm.jpg",
+ "timestamp": 1684263600,
+ "title": "AITAA: Am I the Agony Aunt?y - 19:00 Tue 16/05/2023",
+ "was_live": true
+}
+[PolsatGo] Extracting URL: https://polsatgo.pl/wideo/seriale/swiat-wedlug-kiepskich/5024045/sezon-1/5028300/swiat-wedlug-kiepskich-odcinek-88/4121
+=== polsatgo ===
+{
+ "age_limit": 12,
+ "formats": [
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/polsat-720.mp4"
+  }
+ ],
+ "id": "4121",
+ "title": "Polsat Title Here"
+}
+[Sport5] Extracting URL: http://vod.sport5.co.il/?Vc=147&Vi=176331&Page=1
+=== sport5 ===
+{
+ "categories": [
+  "Sports",
+  "Football"
+ ],
+ "description": "Sport5 description here",
+ "duration": 228,
+ "formats": [
+  {
+   "ext": "mp4",
+   "height": 720,
+   "url": "https://cdn.example.com/sport5-720.mp4",
+   "vbr": 2500,
+   "width": 1280
+  }
+ ],
+ "id": "abc-123",
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/sport5.jpg",
+   "width": 640
+  }
+ ],
+ "title": "Sport5 Title Here"
+}
+[Lnk] Extracting URL: https://lnk.lt/zinios/79791
+=== lnk ===
+{
+ "description": "LNK description here",
+ "duration": 233,
+ "episode_number": 13431,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/lnk/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/lnk/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/lnk/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/lnk/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "79791",
+ "series": "Naujausi ziniu reportazai",
+ "subtitles": {},
+ "thumbnail": "https://lnk.lt/all-images/poster.jpg",
+ "title": "LNK Title Here",
+ "upload_date": "20191123",
+ "view_count": 1234
+}
+[Cracked] Extracting URL: https://www.cracked.com/video_19070_if-animal-actors-got-e21-true-hollywood-stories.html
+=== cracked ===
+{
+ "comment_count": 56,
+ "description": "Cracked description here",
+ "height": 720,
+ "id": "19070",
+ "timestamp": 1404950400,
+ "title": "Cracked Title Here",
+ "url": "https://cdn.example.com/cracked_1280X720.mp4",
+ "view_count": 1234,
+ "width": 1280
+}
+[Cracked] Extracting URL: https://www.cracked.com/video_19006_4-plot-holes-you-didnt-notice-in-your-favorite-movies.html
+=== cracked_yt ===
+{
+ "_type": "url",
+ "ie_key": "Youtube",
+ "url": "https://www.youtube.com/embed/EjI00A3rZD0"
+}
+[hrfernsehen] Extracting URL: https://www.hessenschau.de/tv-sendung/hessenschau-vom-26082020,video-130546.html
+=== hrfensehen ===
+{
+ "__x_forwarded_for_ip": "53.225.173.5",
+ "description": "HRF description here",
+ "duration": 1654,
+ "formats": [
+  {
+   "format_id": "720p",
+   "fps": 25,
+   "height": 480,
+   "tbr": 1000,
+   "url": "https://cdn.example.com/hrf-720x480-25p-1000kbit.mp4",
+   "width": 720
+  },
+  {
+   "format_id": "1080p",
+   "fps": 25,
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/hrf-1080x720-25p-2500kbit.mp4",
+   "width": 1080
+  }
+ ],
+ "id": "130546",
+ "subtitles": {
+  "de": [
+   {
+    "url": "https://cdn.example.com/hrf-de.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/hrf.jpg",
+ "timestamp": 1598400000,
+ "title": "HRF Title Here"
+}
+[faz.net] Extracting URL: http://www.faz.net/multimedia/videos/stockholm-chemie-nobelpreis-fuer-drei-amerikanische-forscher-12610585.html
+=== faz ===
+{
+ "description": "FAZ description here",
+ "duration": 123,
+ "formats": [
+  {
+   "format_id": "low",
+   "height": 360,
+   "quality": 0,
+   "tbr": 500,
+   "url": "https://cdn.example.com/faz-low_640x360_500.mp4",
+   "vcodec": "h264",
+   "width": 640
+  },
+  {
+   "format_id": "high",
+   "height": 720,
+   "quality": 1,
+   "tbr": 1500,
+   "url": "https://cdn.example.com/faz-high_1280x720_1500.mp4",
+   "vcodec": "h264",
+   "width": 1280
+  }
+ ],
+ "id": "12610585",
+ "thumbnail": "https://cdn.example.com/faz.jpg",
+ "title": "FAZ Title Here"
+}
+[MBN] Extracting URL: https://www.mbn.co.kr/vod/programContents/previewlist/861/5433/1276155
+=== mbn ===
+{
+ "duration": 3891,
+ "episode_number": 19,
+ "formats": [
+  {
+   "ext": null,
+   "format_id": "",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/mbn/manifest.m3u8"
+  }
+ ],
+ "id": "1276155",
+ "release_date": "20210703",
+ "series": "MBN Series Name",
+ "thumbnail": "https://cdn.example.com/mbn.jpg",
+ "title": "MBN Title Here"
+}
+[Parler] Extracting URL: https://parler.com/feed/df79fdba-07cc-48fe-b085-3293897520d7
+=== parler ===
+{
+ "comment_count": 5,
+ "description": "Parler description here",
+ "id": "df79fdba-07cc-48fe-b085-3293897520d7",
+ "repost_count": 2,
+ "thumbnail": "https://cdn.example.com/parler.jpg",
+ "timestamp": 1659780000,
+ "title": "Parler Title Here",
+ "uploader": "Tulsi Gabbard",
+ "uploader_id": "TulsiGabbard",
+ "uploader_url": "https://parler.com/TulsiGabbard",
+ "url": "https://cdn.example.com/parler.mp4",
+ "view_count": 100
+}
+[Parler] Extracting URL: https://parler.com/feed/aaaaaaaa-1111-2222-3333-444444444444
+=== parler_link ===
+{
+ "_type": "url",
+ "ie_key": "Youtube",
+ "url": "https://www.youtube.com/watch?v=r5vkSaz8PxQ"
+}
+[Lumni] Extracting URL: https://www.lumni.fr/video/l-homme-et-son-environnement-dans-la-revolution-industrielle
+=== lumni ===
+{
+ "_type": "url",
+ "id": "d2b9a4e5-a526-495b-866c-ab72737e3645",
+ "ie_key": "FranceTV",
+ "url": "francetv:d2b9a4e5-a526-495b-866c-ab72737e3645#__youtubedl_smuggle=%7B%22hostname%22%3A+%22www.lumni.fr%22%7D"
+}
+[HuffPost] Extracting URL: http://live.huffingtonpost.com/r/segment/legalese-it/52dd3e4b02a7602131000677
+=== huffpost ===
+{
+ "description": "HuffPost description here",
+ "duration": 1549,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/hp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/hp/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/hp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/hp/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format": "mp4",
+   "format_id": "mp4",
+   "url": "https://cdn.example.com/hp.mp4",
+   "vcodec": null
+  }
+ ],
+ "id": "52dd3e4b02a7602131000677",
+ "thumbnails": [
+  {
+   "resolution": "320x180",
+   "url": "https://cdn.example.com/hp-320x180.jpg"
+  },
+  {
+   "resolution": "640x360",
+   "url": "https://cdn.example.com/hp-640x360.jpg"
+  }
+ ],
+ "title": "HuffPost Title Here",
+ "upload_date": "20140124"
+}
+[stvr] Extracting URL: https://www.stvr.sk/televizia/archiv/8249/63118
+=== rtvs ===
+{
+ "description": "RTVS description here",
+ "display_id": "63118",
+ "duration": 4986,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/rtvs/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/rtvs/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/rtvs/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/rtvs/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "63118",
+ "thumbnail": "https://cdn.example.com/rtvs.jpg",
+ "timestamp": 1428573600,
+ "title": "RTVS Title Here"
+}
+[stv:player] Extracting URL: https://player.stv.tv/episode/4125/jennifer-saunders-memory-lane
+=== stv ===
+{
+ "_type": "url_transparent",
+ "description": "STV description here",
+ "duration": 123.456,
+ "id": "5333973339001",
+ "ie_key": "BrightcoveNew",
+ "series": "Programme Name",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/stv-en.vtt"
+   }
+  ]
+ },
+ "url": "http://players.brightcove.net/1486976045/default_default/index.html?videoId=5333973339001#__youtubedl_smuggle=%7B%22geo_countries%22%3A+%5B%22GB%22%5D%7D",
+ "view_count": 42
+}

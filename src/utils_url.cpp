@@ -231,7 +231,15 @@ std::string base_url(const std::string& url) {
 std::optional<std::string> urljoin(const std::string& base, const std::string& path) {
     if (path.empty()) return std::nullopt;
     static const std::regex scheme_rel(R"(^(?:[a-zA-Z][a-zA-Z0-9+-.]*:)?//)");
-    if (std::regex_search(path, scheme_rel)) return path;
+    if (std::regex_search(path, scheme_rel)) {
+        // Protocol-relative ("//host/..."): urllib.parse.urljoin inherits
+        // the base scheme. A URL with an explicit scheme is returned as-is.
+        if (path.rfind("//", 0) == 0) {
+            ParsedUrl b = url_parse(base);
+            if (!b.scheme.empty()) return b.scheme + ":" + path;
+        }
+        return path;
+    }
     static const std::regex base_ok(R"(^(?:https?:)?//)");
     if (!std::regex_search(base, base_ok)) return std::nullopt;
     // urllib.parse.urljoin
