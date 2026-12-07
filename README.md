@@ -4,7 +4,8 @@
 方針: 2026-12-07 の本人指示「もう全部c++にしちゃえ」で、コア
 (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/` /
 `utils/_utils.py` / `jsinterp.py`) も含めて全部 Muse が移植する。
-未着手は `YoutubeDL.py` 本体・`extractor/`・`downloader/` の残り
+未着手は `YoutubeDL.py` 本体 (報告・出力コア＋outtmpl 純粋ヘルパは
+2026-12-07 第4弾で着手済み)・`extractor/`・`downloader/` の残り
 (`rtmp.py` / `websocket.py` / `mhtml.py` / `niconico.py` /
 `fc2.py` / `soop.py` / `bunnycdn.py` / `youtube_live_chat.py` —
 ライブ系・外部プロトコル特化のもの)。`postprocessor/` は全9ファイル完了。
@@ -63,13 +64,14 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | downloader_http | `yt_dlp/downloader/http.py` (376行) | `src/downloader_http.{hpp,cpp}` (UrlOpener 注入式) | `tests/test_downloader_http.cpp` (39 checks) |
 | downloader_fragment | `yt_dlp/downloader/fragment.py` (526行) | `src/downloader_fragment.{hpp,cpp}` | `tests/test_downloader_fragment.cpp` (33 checks) |
 | downloader_external | `yt_dlp/downloader/external.py` (593行) | `src/downloader_external.{hpp,cpp}` (curl/axel/wget/aria2c/httpie/ffmpeg、ProcessRunner 注入式) | `tests/test_downloader_external.cpp` (84 checks) |
-| downloader_registry | `yt_dlp/downloader/__init__.py` (130行) + `utils/_utils.py` の `determine_protocol` | `src/downloader_registry.{hpp,cpp}`, `src/utils_url.{hpp,cpp}` | `tests/test_downloader_registry.cpp` (43 checks) |
+| downloader_registry | `yt_dlp/downloader/__init__.py` (130行) + `utils/_utils.py` の `determine_protocol` | `src/downloader_registry.{hpp,cpp}`, `src/utils_url.{hpp,cpp}` | `tests/test_downloader_registry.cpp` (44 checks) |
 | downloader_hls | `yt_dlp/downloader/hls.py` (409行) | `src/downloader_hls.{hpp,cpp}` (WebVTT の pack/finish 付き) | `tests/test_downloader_hls.cpp` (78 checks) |
 | downloader_dash | `yt_dlp/downloader/dash.py` (95行) | `src/downloader_dash.{hpp,cpp}` | `tests/test_downloader_dash.cpp` (30 checks) |
 | downloader_f4m | `yt_dlp/downloader/f4m.py` (427行) | `src/downloader_f4m.{hpp,cpp}` (FLV/ABST パーサ内蔵) | `tests/test_downloader_f4m.cpp` (47 checks) |
 | downloader_ism | `yt_dlp/downloader/ism.py` (283行) | `src/downloader_ism.{hpp,cpp}` (PIFF ヘッダ生成付き) | `tests/test_downloader_ism.cpp` (36 checks) |
 | pp_ffmpeg | `yt_dlp/postprocessor/ffmpeg.py` (1,182行) | `src/pp_ffmpeg.{hpp,cpp}` (全サブクラス、ProcessRunner 注入式) | `tests/test_pp_ffmpeg.cpp` (116 checks) |
 | embedthumbnail | `yt_dlp/postprocessor/embedthumbnail.py` | `src/pp_embedthumbnail.{hpp,cpp}` (AtomicParsley 注入式、mutagen は未対応) | `tests/test_embedthumbnail.cpp` (28 checks) |
+| youtubedl (第1弾) | `yt_dlp/YoutubeDL.py` (4,552行) の報告・出力コア＋outtmpl 純粋ヘルパ | `src/youtubedl.{hpp,cpp}` (YdlSinks 注入式) | `tests/test_youtubedl.cpp` (87 checks) |
 | utils_html | `yt_dlp/utils/_utils.py` の HTML 系 | `src/utils_html.{hpp,cpp}`, `src/html_entities.hpp` (CPython の `html.entities` から生成) | `tests/test_utils_html.cpp` (84 checks) |
 | traversal | `yt_dlp/utils/traversal.py` (477行) | `src/traversal.{hpp,cpp}` | `tests/test_traversal.cpp` (174 checks) |
 | postprocessor (共通基盤) | `yt_dlp/postprocessor/common.py` (215行) + `utils/_utils.py` の一部 (hyphenate_date / shell_quote / write_xattr / prepend_extension / cli_configuration_args) | `src/postprocessor.{hpp,cpp}`, `src/infodict.{hpp,cpp}` (JSON Value 型) | `tests/test_postprocessor.cpp` (54 checks) |
@@ -81,7 +83,7 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | modify_chapters | `yt_dlp/postprocessor/modify_chapters.py` (336行) + `ffmpeg.py` の純粋部分 (`_quote_for_ffmpeg` / `_concat_spec`) | `src/pp_modify_chapters.{hpp,cpp}` | `tests/test_modify_chapters.cpp` (152 checks) |
 | plugins | `yt_dlp/plugins.py` (247行) | `src/plugins.{hpp,cpp}` | `tests/test_plugins.cpp` (31 checks) |
 
-合計 4,628 checks、全て通過 (2026-12-07)。
+合計 4,716 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -214,7 +216,10 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
     (該当なし)。
   - help の端末幅は `COLUMNS` → ioctl → 80 の順で取得 (Python の
     `shutil.get_terminal_size()` と同等)。
-- 次の候補: `YoutubeDL.py` 本体、`extractor/`、`downloader/` の残り
+- 次の候補: `YoutubeDL.py` 本体 (次は `prepare_outtmpl` /
+  `evaluate_outtmpl` / `prepare_filename` のテンプレートエンジン、
+  `extract_info` / `process_ie_result` / フォーマット選択)、
+  `extractor/`、`downloader/` の残り
   (`rtmp.py` / `websocket.py` / `mhtml.py` / `niconico.py` /
   `fc2.py` / `soop.py` / `bunnycdn.py` / `youtube_live_chat.py`)。
 - **networking** (2026-12-07 第3弾): 例外階層・`Request`・`Response`・
@@ -390,3 +395,21 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
     ffmpeg あり/なしの fake を混ぜるテストは書けない。
   - テストは `stdin` を `/dev/null` から与えること (`/dev/fd/0` 経由で
     stdin を読む分岐があり、パイプ stdin だとブロックする)。
+- **youtubedl 第1弾** (2026-12-07): `YoutubeDL.py` の報告・出力コア
+  (`to_screen` / `to_stdout` / `to_stderr` / `write_debug` /
+  `report_warning` / `report_error` / `trouble` / `deprecation_warning`
+  / `deprecated_feature` / `report_file_*` / `raise_no_formats` /
+  フック・`close`・`save_cookies`) と outtmpl 純粋ヘルパ
+  (`escape_outtmpl` / `validate_outtmpl` / `_outtmpl_expandpath` /
+  `_parse_outtmpl` / `get_output_path` / `DEFAULT_OUTTMPL` /
+  `OUTTMPL_TYPES` / `bug_reports_message` /
+  `_catch_unsafe_extension_error`)。出力は注入式 `YdlSinks`
+  (stdout/stderr/logger/bidi/save_cookies)。`__init__` の端末・
+  色ポリシー・プラグイン・ネットワーク初期化は未移植
+  (`_allow_colors` は error 側のみ setter あり、既定は無色)。
+  `trouble` は `sys.exception()` が無いため traceback は呼出側が
+  文字列で渡す。`escape_outtmpl` / `validate_outtmpl` は
+  `std::regex` に lookbehind が無いため手書きスキャナ
+  (`STR_FORMAT_RE_TMPL` 相当)。`validate_outtmpl` はエラー文言を
+  返す (Python は ValueError オブジェクト)。次は
+  `prepare_outtmpl` / `evaluate_outtmpl` / `prepare_filename`。
