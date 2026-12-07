@@ -1,0 +1,1965 @@
+[XiaoHongShu] Extracting URL: https://www.xiaohongshu.com/explore/6411cf99000000001300b6d9
+=== xiaohongshu ===
+{
+ "description": "XHS desc #tag1[topic]# #tag2[topic]#",
+ "formats": [
+  {
+   "abr": 128,
+   "acodec": "aac",
+   "audio_channels": 2,
+   "duration": 101.726,
+   "filesize": 12345678,
+   "format": "HD",
+   "fps": 30,
+   "height": 720,
+   "tbr": 2128,
+   "url": "https://cdn.example.com/xhs-720.mp4",
+   "vbr": 2000,
+   "vcodec": "h264",
+   "width": 1280
+  },
+  {
+   "abr": 128,
+   "acodec": "aac",
+   "audio_channels": 2,
+   "duration": 101.726,
+   "filesize": 12345678,
+   "format": "HD",
+   "fps": 30,
+   "height": 720,
+   "tbr": 2128,
+   "url": "https://cdn.example.com/xhs-720-bak.mp4",
+   "vbr": 2000,
+   "vcodec": "h264",
+   "width": 1280
+  },
+  {
+   "abr": 64,
+   "acodec": "aac",
+   "audio_channels": 2,
+   "duration": 101.726,
+   "filesize": 5000000,
+   "format": "SD",
+   "fps": 30,
+   "height": 360,
+   "tbr": 864,
+   "url": "https://cdn.example.com/xhs-360.mp4",
+   "vbr": 800,
+   "vcodec": "h264",
+   "width": 640
+  }
+ ],
+ "id": "6411cf99000000001300b6d9",
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnails": [
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/xhs-thumb.jpg",
+   "width": 1280
+  },
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/xhs-thumb-pre.jpg",
+   "width": 1280
+  }
+ ],
+ "title": "XHS title",
+ "uploader_id": "5c31698d0000000007018a31"
+}
+[Xinpianchang] Extracting URL: https://www.xinpianchang.com/a11766551
+=== xinpianchang ===
+{
+ "categories": [
+  "cat1",
+  "cat2"
+ ],
+ "description": "XPC desc",
+ "duration": 151,
+ "formats": [
+  {
+   "ext": "mp4",
+   "height": 720,
+   "http_headers": {
+    "Range": "bytes=0-"
+   },
+   "url": "https://cdn.example.com/xpc-720.mp4",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "height": 360,
+   "http_headers": {
+    "Range": "bytes=0-"
+   },
+   "url": "https://cdn.example.com/xpc-360.mp4",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/xpc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/xpc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/xpc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/xpc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/xpc/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/xpc/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/xpc/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/xpc/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/xpc/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/xpc/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "a11766551",
+ "subtitles": {},
+ "tags": [
+  "k1",
+  "k2"
+ ],
+ "thumbnail": "https://cdn.example.com/xpc.jpg",
+ "title": "XPC title",
+ "uploader": "XPC user",
+ "uploader_id": "10357277"
+}
+[XMinus] Extracting URL: http://x-minus.org/track/4542/test.html
+=== xminus ===
+{
+ "description": "line1 line2",
+ "duration": 156,
+ "ext": "mp3",
+ "filesize_approx": 5900000.0,
+ "id": "4542",
+ "tbr": 320.0,
+ "title": "Test Artist-Test Song",
+ "url": "http://x-minus.me/dl/minus?id=4542&tkn2=504215f499076",
+ "view_count": 1234
+}
+[XNXX] Extracting URL: http://www.xnxx.com/video-55awb78/skyrim_test_video
+=== xnxx ===
+{
+ "age_limit": 18,
+ "duration": 469,
+ "formats": [
+  {
+   "format_id": "low",
+   "quality": -1,
+   "url": "https://cdn.example.com/xnxx-low.mp4"
+  },
+  {
+   "format_id": "high",
+   "quality": 0,
+   "url": "https://cdn.example.com/xnxx-high.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/xnxx/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": 1,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/xnxx/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/xnxx/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": 1,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/xnxx/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "55awb78",
+ "thumbnail": "https://cdn.example.com/xnxx.jpg",
+ "title": "XNXX title",
+ "view_count": 1234
+}
+[XXXYMovies] Extracting URL: http://xxxymovies.com/videos/138669/ecstatic-orgasm-sofcore/
+=== xxxymovies ===
+{
+ "age_limit": null,
+ "categories": [
+  "cat1",
+  "cat2",
+  "cat3"
+ ],
+ "dislike_count": 4,
+ "display_id": "ecstatic-orgasm-sofcore",
+ "duration": 931,
+ "id": "138669",
+ "like_count": 123,
+ "thumbnail": "https://cdn.example.com/xxxy.jpg",
+ "title": "XXXY title",
+ "url": "https://cdn.example.com/xxxy.mp4",
+ "view_count": 5678
+}
+[XboxClips] Extracting URL: https://gameclips.io/iAbdulelah/074a69a9-5faf-46aa-b93b-9909c1720325
+=== xboxclips ===
+{
+ "duration": 56,
+ "filesize_approx": 26800000,
+ "formats": [
+  {
+   "ext": "mp4",
+   "http_headers": {
+    "Referer": "https://gameclips.io/iAbdulelah/074a69a9-5faf-46aa-b93b-9909c1720325"
+   },
+   "url": "https://cdn.example.com/xbox.mp4",
+   "vcodec": null
+  }
+ ],
+ "id": "074a69a9-5faf-46aa-b93b-9909c1720325",
+ "subtitles": {},
+ "thumbnail": null,
+ "title": "Xbox title",
+ "upload_date": "20140807",
+ "view_count": 987
+}
+[XVideos] Extracting URL: http://xvideos.com/video.ucuvbkfda4e/title
+=== xvideos ===
+{
+ "age_limit": 18,
+ "duration": 1238,
+ "formats": [
+  {
+   "format_id": "flv",
+   "url": "https://cdn.example.com/xv-flv.mp4"
+  },
+  {
+   "format_id": "mp4-low",
+   "quality": -2,
+   "url": "https://cdn.example.com/xv-low.mp4"
+  },
+  {
+   "format_id": "mp4-high",
+   "quality": null,
+   "url": "https://cdn.example.com/xv-high.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/xv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/xv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/xv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/xv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "ucuvbkfda4e",
+ "thumbnails": [
+  {
+   "preference": 0,
+   "url": "https://cdn.example.com/xv-thumb.jpg"
+  },
+  {
+   "preference": 1,
+   "url": "https://cdn.example.com/xv-thumb169.jpg"
+  }
+ ],
+ "title": "XVideos title"
+}
+[xvideos:quickies] Extracting URL: https://www.xvideos.com/lili_love#quickies/a/ipdtikh1a4c
+=== xvideos_quickies ===
+{
+ "_type": "url",
+ "id": "ipdtikh1a4c",
+ "ie_key": "XVideos",
+ "url": "https://www.xvideos.com/video.ipdtikh1a4c/_"
+}
+[ximalaya] Extracting URL: https://www.ximalaya.com/sound/12345
+=== ximalaya ===
+{
+ "__x_forwarded_for_ip": "36.128.204.23",
+ "categories": [
+  "cat1"
+ ],
+ "description": "line1\nline2",
+ "duration": 93,
+ "formats": [
+  {
+   "abr": 24,
+   "format_id": "24k",
+   "url": "https://cdn.example.com/xm-24k.mp3",
+   "vcodec": "none"
+  },
+  {
+   "abr": 64,
+   "format_id": "64k",
+   "url": "https://cdn.example.com/xm-64k.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "12345",
+ "like_count": 55,
+ "thumbnails": [
+  {
+   "id": "cover_url",
+   "url": "https://cdn.example.com/xm.jpg"
+  },
+  {
+   "height": 180,
+   "id": "cover_url_142",
+   "url": "https://cdn.example.com/xm142.jpg",
+   "width": 180
+  }
+ ],
+ "title": "Ximalaya title",
+ "uploader": "Ximalaya user",
+ "uploader_id": "61425525",
+ "uploader_url": "https://www.ximalaya.com/zhubo/61425525/",
+ "view_count": 1000
+}
+[ximalaya:album] Extracting URL: https://www.ximalaya.com/album/5534601
+=== ximalaya_album ===
+{
+ "__x_forwarded_for_ip": "36.143.126.165",
+ "_type": "playlist",
+ "entries": "<yt_dlp.utils.InAdvancePagedList object at 0x7e96fea78a70>",
+ "id": "5534601",
+ "title": "Album title"
+}
+[YapFiles] Extracting URL: https://www.yapfiles.ru/get_player/?v=vMDE1NjcyNDUt0413
+=== yapfiles ===
+{
+ "duration": 72,
+ "formats": [
+  {
+   "format_id": "sd",
+   "height": null,
+   "quality": 0,
+   "url": "https://cdn.example.com/yap-sd.mp4"
+  },
+  {
+   "format_id": "hd",
+   "height": 720,
+   "quality": 1,
+   "url": "https://cdn.example.com/yap-hd.mp4"
+  }
+ ],
+ "id": "vMDE1NjcyNDUt0413",
+ "thumbnail": "https://cdn.example.com/yap.jpg",
+ "title": "YapFiles title"
+}
+[yfanefa] Extracting URL: https://www.yfanefa.com/record/2717
+=== yfanefa ===
+{
+ "duration": 5239,
+ "formats": [
+  {
+   "ext": "mp4",
+   "url": "https://cdn.example.com/yfanefa.mp4?sig=abc"
+  }
+ ],
+ "id": "record-2717",
+ "thumbnail": "https://cdn.example.com/yfanefa.jpg",
+ "title": "Yfanefa OG title"
+}
+[yahoo] Extracting URL: https://news.yahoo.com/video/china-moses-crazy-blues-104538833.html
+=== yahoo ===
+{
+ "description": "Yahoo desc",
+ "display_id": "china-moses-crazy-blues-104538833",
+ "duration": 128,
+ "formats": [
+  {
+   "format_id": "webm-1200",
+   "fps": 30,
+   "height": 720,
+   "tbr": 1200,
+   "url": "https://cdn.example.com/yahoo-720.webm",
+   "width": 1280
+  },
+  {
+   "format_id": "mp4-1500",
+   "fps": 30,
+   "height": 720,
+   "tbr": 1500,
+   "url": "https://cdn.example.com/yahoo-720.mp4",
+   "width": 1280
+  },
+  {
+   "format_id": "mp4-800",
+   "fps": 30,
+   "height": 360,
+   "tbr": 800,
+   "url": "https://cdn.example.com/yahoo-360.mp4",
+   "width": 640
+  }
+ ],
+ "id": "f885cf7f-43d4-3450-9fac-46ac30ece521",
+ "is_live": false,
+ "series": "Yahoo show",
+ "subtitles": {
+  "en-US": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/yahoo-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/yahoo.jpg",
+ "timestamp": 1385719200,
+ "title": "Yahoo title",
+ "view_count": 1234
+}
+[yahoo:japannews] Extracting URL: https://news.yahoo.co.jp/articles/a70fe3a064f1cfec937e2252c7fc6c1ba3201c0e
+=== yahoo_japan ===
+{
+ "__x_forwarded_for_ip": "133.55.4.248",
+ "description": "YJP page desc",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/yjp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/yjp/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/yjp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/yjp/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "http-1500",
+   "height": 720,
+   "tbr": 1500,
+   "url": "https://cdn.example.com/yjp-720.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "a70fe3a064f1cfec937e2252c7fc6c1ba3201c0e",
+ "thumbnail": "https://cdn.example.com/yjp-ogp.jpg",
+ "title": "YJP headline"
+}
+[YandexDisk] Extracting URL: https://disk.yandex.ru/i/abc123
+=== yandexdisk ===
+{
+ "duration": 123.456,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": 12345678,
+   "format_id": "source",
+   "quality": 1,
+   "url": "https://cdn.example.com/ydisk-source.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/ydisk/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ydisk/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/ydisk/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ydisk/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hls-720p",
+   "height": 720,
+   "protocol": "m3u8_native",
+   "url": "https://cdn.example.com/ydisk-720.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "abc123",
+ "title": "ydisk-video.mp4",
+ "uploader": "YDisk user",
+ "uploader_id": "uid1",
+ "view_count": null
+}
+[YandexVideo] Extracting URL: https://yandex.ru/portal/video?stream_id=4dbb36ec4e0526d58f9f2dc8f0ecf374
+=== yandexvideo ===
+{
+ "age_limit": 12,
+ "description": "YVideo desc",
+ "dislike_count": 5,
+ "duration": 300,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/yvideo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/yvideo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/yvideo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/yvideo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/yvideo/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/yvideo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/yvideo/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/yvideo/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/yvideo/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/yvideo/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "url": "https://cdn.example.com/yvideo.mp4"
+  }
+ ],
+ "id": "4dbb36ec4e0526d58f9f2dc8f0ecf374",
+ "like_count": 100,
+ "release_year": 2023,
+ "season_id": "s2",
+ "season_number": 2,
+ "series": "YVideo show",
+ "thumbnail": "https://cdn.example.com/yvideo.jpg",
+ "timestamp": 1700000000,
+ "title": "YandexVideo title",
+ "view_count": 9999
+}
+[YandexVideoPreview] Extracting URL: https://yandex.ru/video/preview/12345
+=== yandexvideo_preview ===
+{
+ "_type": "url",
+ "url": "https://cdn.example.com/yvpreview.mp4"
+}
+[dzen.ru] Extracting URL: https://zen.yandex.ru/media/id/606fd806cc13cb3c58c05cf5/vot-eto-focus-60c7c443da18892ebfe85ed7
+=== zenyandex ===
+{
+ "description": "Zen desc",
+ "duration": 250,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "720p",
+   "quality": -1,
+   "url": "https://cdn.example.com/zen-720.mp4?ct=0&type=720p"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zen/index.m3u8?ct=8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zen/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zen/index.m3u8?ct=8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zen/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/zen/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/zen/manifest.mpd?ct=6",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zen/manifest.mpd?ct=6",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/zen/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/zen/manifest.mpd?ct=6",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zen/manifest.mpd?ct=6",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "60c7c443da18892ebfe85ed7",
+ "subtitles": {},
+ "tags": [
+  "t1",
+  "t2"
+ ],
+ "thumbnail": "https://cdn.example.com/zen.jpg",
+ "timestamp": 1700000000,
+ "title": "Zen title",
+ "uploader": "Zen channel",
+ "view_count": 5000
+}
+[dzen.ru:channel] Extracting URL: https://dzen.ru/channel1
+=== zenyandex_channel ===
+{
+ "_type": "playlist",
+ "description": "Zen channel desc",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "60c7c443da18892ebfe85ed7",
+   "ie_key": "ZenYandex",
+   "title": "Zen video 1",
+   "url": "https://dzen.ru/media/id/606fd806cc13cb3c58c05cf5/vid1-60c7c443da18892ebfe85ed7"
+  },
+  {
+   "_type": "url",
+   "id": "60c7c443da18892ebfe85ed8",
+   "ie_key": "ZenYandex",
+   "title": "Zen video 2",
+   "url": "https://dzen.ru/media/id/606fd806cc13cb3c58c05cf5/vid2-60c7c443da18892ebfe85ed8"
+  }
+ ],
+ "id": "channel1",
+ "title": "Zen channel title"
+}
+[Yappy] Extracting URL: https://yappy.media/video/47fea6d8586f48d1a0cf96a7342aabd2
+=== yappy ===
+{
+ "categories": [
+  "cat1",
+  "cat2"
+ ],
+ "description": "Yappy desc",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_note": null,
+   "preference": null,
+   "url": "https://cdn.example.com/yappy.mp4"
+  },
+  {
+   "acodec": "mp3",
+   "ext": "mp3",
+   "url": "https://cdn.example.com/yappy.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "47fea6d8586f48d1a0cf96a7342aabd2",
+ "like_count": 56,
+ "repost_count": 7,
+ "thumbnail": "https://cdn.example.com/yappy-thumb.jpg",
+ "timestamp": 1661853600,
+ "title": "Yappy LD desc",
+ "uploader": "Yappy",
+ "uploader_id": "59a0c8c485e5410b9c43474bf4c6a373",
+ "view_count": 1234
+}
+[YappyProfile] Extracting URL: https://yappy.media/profile/59a0c8c485e5410b9c43474bf4c6a373
+=== yappy_profile ===
+{
+ "_type": "playlist",
+ "entries": "<yt_dlp.utils.OnDemandPagedList object at 0x7e96fffaf140>",
+ "id": "59a0c8c485e5410b9c43474bf4c6a373"
+}
+[YleAreena] Extracting URL: https://areena.yle.fi/1-4371942
+=== yle ===
+{
+ "__x_forwarded_for_ip": "91.153.77.35",
+ "age_limit": 7,
+ "description": "Yle desc fin",
+ "duration": 1435,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/yle/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/yle/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/yle/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/yle/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "1-4371942",
+ "release_timestamp": 1546682400,
+ "season_number": 1,
+ "series": "Modernit miehet",
+ "subtitles": {
+  "fi": [
+   {
+    "ext": "srt",
+    "name": "subtitles",
+    "url": "https://cdn.example.com/yle-fi.srt"
+   }
+  ],
+  "sv": [
+   {
+    "ext": "srt",
+    "name": "subtitles",
+    "url": "https://cdn.example.com/yle-sv.srt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/yle.jpg"
+  }
+ ],
+ "title": "Pouchit"
+}
+[YouJizz] Extracting URL: http://www.youjizz.com/videos/zeichentrick-1-2189178.html
+=== youjizz ===
+{
+ "age_limit": null,
+ "duration": 2874,
+ "formats": [
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/youjizz-720.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/youjizz/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/youjizz/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/youjizz/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/youjizz/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "2189178",
+ "title": "YouJizz title - YouJizz",
+ "uploader": "YouJizz user"
+}
+[YouNowLive] Extracting URL: https://www.younow.com/its_Kateee_
+=== younow_live ===
+{
+ "categories": [
+  "tag1",
+  "tag2"
+ ],
+ "creator": "its_Kateee_",
+ "formats": [
+  {
+   "ext": "mp4",
+   "protocol": "m3u8",
+   "url": "https://cdn.younow.com/php/api/broadcast/videoPath/hls=1/broadcastId=123456/channelId=14629760"
+  }
+ ],
+ "id": "its_Kateee_",
+ "is_live": true,
+ "like_count": 50,
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnail": "https://cdn.example.com/younow.jpg",
+ "title": "its_Kateee_",
+ "uploader": "its_Kateee_",
+ "uploader_id": 14629760,
+ "uploader_url": "https://www.younow.com/its_Kateee_",
+ "view_count": 100
+}
+[YouNowChannel] Extracting URL: https://www.younow.com/its_Kateee_/channel
+=== younow_channel ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "creator": "GABO",
+   "extractor_key": "YouNowMoment",
+   "formats": [
+    {
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "url": "https://hls.younow.com/momentsplaylists/live/20712117/20712117.m3u8"
+    }
+   ],
+   "id": "20712117",
+   "like_count": 2,
+   "timestamp": 1490432040,
+   "title": "Moment 1",
+   "uploader": "GABO",
+   "uploader_id": "35917228",
+   "uploader_url": "https://www.younow.com/GABO",
+   "view_count": 10
+  },
+  {
+   "creator": "GABO",
+   "extractor_key": "YouNowMoment",
+   "formats": [
+    {
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "url": "https://hls.younow.com/momentsplaylists/live/20712118/20712118.m3u8"
+    }
+   ],
+   "id": "20712118",
+   "like_count": 1,
+   "timestamp": 1490431000,
+   "title": "Moment 2",
+   "uploader": "GABO",
+   "uploader_id": "35917228",
+   "uploader_url": "https://www.younow.com/GABO",
+   "view_count": 5
+  }
+ ],
+ "id": "14629760",
+ "title": "its_Kateee_ moments"
+}
+[YouNowMoment] Extracting URL: https://www.younow.com/GABO/20712117/36319236/3b316doc/m
+=== younow_moment ===
+{
+ "creator": "GABO",
+ "extractor_key": "YouNowMoment",
+ "formats": [
+  {
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "url": "https://hls.younow.com/momentsplaylists/live/20712117/20712117.m3u8"
+  }
+ ],
+ "id": "20712117",
+ "like_count": 2,
+ "timestamp": 1490432040,
+ "title": "Moment 1",
+ "uploader": "GABO",
+ "uploader_id": "35917228",
+ "uploader_url": "https://www.younow.com/GABO",
+ "view_count": 10
+}
+[YouPorn] Extracting URL: https://www.youporn.com/watch/505835/title
+=== youporn ===
+{
+ "categories": [
+  "cat2"
+ ],
+ "comment_count": 67,
+ "description": "YouPorn LD desc",
+ "display_id": "title",
+ "duration": 600,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/youporn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/youporn/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/youporn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/youporn/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/youporn/720.m3u8"
+  },
+  {
+   "filesize": 12345678,
+   "format_id": "720p-1500k",
+   "height": 720,
+   "tbr": 1500,
+   "url": "https://cdn.example.com/youporn/720p_1500k_505835/file.mp4"
+  },
+  {
+   "filesize": 5000000,
+   "format_id": "360p-800k",
+   "height": 360,
+   "tbr": 800,
+   "url": "https://cdn.example.com/youporn/360p_800k_505835/file.mp4"
+  }
+ ],
+ "id": "505835",
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnail": "https://cdn.example.com/youporn.jpg",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/youporn-ld.jpg"
+  }
+ ],
+ "timestamp": 1579082400,
+ "title": "YouPorn LD title",
+ "upload_date": "20200115",
+ "uploader": "YouPorn user",
+ "view_count": 12345
+}
+[YouPornCategory] Extracting URL: https://www.youporn.com/category/popular-with-women/popular/
+=== youporn_category ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://www.youporn.com/watch/111/"
+  },
+  {
+   "_type": "url",
+   "url": "https://www.youporn.com/watch/222/"
+  },
+  {
+   "_type": "url",
+   "url": "https://www.youporn.com/watch/333/"
+  }
+ ],
+ "id": "popular-with-women/popular",
+ "title": "Category popular with women videos by popular"
+}
+[YouPornCollection] Extracting URL: https://www.youporn.com/collections/videos/33044251/
+=== youporn_collection ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://www.youporn.com/watch/111/"
+  }
+ ],
+ "id": "33044251",
+ "title": "Collection Sexy Lips videos",
+ "uploader": "ph-littlewillyb"
+}
+[Zaiko] Extracting URL: https://zaiko.io/event/324868/stream/20571/20571
+=== zaiko ===
+{
+ "alt_title": "Zaiko VOD title",
+ "categories": [
+  "Tech House"
+ ],
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zaiko/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zaiko/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zaiko/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zaiko/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "324868",
+ "live_status": "was_live",
+ "release_timestamp": 1583809200,
+ "thumbnails": [
+  {
+   "id": "zaiko.jpg",
+   "url": "https://cdn.example.com/zaiko.jpg"
+  },
+  {
+   "id": "zaiko-event.jpg",
+   "url": "https://cdn.example.com/zaiko-event.jpg"
+  }
+ ],
+ "title": "Zaiko event",
+ "uploader": "Zaiko user",
+ "uploader_id": "454"
+}
+[ZaikoETicket] Extracting URL: https://zaiko.io/account/eticket/TZjMwMzQ2Y2EzMXwyMDIzMDYwNzEyMTMyNXw1MDViOWU2Mw==
+=== zaiko_eticket ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Zaiko",
+   "url": "https://zaiko.io/event/324868/stream/20571/20571"
+  }
+ ],
+ "id": "f30346ca31-20230607121325-505b9e63",
+ "thumbnail": "https://cdn.example.com/zaiko-ticket.jpg",
+ "title": "Zaiko event"
+}
+[Zapiks] Extracting URL: https://www.zapiks.fr/ep2s3-bon-appetit-eh-be-viva.html
+=== zapiks ===
+{
+ "description": "Zapiks description here",
+ "display_id": "ep2s3-bon-appetit-eh-be-viva",
+ "duration": 330,
+ "formats": [],
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "timestamp": 1579046400,
+ "uploader": "Zapiks user",
+ "view_count": 1234
+}
+[ZeeNews] Extracting URL: https://zeenews.india.com/hindi/india/video/test-slug/1402138
+=== zeenews ===
+{
+ "description": "ZeeNews desc",
+ "display_id": "test-slug",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zeenews/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zeenews/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zeenews/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zeenews/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "1402138",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/zeenews.jpg"
+  }
+ ],
+ "timestamp": 1666173600,
+ "title": "ZeeNews title"
+}
+[ZenPorn] Extracting URL: https://zenporn.com/video/15627016/desi-bhabi-ki-chudai
+=== zenporn ===
+{
+ "age_limit": 18,
+ "description": "ZenPorn desc",
+ "display_id": "15627016",
+ "ext": "unknown_video",
+ "id": "9563799",
+ "thumbnail": "https://cdn.example.com/zenporn.jpg",
+ "title": "ZenPorn title",
+ "upload_date": "20230925",
+ "uploader": "ZenPorn user",
+ "url": "https://mstn.nv7s.com/zenporn.mp4"
+}
+[ZetlandDKArticle] Extracting URL: https://www.zetland.dk/historie/sO9aq2MY-a81VP3BY-66e69
+=== zetland ===
+{
+ "description": "Zetland meta desc",
+ "formats": [
+  {
+   "url": "https://cdn.example.com/zetland.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "sO9aq2MY-a81VP3BY-66e69",
+ "modified_timestamp": 1705572000,
+ "release_timestamp": 1705399200,
+ "series_id": "62d54630-e87b-4ab1-a255-8de58dbe1b14",
+ "thumbnail": "https://cdn.example.com/zetland-ld.jpg",
+ "timestamp": 1705399200,
+ "title": "Zetland story title",
+ "uploader": "Zetland sharer",
+ "uploader_id": "a81VP3BY",
+ "uploader_url": "https://www.zetland.dk/skribent/a81VP3BY"
+}
+[Zhihu] Extracting URL: https://www.zhihu.com/zvideo/1342930761977176064
+=== zhihu ===
+{
+ "comment_count": 10,
+ "duration": 146.333,
+ "formats": [
+  {
+   "asr": 44100,
+   "filesize": 1000000,
+   "format_id": "ld",
+   "fps": 30,
+   "height": 720,
+   "tbr": 1500.0,
+   "url": "https://cdn.example.com/zhihu-ld.mp4",
+   "width": 1280
+  },
+  {
+   "asr": 44100,
+   "filesize": 500000,
+   "format_id": "sd",
+   "fps": 30,
+   "height": 360,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zhihu-sd.mp4",
+   "width": 640
+  }
+ ],
+ "id": "1342930761977176064",
+ "like_count": 50,
+ "thumbnail": "https://cdn.example.com/zhihu-thumb.jpg",
+ "timestamp": 1612959715,
+ "title": "Zhihu title",
+ "uploader": "Zhihu user",
+ "uploader_id": "244ecb13b0fd7daf92235288c8ca3365",
+ "uploader_url": "https://www.zhihu.com/people/zhihu-user",
+ "view_count": 1000
+}
+[zoom] Extracting URL: https://ffgolf.zoom.us/rec/play/qhEhXbrxq1Zoucx8CMtHzq1Z_2YZRPVCqWK_K-2FkEGRsSLDeOX8Tu4P6jtjZcRry8QhIbvKZdtr4UNo.QcPn2debFskI9whJ
+=== zoom ===
+{
+ "duration": 7299,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize_approx": null,
+   "format_id": "view",
+   "format_note": "Camera stream",
+   "height": 720,
+   "preference": 0,
+   "url": "https://cdn.example.com/zoom-view.mp4",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "share",
+   "format_note": "Screen share stream",
+   "height": 1080,
+   "preference": -1,
+   "url": "https://cdn.example.com/zoom-share.mp4",
+   "width": 1920
+  },
+  {
+   "ext": "mp4",
+   "format_id": "view_with_share",
+   "format_note": "Screen share with camera",
+   "height": 720,
+   "preference": 1,
+   "url": "https://cdn.example.com/zoom-viewshare_1280x720.mp4",
+   "width": 1280
+  }
+ ],
+ "http_headers": {
+  "Referer": "https://ffgolf.zoom.us/"
+ },
+ "id": "qhEhXbrxq1Zoucx8CMtHzq1Z_2YZRPVCqWK_K-2FkEGRsSLDeOX8Tu4P6jtjZcRry8QhIbvKZdtr4UNo.QcPn2debFskI9whJ",
+ "subtitles": {
+  "cc": [
+   {
+    "ext": "vtt",
+    "url": "https://ffgolf.zoom.us/cc.vtt"
+   }
+  ],
+  "chapter": [
+   {
+    "ext": "vtt",
+    "url": "https://ffgolf.zoom.us/chapter.vtt"
+   }
+  ],
+  "transcript": [
+   {
+    "ext": "vtt",
+    "url": "https://ffgolf.zoom.us/transcript.vtt"
+   }
+  ]
+ },
+ "title": "Zoom title"
+}
+[zoom] Extracting URL: https://us02web.zoom.us/rec/share/hkUk5Zxcga0nkyNGhVCRfzkA2gX_mzgS3LpTxEEWJz9Y_QpIQ4mZFOUx7KZRZDQA.9LGQBdqmDAYgiZ_8
+=== zoom_share ===
+{
+ "duration": 7299,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize_approx": null,
+   "format_id": "view",
+   "format_note": "Camera stream",
+   "height": 720,
+   "preference": 0,
+   "url": "https://cdn.example.com/zoom-view.mp4",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "share",
+   "format_note": "Screen share stream",
+   "height": 1080,
+   "preference": -1,
+   "url": "https://cdn.example.com/zoom-share.mp4",
+   "width": 1920
+  },
+  {
+   "ext": "mp4",
+   "format_id": "view_with_share",
+   "format_note": "Screen share with camera",
+   "height": 720,
+   "preference": 1,
+   "url": "https://cdn.example.com/zoom-viewshare_1280x720.mp4",
+   "width": 1280
+  }
+ ],
+ "http_headers": {
+  "Referer": "https://us02web.zoom.us/"
+ },
+ "id": "hkUk5Zxcga0nkyNGhVCRfzkA2gX_mzgS3LpTxEEWJz9Y_QpIQ4mZFOUx7KZRZDQA.9LGQBdqmDAYgiZ_8",
+ "subtitles": {
+  "cc": [
+   {
+    "ext": "vtt",
+    "url": "https://us02web.zoom.us/cc.vtt"
+   }
+  ],
+  "chapter": [
+   {
+    "ext": "vtt",
+    "url": "https://us02web.zoom.us/chapter.vtt"
+   }
+  ],
+  "transcript": [
+   {
+    "ext": "vtt",
+    "url": "https://us02web.zoom.us/transcript.vtt"
+   }
+  ]
+ },
+ "title": "Zoom title"
+}
+[zoom:clips] Extracting URL: https://zoom.us/clips/share/6YEG4i_qS0eiT7UH9zPeYw
+=== zoom_clips ===
+{
+ "duration": 60,
+ "formats": [
+  {
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "url": "https://cdn.example.com/zoomclip/index.m3u8"
+  }
+ ],
+ "id": "6YEG4i_qS0eiT7UH9zPeYw",
+ "release_timestamp": 1781866637,
+ "title": "Zoom clip title",
+ "uploader": "Zoom user",
+ "view_count": 42
+}
+[Zype] Extracting URL: https://player.zype.com/embed/5b400b834b32992a310622b9.js?api_key=test&autoplay=false
+=== zype ===
+{
+ "average_rating": 4,
+ "description": "Zype desc",
+ "display_id": "zype-title",
+ "duration": 300,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/zype/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/zype/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/zype/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/zype/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "720p",
+   "height": 720,
+   "tbr": 1500,
+   "url": "https://cdn.example.com/zype-720.mp4",
+   "width": 1280
+  },
+  {
+   "format_id": "mp3",
+   "tbr": 128,
+   "url": "https://cdn.example.com/zype.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "5b400b834b32992a310622b9",
+ "season_number": 1,
+ "subtitles": {
+  "English": [
+   {
+    "url": "https://cdn.example.com/zype-en.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/zype.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1504915200,
+ "title": "Zype title",
+ "view_count": 100
+}
