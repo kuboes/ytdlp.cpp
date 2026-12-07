@@ -1,0 +1,2 @@
+[debug] Using fake IP 95.42.13.163 (BG) as X-Forwarded-For
+WARNING: [ViMP:Playlist] unable to extract title; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U

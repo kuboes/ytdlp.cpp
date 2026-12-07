@@ -1,0 +1,1486 @@
+[udemy] Extracting URL: https://www.udemy.com/java-tutorial/#/lecture/172757
+=== udemy ===
+{
+ "automatic_captions": {},
+ "description": "Intro desc here",
+ "duration": 579.29,
+ "formats": [
+  {
+   "abr": null,
+   "acodec": null,
+   "asr": null,
+   "filesize": null,
+   "format_id": "720p",
+   "fps": null,
+   "height": 720,
+   "tbr": null,
+   "url": "https://cdn.example.com/udemy-720.mp4",
+   "vbr": null,
+   "vcodec": null,
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/udemy/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/udemy/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/udemy/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/udemy/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "160614",
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/udemy-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/udemy.jpg",
+ "title": "Introduction and Installation"
+}
+[udemy:course] Extracting URL: https://www.udemy.com/java-tutorial/
+=== udemy_course ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url_transparent",
+   "chapter": "Getting Started",
+   "chapter_number": 1,
+   "ie_key": "Udemy",
+   "title": "Introduction and Installation",
+   "url": "https://www.udemy.com/java-tutorial/learn/v4/t/lecture/172757#__youtubedl_smuggle=%7B%22course_id%22%3A+999%7D"
+  },
+  {
+   "_type": "url_transparent",
+   "chapter": "Getting Started",
+   "chapter_number": 1,
+   "ie_key": "Udemy",
+   "title": "Installation on Mac",
+   "url": "https://www.udemy.com/java-tutorial/learn/v4/t/lecture/172760#__youtubedl_smuggle=%7B%22course_id%22%3A+999%7D"
+  }
+ ],
+ "id": 999,
+ "title": "Java Tutorial"
+}
+[UDNEmbed] Extracting URL: https://video.udn.com/embed/news/300040
+=== udn ===
+{
+ "formats": [
+  {
+   "format_id": "http-mp4",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/udn_720p_2500.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/udn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/udn/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/udn/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/udn/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "300040",
+ "thumbnail": "https://cdn.example.com/udn.jpg",
+ "title": "UDN Title Here"
+}
+[UFCTV] Extracting URL: https://www.ufc.tv/video/123456
+=== ufctv ===
+{
+ "description": "UFC desc here",
+ "duration": 3600,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "http_headers": {
+    "Accept-Encoding": "identity"
+   },
+   "manifest_url": "https://cdn.example.com/ufc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ufc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "http_headers": {
+    "Accept-Encoding": "identity"
+   },
+   "manifest_url": "https://cdn.example.com/ufc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ufc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/ufc/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/ufc/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ufc/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/ufc/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/ufc/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ufc/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "123456",
+ "is_live": false,
+ "subtitles": {
+  "en_US": [
+   {
+    "url": "https://cdn.example.com/ufc-en.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "mma"
+ ],
+ "thumbnail": "https://cdn.example.com/ufc.jpg",
+ "title": "UFC Fight Night"
+}
+[UlizaPlayer] Extracting URL: https://player-api.p.uliza.jp/v1/players/timeshift-disabled/pia/admin?type=normal&playerobjectname=ulizaPlayer&name=livestream01_dvr&repeatable=true
+=== uliza_player ===
+{
+ "_old_archive_ids": [
+  "piaulizaportal 88f3109a-f503-4d0f-a9f7-9f39ac745d84"
+ ],
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://vms-api.p.uliza.jp/v1/prog-index.m3u8?ss=88f3109a-f503-4d0f-a9f7-9f39ac745d84",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/hls/dvr/low.m3u8",
+   "width": 640
+  },
+  {
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://vms-api.p.uliza.jp/v1/prog-index.m3u8?ss=88f3109a-f503-4d0f-a9f7-9f39ac745d84",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/hls/dvr/high.m3u8",
+   "width": 1280
+  }
+ ],
+ "id": "88f3109a-f503-4d0f-a9f7-9f39ac745d84",
+ "live_status": "was_live",
+ "title": "88f3109a-f503-4d0f-a9f7-9f39ac745d84"
+}
+[UlizaPortal] Extracting URL: https://ulizaportal.jp/pages/005f18b7-e810-5618-cb82-0987c5755d44
+=== uliza_portal ===
+{
+ "_type": "url_transparent",
+ "display_id": "005f18b7-e810-5618-cb82-0987c5755d44",
+ "ie_key": "UlizaPlayer",
+ "title": "プレゼンテーションプレイヤーのサンプル",
+ "url": "https://player-api.p.uliza.jp/v1/players/uliza_jp_gallery_normal/promotion/admin?type=presentation&name=cookings&targetid=player1"
+}
+[uol.com.br] Extracting URL: http://mais.uol.com.br/view/15954259
+=== uol ===
+{
+ "description": "UOL description here",
+ "duration": 623,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "extra_param_to_segment_url": "ver=2&r=http%3A%2F%2Fmais.uol.com.br&token=tok1&sign=sig1",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/uol/index.m3u8?ver=2&r=http%3A%2F%2Fmais.uol.com.br&token=tok1&sign=sig1",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/uol/low.m3u8?ver=2&r=http%3A%2F%2Fmais.uol.com.br&token=tok1&sign=sig1",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "extra_param_to_segment_url": "ver=2&r=http%3A%2F%2Fmais.uol.com.br&token=tok1&sign=sig1",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/uol/index.m3u8?ver=2&r=http%3A%2F%2Fmais.uol.com.br&token=tok1&sign=sig1",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/uol/high.m3u8?ver=2&r=http%3A%2F%2Fmais.uol.com.br&token=tok1&sign=sig1",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "720p",
+   "quality": 3,
+   "url": "https://cdn.example.com/uol-720.mp4?ver=2&r=http%3A%2F%2Fmais.uol.com.br"
+  },
+  {
+   "format_id": "mobile",
+   "quality": 0,
+   "url": "https://cdn.example.com/uol-mobile.mp4?ver=2&r=http%3A%2F%2Fmais.uol.com.br"
+  }
+ ],
+ "id": "15951931",
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnails": [
+  {
+   "id": "Small",
+   "url": "https://cdn.example.com/uol-s.jpg"
+  },
+  {
+   "id": "Medium",
+   "url": "https://cdn.example.com/uol-m.jpg"
+  },
+  {
+   "id": "Wmedium",
+   "url": "https://cdn.example.com/uol-wm.jpg"
+  },
+  {
+   "id": "Large",
+   "url": "https://cdn.example.com/uol-l.jpg"
+  },
+  {
+   "id": "Wlarge",
+   "url": "https://cdn.example.com/uol-wl.jpg"
+  },
+  {
+   "id": "Xlarge",
+   "url": "https://cdn.example.com/uol-xl.jpg"
+  }
+ ],
+ "timestamp": 1470393060,
+ "title": "Miss simpatia e encontrada morta",
+ "view_count": 12345
+}
+[uplynk] Extracting URL: http://content.uplynk.com/e89eaf2ce9054aa89d92ddb2d817a52e.m3u8
+=== uplynk ===
+{
+ "duration": 530.2739166666679,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "http://content.uplynk.com/e89eaf2ce9054aa89d92ddb2d817a52e.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "http://content.uplynk.com/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "http://content.uplynk.com/e89eaf2ce9054aa89d92ddb2d817a52e.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "http://content.uplynk.com/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "e89eaf2ce9054aa89d92ddb2d817a52e",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/uplynk.jpg",
+ "title": "030816-kgo-530pm-solar-eclipse-vid_web.mp4",
+ "uploader_id": "4413701bf5a1488db55b767f8ae9d4fa"
+}
+[uplynk:preplay] Extracting URL: https://xxx.uplynk.com/preplay/e89eaf2ce9054aa89d92ddb2d817a52e.json
+=== uplynk_preplay ===
+{
+ "duration": 530.2739166666679,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "extra_param_to_segment_url": "pbs=abc123session",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "http://content.uplynk.com/e89eaf2ce9054aa89d92ddb2d817a52e.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "http://content.uplynk.com/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "extra_param_to_segment_url": "pbs=abc123session",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "http://content.uplynk.com/e89eaf2ce9054aa89d92ddb2d817a52e.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "http://content.uplynk.com/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "e89eaf2ce9054aa89d92ddb2d817a52e",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/uplynk.jpg",
+ "title": "030816-kgo-530pm-solar-eclipse-vid_web.mp4",
+ "uploader_id": "4413701bf5a1488db55b767f8ae9d4fa"
+}
+[Urort] Extracting URL: https://urort.p3.no/#!/Band/Gerilja
+=== urort ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "formats": [
+    {
+     "ext": "mp3",
+     "format_id": "mp3-192",
+     "quality": 3,
+     "tbr": 192,
+     "url": "http://p3urort.blob.core.windows.net/tracks/track1.mp3"
+    },
+    {
+     "ext": "mp3",
+     "format_id": "mp3-128",
+     "quality": 3,
+     "tbr": 128,
+     "url": "http://p3urort.blob.core.windows.net/tracks/track2.mp3"
+    }
+   ],
+   "id": "33124-24",
+   "thumbnail": "http://urort.p3.no/cloud/images/gerilja.jpg",
+   "title": "The Bomb",
+   "upload_date": "20100323",
+   "uploader": "Gerilja",
+   "uploader_id": "Gerilja"
+  }
+ ],
+ "id": "Gerilja",
+ "title": "Gerilja"
+}
+[URPlay] Extracting URL: https://urplay.se/program/203704-ur-samtiden-livet-universum-och-rymdens-markliga-musik-om-vetenskap-kritiskt-tankande-och-motstand
+=== urplay ===
+{
+ "age_limit": 15,
+ "categories": [
+  "Kultur & historia"
+ ],
+ "description": "UR description here",
+ "duration": 2269,
+ "episode": "Om vetenskap, kritiskt tänkande och motstånd",
+ "episode_number": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/ur/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ur/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/ur/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ur/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "203704",
+ "season": null,
+ "series": "UR Samtiden - Livet, universum och rymdens märkliga musik",
+ "subtitles": {
+  "swe": [
+   {
+    "ext": "srt",
+    "url": "https://cdn.example.com/ur-sv.srt"
+   }
+  ]
+ },
+ "tags": [
+  "Kritiskt tänkande",
+  "Vetenskap"
+ ],
+ "thumbnails": [
+  {
+   "id": "1_hd",
+   "url": "https://assets.ur.se/id/203704/images/1_hd.jpg"
+  }
+ ],
+ "timestamp": 1513209600,
+ "title": "UR Samtiden - Livet, universum och rymdens märkliga musik : Om vetenskap, kritiskt tänkande och motstånd"
+}
+[USAToday] Extracting URL: http://www.usatoday.com/media/cinematic/video/81729424/us-france-warn-syrian-regime-ahead-of-new-peace-talks/
+=== usatoday ===
+{
+ "_type": "url_transparent",
+ "description": "USAToday description here",
+ "duration": 83,
+ "id": "81729424",
+ "ie_key": "BrightcoveNew",
+ "thumbnail": "https://cdn.example.com/usatoday.jpg",
+ "title": "US, France warn Syrian regime ahead of new peace talks",
+ "url": "http://players.brightcove.net/29906170001/default_default/index.html?videoId=4799374959001"
+}
+[ustream] Extracting URL: http://www.ustream.tv/recorded/20274954
+=== ustream ===
+{
+ "description": "Ustream description here",
+ "duration": 123.5,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": 123456.0,
+   "id": "20274954",
+   "url": "https://cdn.example.com/ustream.mp4"
+  }
+ ],
+ "id": "20274954",
+ "thumbnails": [
+  {
+   "id": "small",
+   "url": "https://cdn.example.com/us-s.jpg"
+  },
+  {
+   "id": "large",
+   "url": "https://cdn.example.com/us-l.jpg"
+  }
+ ],
+ "timestamp": 1328577035,
+ "title": "Young Americans for Liberty February 7, 2012 2:28 AM",
+ "uploader": "yaliberty",
+ "uploader_id": "6780869",
+ "view_count": 100
+}
+[ustream] Extracting URL: https://www.ustream.tv/embed/10299409
+=== ustream_embed ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Ustream",
+   "url": "http://www.ustream.tv/recorded/111"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Ustream",
+   "url": "http://www.ustream.tv/recorded/222"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Ustream",
+   "url": "http://www.ustream.tv/recorded/333"
+  }
+ ],
+ "id": "10299409"
+}
+[ustream:channel] Extracting URL: http://www.ustream.tv/channel/channeljapan
+=== ustream_channel ===
+{
+ "_type": "playlist",
+ "display_id": "channeljapan",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Ustream",
+   "url": "http://www.ustream.tv/recorded/111"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Ustream",
+   "url": "http://www.ustream.tv/recorded/222"
+  }
+ ],
+ "id": "10874166"
+}
+[Vbox7] Extracting URL: http://vbox7.com/play:0946fff23c
+=== vbox7 ===
+{
+ "__x_forwarded_for_ip": "95.42.13.163",
+ "description": "Vbox7 LD description",
+ "duration": 2640,
+ "formats": [
+  {
+   "ext": null,
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/vb/0946fff23c.m3u8"
+  },
+  {
+   "format_id": "http-360",
+   "height": 360,
+   "url": "https://cdn.example.com/vb/0946fff23c_360.mp4"
+  },
+  {
+   "format_id": "http-720",
+   "height": 720,
+   "url": "https://cdn.example.com/vb/0946fff23c_720.mp4"
+  }
+ ],
+ "id": "0946fff23c",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/vbox7.jpg"
+  }
+ ],
+ "timestamp": 1470960000,
+ "title": "Vbox7 Title Here",
+ "uploader": "zdraveibulgaria"
+}
+[Vevo] Extracting URL: http://www.vevo.com/watch/hurts/somebody-to-die-for/GB1101300280
+=== vevo ===
+{
+ "age_limit": 0,
+ "artist": "Hurts",
+ "duration": 240,
+ "formats": [
+  {
+   "abr": 128,
+   "acodec": "aac",
+   "ext": "mp4",
+   "format_id": "http-level3-720p",
+   "height": 720,
+   "url": "https://cdn.example.com/vevo/video_720p_1280x720_h264_2500_aac_128.mp4",
+   "vbr": 2500,
+   "vcodec": "h264",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-level3-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vevo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vevo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-level3-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vevo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vevo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "genre": "Pop",
+ "id": "GB1101300280",
+ "thumbnail": "https://cdn.example.com/vevo.jpg",
+ "timestamp": 1372032000,
+ "title": "Hurts - Somebody to Die For",
+ "track": "Somebody to Die For",
+ "uploader": "Hurts",
+ "view_count": 12345
+}
+[VevoPlaylist] Extracting URL: https://www.vevo.com/watch/playlist/rock123
+=== vevo_playlist ===
+{
+ "_type": "playlist",
+ "description": "Rock desc",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Vevo",
+   "url": "vevo:GB1101300280"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Vevo",
+   "url": "vevo:USUV71302923"
+  }
+ ],
+ "id": "rock123",
+ "title": "Rock Playlist"
+}
+[VGTV] Extracting URL: http://www.vgtv.no/#!/video/84196/hevnen-er-soet-episode-10-abu
+=== vgtv ===
+{
+ "description": "VGTV description here",
+ "duration": 648.0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vgtv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vgtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vgtv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vgtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "mp4-2500",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/vgtv/1280_720_2500.mp4",
+   "width": 1280
+  },
+  {
+   "format_id": "mp4-800",
+   "height": 360,
+   "tbr": 800,
+   "url": "https://cdn.example.com/vgtv/640_360_800.mp4",
+   "width": 640
+  }
+ ],
+ "id": "84196",
+ "is_live": false,
+ "thumbnail": "https://cdn.example.com/vgtv.jpg?t[]=900x506q80",
+ "timestamp": 1404626400,
+ "title": "Hevnen er søt: Episode 10 - Abu",
+ "view_count": 12345
+}
+[bt:article] Extracting URL: http://www.bt.no/nyheter/lokalt/Kjemper-for-internatet-1788214.html
+=== btarticle ===
+{
+ "_type": "url",
+ "ie_key": "VGTV",
+ "url": "bttv:23199"
+}
+[bt:vestlendingen] Extracting URL: http://www.bt.no/spesial/vestlendingen/#!/86588
+=== btvestlendingen ===
+{
+ "_type": "url",
+ "ie_key": "VGTV",
+ "url": "bttv:86588"
+}
+[vice] Extracting URL: https://video.vice.com/en_us/video/pet-cremator/58c69e38a55424f1227dc3f7
+=== vice ===
+{
+ "age_limit": 14,
+ "description": "Vice desc here",
+ "duration": 300,
+ "episode_id": "ep1",
+ "episode_number": 3,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vice/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vice/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vice/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vice/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "58c69e38a55424f1227dc3f7",
+ "season_id": "s1",
+ "season_number": 1,
+ "series": "Vice Show Title",
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/vice-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/vice.jpg",
+ "timestamp": 1489664942,
+ "title": "Pet Cremator Title",
+ "uploader": "vice",
+ "uploader_id": "57a204088cb727dec794c67b"
+}
+[vice:show] Extracting URL: https://video.vice.com/en_us/show/fck-thats-delicious
+=== vice_show ===
+{
+ "_type": "playlist",
+ "description": "Show desc here",
+ "entries": "<yt_dlp.utils.OnDemandPagedList object at 0x716b2b9f40e0>",
+ "id": "57a2040c8cb727dec794c901",
+ "title": "F*ck, That’s Delicious"
+}
+[vice:article] Extracting URL: https://www.vice.com/en_us/article/on-set-with-the-woman-making-mormon-porn-in-utah
+=== vice_article ===
+{
+ "_type": "url_transparent",
+ "display_id": "on-set-with-the-woman-making-mormon-porn-in-utah",
+ "ie_key": "Vice",
+ "url": "https://video.vice.com/en_us/video/x/58c69e38a55424f1227dc3f7"
+}
+[Viddler] Extracting URL: http://www.viddler.com/v/43903784
+=== viddler ===
+{
+ "categories": [
+  "video content",
+  "how to"
+ ],
+ "comment_count": 5,
+ "description": "Viddler desc here",
+ "duration": 100.89,
+ "formats": [
+  {
+   "ext": "mov",
+   "filesize": 12345,
+   "format_id": "720p",
+   "format_note": "720p",
+   "height": 720,
+   "source_preference": -1,
+   "url": "https://cdn.example.com/vid-720.mov",
+   "width": 1280
+  },
+  {
+   "ext": "mov",
+   "filesize": 12345,
+   "format_id": "720p-cdn",
+   "format_note": "720p",
+   "height": 720,
+   "source_preference": 1,
+   "url": "http://cdn2.example.com/vid-720.mov",
+   "width": 1280
+  },
+  {
+   "ext": "mov",
+   "filesize": 12345,
+   "format_id": "720p-html5",
+   "format_note": "720p",
+   "height": 720,
+   "source_preference": 0,
+   "url": "https://cdn.example.com/vid-720.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "43903784",
+ "thumbnail": "https://cdn.example.com/viddler.jpg",
+ "timestamp": 1335371429,
+ "title": "Video Made Easy",
+ "uploader": "viddler",
+ "view_count": 1000
+}
+[Videa] Extracting URL: http://videa.hu/videok/allatok/az-orult-kigyasz-285-kigyot-kigyo-8YfIAjxwWGwT8HVQ
+=== videa ===
+{
+ "age_limit": 0,
+ "duration": 21,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/videa-720.mp4?md5=abc123hash&expires=1234567890",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "360p",
+   "height": 360,
+   "url": "https://cdn.example.com/videa-360.mp4",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "8YfIAjxwWGwT8HVQ",
+ "thumbnail": "https://cdn.example.com/videa.jpg",
+ "title": "Videa Title Here"
+}
+[ViMP] Extracting URL: https://videocampus.sachsen.de/video/Was-ist-selbstgesteuertes-Lernen/fc99c527e4205b121cb7c74433469262
+=== videocampus ===
+{
+ "description": "Videocampus description here",
+ "display_id": "Was-ist-selbstgesteuertes-Lernen",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://videocampus.sachsen.de/media/hlsMedium/key/fc99c527e4205b121cb7c74433469262/format/auto/ext/mp4/learning/0/path/m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://videocampus.sachsen.de/media/hlsMedium/key/fc99c527e4205b121cb7c74433469262/format/auto/ext/mp4/learning/0/path/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://videocampus.sachsen.de/media/hlsMedium/key/fc99c527e4205b121cb7c74433469262/format/auto/ext/mp4/learning/0/path/m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://videocampus.sachsen.de/media/hlsMedium/key/fc99c527e4205b121cb7c74433469262/format/auto/ext/mp4/learning/0/path/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "url": "https://videocampus.sachsen.de/getMedium/fc99c527e4205b121cb7c74433469262.mp4"
+  }
+ ],
+ "id": "fc99c527e4205b121cb7c74433469262",
+ "subtitles": {},
+ "thumbnail": "https://videocampus.sachsen.de/cache/6f4a85096ba24cb398e6ce54446b57ae.jpg",
+ "title": "Was ist selbstgesteuertes Lernen?"
+}
+[ViMP:Playlist] Extracting URL: https://vimp.oth-regensburg.de/channel/Designtheorie-1-SoSe-2020/3
+=== vimp_playlist ===
+{
+ "_type": "playlist",
+ "entries": "<yt_dlp.utils.OnDemandPagedList object at 0x716b2b83c260>",
+ "id": "channel-3",
+ "title": "Designtheorie 1 SoSe 2020 - Channels - ViMP OTH Regensburg"
+}
+[VideoPress] Extracting URL: https://videopress.com/embed/kUJmAcSf
+=== videopress ===
+{
+ "age_limit": 0,
+ "description": "",
+ "duration": 635.0,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "std-mp4",
+   "quality": 0,
+   "url": "https://videos.files.wordpress.com/std/video.mp4"
+  },
+  {
+   "ext": "ogg",
+   "format_id": "std-ogg",
+   "quality": 0,
+   "url": "https://videos.files.wordpress.com/std/video.ogg"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hd-mp4",
+   "quality": 2,
+   "url": "https://videos.files.wordpress.com/hd/video.mp4"
+  },
+  {
+   "format_id": "original",
+   "height": 720,
+   "quality": 3,
+   "url": "https://videos.files.wordpress.com/original/video.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "kUJmAcSf",
+ "thumbnail": "https://videos.files.wordpress.com/poster.jpg",
+ "timestamp": 1434962335,
+ "title": "VideoPress Demo"
+}
+[Vidflex] Extracting URL: https://video.hockeycanada.ca/en/c/nwt-micd-up-with-jamie-lee-rattray.107486
+=== vidflex ===
+{
+ "description": "Vidflex description here",
+ "duration": 115,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vidflex/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vidflex/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vidflex/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vidflex/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "http-720",
+   "tbr": 720,
+   "url": "https://cdn.example.com/vidflex/video_720k.mp4"
+  }
+ ],
+ "id": "107486",
+ "tags": [
+  "English",
+  " 2021",
+  " National Women's Team"
+ ],
+ "thumbnails": [
+  {
+   "url": "https://wpmedia01-a.akamaihd.net/en/asset/public/image/vf.jpg"
+  }
+ ],
+ "timestamp": 1634256000,
+ "title": "NWT: Mic’d up with Jamie Lee Rattray"
+}
+[Vidio] Extracting URL: http://www.vidio.com/watch/165683-dj_ambred-booyah-live-2015
+=== vidio ===
+{
+ "channel": "Cover Music Video",
+ "channel_id": "280236",
+ "comment_count": 10,
+ "description": "Vidio description here",
+ "dislike_count": 5,
+ "display_id": "dj_ambred-booyah-live-2015",
+ "duration": 149,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vidio/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vidio/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vidio/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vidio/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "165683",
+ "like_count": 100,
+ "subtitles": {},
+ "tags": [
+  "tag-a",
+  "tag-b"
+ ],
+ "thumbnail": "https://cdn.example.com/vidio.jpg",
+ "timestamp": 1444903200,
+ "title": "DJ_AMBRED - Booyah (Live 2015)",
+ "uploader": "TWELVE Pic",
+ "uploader_id": "twelvepictures",
+ "uploader_url": "https://www.vidio.com/@twelvepictures",
+ "view_count": 2000
+}
+[VidioPremier] Extracting URL: https://www.vidio.com/premier/2885/badai-pasti-berlalu
+=== vidio_premier ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "VidioPremier",
+   "url": "https://www.vidio.com/premier/2885/badai-pasti-berlalu#__youtubedl_smuggle=%7B%22url%22%3A+%22https%3A%2F%2Fapi.vidio.com%2Fplaylists%2Fp1%2Fvideos%22%2C+%22id%22%3A+%22p1%22%2C+%22title%22%3A+%22Playlist+One%22%7D"
+  },
+  {
+   "_type": "url",
+   "ie_key": "VidioPremier",
+   "url": "https://www.vidio.com/premier/2885/badai-pasti-berlalu#__youtubedl_smuggle=%7B%22url%22%3A+%22https%3A%2F%2Fapi.vidio.com%2Fplaylists%2Fp2%2Fvideos%22%2C+%22id%22%3A+%22p2%22%2C+%22title%22%3A+%22Playlist+Two%22%7D"
+  }
+ ],
+ "id": "2885"
+}
+[VidioPremier] Extracting URL: https://www.vidio.com/premier/2885/badai-pasti-berlalu#__youtubedl_smuggle=%7B%22url%22%3A+%22https%3A%2F%2Fapi.vidio.com%2Fplaylists%2Fp1%2Fvideos%22%2C+%22id%22%3A+%22p1%22%2C+%22title%22%3A+%22Playlist+One%22%7D
+=== vidio_premier_smuggled ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "165683",
+   "ie_key": "Vidio",
+   "url": "https://www.vidio.com/watch/165683-dj_ambred-booyah-live-2015"
+  },
+  {
+   "_type": "url",
+   "id": "165684",
+   "ie_key": "Vidio",
+   "url": "https://www.vidio.com/watch/165684-second-video"
+  }
+ ],
+ "id": "p1",
+ "title": "Playlist One"
+}
+[VidioLive] Extracting URL: https://www.vidio.com/live/204-sctv
+=== vidio_live ===
+{
+ "description": "Live desc here",
+ "dislike_count": 2,
+ "display_id": "sctv",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vidio-live/index.m3u8?tok=abc",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vidio-live/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vidio-live/index.m3u8?tok=abc",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vidio-live/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vidio-live2/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vidio-live2/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vidio-live2/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vidio-live2/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "204",
+ "is_live": true,
+ "like_count": 10,
+ "thumbnail": "https://cdn.example.com/vidio-live.jpg",
+ "timestamp": 1577836800,
+ "title": "SCTV",
+ "uploader": "SCTV",
+ "uploader_id": "sctv",
+ "uploader_url": "https://www.vidio.com/@sctv"
+}
