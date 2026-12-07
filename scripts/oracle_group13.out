@@ -1,0 +1,2109 @@
+[Tagesschau] Extracting URL: http://www.tagesschau.de/multimedia/video/video-102143.html
+=== tagesschau ===
+{
+ "description": "Tagesschau OG description here",
+ "duration": 138,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/tag/master.m3u8"
+  }
+ ],
+ "id": "video-102143",
+ "thumbnail": "https://cdn.example.com/tag.jpg",
+ "timestamp": 1672650000,
+ "title": "Regierungsumbildung in Athen: Neue Minister in Griechenland vereidigt"
+}
+[Tagesschau] Extracting URL: http://www.tagesschau.de/multimedia/audio/audio-29417.html
+=== tagesschau_audio ===
+{
+ "description": "Tagesschau audio OG description",
+ "duration": 932,
+ "formats": [
+  {
+   "url": "https://cdn.example.com/tag/audio.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "audio-29417",
+ "thumbnail": "https://cdn.example.com/tag-audio.jpg",
+ "timestamp": 1679475600,
+ "title": "EU-Gipfel: Im Verbrennerstreit hat Deutschland maximalen Schaden angerichtet"
+}
+[teachertube] Extracting URL: http://www.teachertube.com/viewVideo.php?video_id=339997
+=== teachertube ===
+{
+ "description": "Measures of dispersion from a frequency table",
+ "formats": [
+  {
+   "quality": 2,
+   "url": "https://cdn.example.com/tt-alt.mp4"
+  },
+  {
+   "quality": 2,
+   "url": "https://cdn.example.com/tt.mp4"
+  }
+ ],
+ "id": "339997",
+ "thumbnail": "https://cdn.example.com/tt.jpg",
+ "title": "Measures of dispersion from a frequency table"
+}
+[teachertube:user:collection] Extracting URL: http://www.teachertube.com/user/profile/rbhagwati2
+=== teachertube_user ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "TeacherTube",
+   "url": "https://www.teachertube.com/video/some-title-123"
+  },
+  {
+   "_type": "url",
+   "ie_key": "TeacherTube",
+   "url": "https://www.teachertube.com/audio/some-audio-456"
+  },
+  {
+   "_type": "url",
+   "ie_key": "TeacherTube",
+   "url": "https://www.teachertube.com/video/other-title-789"
+  }
+ ],
+ "id": "rbhagwati2"
+}
+[TeamTreeHouse] Extracting URL: https://teamtreehouse.com/library/application-overview-2
+=== teamtreehouse_video ===
+{
+ "description": "TeamTreeHouse video description here",
+ "duration": 30.0,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": null,
+   "height": null,
+   "http_headers": {
+    "Referer": "https://teamtreehouse.com/library/application-overview-2"
+   },
+   "tbr": null,
+   "url": "https://cdn.example.com/tth.mp4",
+   "vcodec": null,
+   "width": null
+  }
+ ],
+ "id": "application-overview-2",
+ "subtitles": {},
+ "thumbnail": null,
+ "title": "Application Overview"
+}
+[TeamTreeHouse] Extracting URL: https://teamtreehouse.com/library/deploying-a-react-app
+=== teamtreehouse_workshop ===
+{
+ "_type": "playlist",
+ "description": "TeamTreeHouse workshop description here",
+ "entries": [
+  {
+   "_type": "url_transparent",
+   "id": "introduction-to-react",
+   "ie_key": "TeamTreeHouse",
+   "url": "https://teamtreehouse.com/library/introduction-to-react"
+  },
+  {
+   "_type": "url_transparent",
+   "id": "deploying-react-app-2",
+   "ie_key": "TeamTreeHouse",
+   "url": "https://teamtreehouse.com/library/deploying-react-app-2"
+  }
+ ],
+ "id": "deploying-a-react-app",
+ "title": "Deploying a React App"
+}
+[TelecaribePlay] Extracting URL: https://www.play.telecaribe.co/breicok
+=== telecaribe ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://cdn.example.com/tc1.mp4"
+  },
+  {
+   "_type": "url",
+   "url": "https://cdn.example.com/tc2.mp4"
+  }
+ ],
+ "id": "breicok",
+ "title": "Breicok"
+}
+[TelecaribePlay] Extracting URL: https://www.play.telecaribe.co/live
+=== telecaribe_live ===
+{
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/tc-live.m3u8"
+  }
+ ],
+ "id": "live",
+ "is_live": true,
+ "subtitles": {},
+ "title": "Senal en vivo"
+}
+[telegram:embed] Extracting URL: https://t.me/europa_press/613
+=== telegram ===
+{
+ "channel": "Europa Press",
+ "channel_id": "europa_press",
+ "description": "Some description text here",
+ "duration": 61,
+ "formats": [
+  {
+   "ext": "mp4",
+   "url": "https://cdn.example.com/tg.mp4"
+  }
+ ],
+ "id": "613",
+ "thumbnail": "https://cdn.example.com/tg.jpg",
+ "timestamp": 1635595200,
+ "title": "Some description text here",
+ "webpage_url": "https://t.me/europa_press/613?single=True"
+}
+[telegram:embed] Extracting URL: https://t.me/vorposte/29342
+[telegram:embed] Downloading playlist vorposte-29342 - add --no-playlist to download just the video 29342
+=== telegram_playlist ===
+{
+ "_type": "playlist",
+ "description": "Two video post description",
+ "entries": [
+  {
+   "channel": "Vorpost",
+   "channel_id": "vorposte",
+   "description": "Two video post description",
+   "duration": 33,
+   "formats": [
+    {
+     "ext": "mp4",
+     "url": "https://cdn.example.com/tg1.mp4"
+    }
+   ],
+   "id": "29342",
+   "thumbnail": "https://cdn.example.com/tg1.jpg",
+   "timestamp": 1666353600,
+   "title": "Two video post description",
+   "webpage_url": "https://t.me/vorposte/29342?single=True"
+  },
+  {
+   "channel": "Vorpost",
+   "channel_id": "vorposte",
+   "description": "Two video post description",
+   "duration": 35,
+   "formats": [
+    {
+     "ext": "mp4",
+     "url": "https://cdn.example.com/tg2.mp4"
+    }
+   ],
+   "id": "29343",
+   "thumbnail": "https://cdn.example.com/tg2.jpg",
+   "timestamp": 1666353600,
+   "title": "Two video post description",
+   "webpage_url": "https://t.me/vorposte/29343?single=True"
+  }
+ ],
+ "id": "vorposte-29342",
+ "title": "Vorpost 29342"
+}
+[Telewebion] Extracting URL: http://www.telewebion.ir/episode/0x1b3139c/
+=== telewebion ===
+{
+ "channel": "Channel 3",
+ "channel_id": "0x1b1a761",
+ "channel_url": "https://telewebion.ir/live/tv3",
+ "duration": 420,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdna.telewebion.ir/tv3/episode/0x1b3139c/playlist.m3u8"
+  }
+ ],
+ "id": "0x1b3139c",
+ "release_timestamp": 1425538814,
+ "series": "Football Plus",
+ "series_id": "0x1b2505c",
+ "tags": [
+  "sports",
+  "europe"
+ ],
+ "thumbnail": "https://static.telewebion.ir/episodeImages/YjFhM2MxMDBkMDNiZTU0MjE5YjQ3ZDY0Mjk1ZDE0ZmUwZWU3OTE3OWRmMDAyODNhNzNkNjdmMWMzMWIyM2NmMA/default",
+ "timestamp": 1425542014,
+ "title": "Telewebion Episode Title",
+ "view_count": 1234
+}
+[TestURL] Extracting URL: test:
+=== testurl ===
+{
+ "id": ":test",
+ "title": "",
+ "url": "test:"
+}
+[TF1] Extracting URL: https://www.tf1.fr/tmc/quotidien-avec-yann-barthes/videos/quotidien-premiere-partie-11-juin-2019.html
+=== tf1 ===
+{
+ "_type": "url_transparent",
+ "description": "TF1 video description here",
+ "duration": 1738,
+ "episode_number": 21,
+ "id": "13641379",
+ "season_number": 3,
+ "series": "Quotidien avec Yann Barthes",
+ "tags": [
+  "integral",
+  "quotidien",
+  "Replay"
+ ],
+ "thumbnails": [
+  {
+   "url": "https://photos.tf1.fr/1280/720/tf1-thumb.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1560247200,
+ "title": "TF1 Video Title Here",
+ "url": "wat:13641379"
+}
+[TheChosen] Extracting URL: https://watch.thechosen.tv/video/184683594325
+=== thechosen ===
+{
+ "description": "The Chosen description here",
+ "duration": 4212,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/chosen/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/chosen/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/chosen/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/chosen/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/chosen/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/chosen/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/chosen/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/chosen/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/chosen/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/chosen/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "184683594325",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "id": "small",
+   "url": "https://cdn.example.com/chosen-small.jpg"
+  },
+  {
+   "id": "large",
+   "url": "https://cdn.example.com/chosen-large.jpg"
+  }
+ ],
+ "title": "Season 3 Episode 2: Two by Two"
+}
+[TheGuardianPodcast] Extracting URL: https://www.theguardian.com/news/audio/2023/nov/03/we-are-just-getting-started-the-plastic-eating-bacteria-that-could-change-the-world-podcast
+=== guardian ===
+{
+ "creator": "Stephen Buranyi",
+ "description": "Guardian podcast description here",
+ "id": "we-are-just-getting-started-the-plastic-eating-bacteria-that-could-change-the-world-podcast",
+ "release_date": "20231103",
+ "thumbnail": "https://cdn.example.com/guardian.jpg",
+ "title": "Guardian Podcast Title Here",
+ "url": "https://cdn.example.com/guardian.mp3"
+}
+[TheGuardianPodcastPlaylist] Extracting URL: https://www.theguardian.com/football/series/theguardianswomensfootballweekly
+=== guardian_playlist ===
+{
+ "_type": "playlist",
+ "description": "Guardian series description here",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "TheGuardianPodcast",
+   "url": "https://www.theguardian.com/football/audio/2023/nov/06/episode-one"
+  },
+  {
+   "_type": "url",
+   "ie_key": "TheGuardianPodcast",
+   "url": "https://www.theguardian.com/football/audio/2023/oct/30/episode-two"
+  }
+ ],
+ "id": "theguardianswomensfootballweekly",
+ "title": "The Guardian Women's Football Weekly"
+}
+[ThisOldHouse] Extracting URL: https://www.thisoldhouse.com/furniture/21017078/how-to-build-a-storage-bench
+=== thisoldhouse_bc ===
+{
+ "_type": "url",
+ "id": "6325298523112",
+ "ie_key": "BrightcoveNew",
+ "url": "https://players.brightcove.net/6314471934001/default_default/index.html?videoId=6325298523112#__youtubedl_smuggle=%7B%22referrer%22%3A+%22https%3A%2F%2Fwww.thisoldhouse.com%2Ffurniture%2F21017078%2Fhow-to-build-a-storage-bench%22%7D"
+}
+[ThisOldHouse] Extracting URL: https://www.thisoldhouse.com/21083431/seaside-transformation-the-westerly-project
+=== thisoldhouse_zype ===
+{
+ "_type": "url",
+ "id": "0123456789abcdef01234567",
+ "ie_key": "Zype",
+ "url": "https://www.thisoldhouse.com/videos/zype/0123456789abcdef01234567"
+}
+[3qsdn] Extracting URL: https://playout.3qsdn.com/7201c779-6b3c-11e7-a40e-002590c750be
+=== threeqsdn ===
+{
+ "_format_sort_fields": [
+  "res",
+  "source_preference"
+ ],
+ "description": "Video Ads Demo",
+ "duration": 888.032,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/3q/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/3q/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/3q/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/3q/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "http-mp4-720p",
+   "height": 720,
+   "source_preference": 0,
+   "url": "https://cdn.example.com/3q-720.mp4",
+   "vcodec": null,
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "http-mp4-360p",
+   "height": 360,
+   "source_preference": 0,
+   "url": "https://cdn.example.com/3q-360.mp4",
+   "vcodec": null,
+   "width": 640
+  }
+ ],
+ "id": "7201c779-6b3c-11e7-a40e-002590c750be",
+ "is_live": false,
+ "subtitles": {
+  "eng": [
+   {
+    "url": "https://cdn.example.com/3q-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/3q.jpg",
+ "timestamp": 1500249603,
+ "title": "Video Ads"
+}
+=== threeqsdn_embed ===
+[
+ {
+  "_type": "url_transparent",
+  "ie_key": "ThreeQSDN",
+  "uploader": "example.com",
+  "url": "https://playout.3qsdn.com/7201c779-6b3c-11e7-a40e-002590c750be"
+ }
+]
+[ThreeSpeak] Extracting URL: https://3speak.tv/watch?v=dannyshine/wjgoxyfy
+=== threespeak ===
+{
+ "description": "ThreeSpeak video description here",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "https-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/3s/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/3s/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "https-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/3s/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/3s/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "duration": 2703.867,
+   "ext": "mp4",
+   "filesize": 1620054781,
+   "format_id": "https-mp4",
+   "format_note": "Original file",
+   "quality": 11,
+   "url": "https://threespeakvideo.b-cdn.net/wjgoxyfy/video.mp4"
+  }
+ ],
+ "id": "wjgoxyfy",
+ "subtitles": {},
+ "tags": [
+  "sex",
+  "covid",
+  "comedy"
+ ],
+ "thumbnail": "https://img.3speakcontent.co/wjgoxyfy/thumbnails/default.png",
+ "title": "Can People who took the Vax think Critically",
+ "upload_date": "20211021",
+ "uploader": "dannyshine"
+}
+[ThreeSpeakUser] Extracting URL: https://3speak.tv/user/theycallmedan
+=== threespeak_user ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "ThreeSpeak",
+   "url": "https://3speak.tv/watch?v=dannyshine/wjgoxyfy"
+  },
+  {
+   "_type": "url",
+   "ie_key": "ThreeSpeak",
+   "url": "https://3speak.tv/watch?v=dannyshine/abcdefg"
+  }
+ ],
+ "id": "theycallmedan"
+}
+[TMZ] Extracting URL: http://www.tmz.com/videos/0-cegprt2p/
+=== tmz ===
+{
+ "description": "TMZ description here",
+ "duration": 772,
+ "id": "http://www.tmz.com/videos/0-cegprt2p/",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/tmz.jpg"
+  }
+ ],
+ "timestamp": 1467799200,
+ "title": "TMZ Video Title Here",
+ "url": "https://cdn.example.com/tmz.mp4"
+}
+[toutiao] Extracting URL: https://www.toutiao.com/video/7505382061495176511/
+=== toutiao ===
+{
+ "comment_count": 5,
+ "duration": 9.753,
+ "formats": [
+  {
+   "acodec": "aac",
+   "asr": 44100,
+   "audio_channels": 2,
+   "ext": "mp4",
+   "filesize": 12345,
+   "format_id": "720p",
+   "fps": 30,
+   "height": 720,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/toutiao-720.mp4",
+   "vcodec": "h264",
+   "width": 1280
+  }
+ ],
+ "id": "7505382061495176511",
+ "like_count": 10,
+ "release_timestamp": 1747483344,
+ "thumbnail": "https://cdn.example.com/toutiao-poster.jpg",
+ "title": "Toutiao Video Title Here",
+ "uploader": "Toutiao Uploader",
+ "uploader_id": "MS4wLjABAAAAeateBb9Su8I3MJOZozmvyzWktmba5LMlliRDz1KffnM",
+ "view_count": 100,
+ "webpage_url": "https://www.toutiao.com/video/7505382061495176511/"
+}
+[TrtWorld] Extracting URL: https://www.trtworld.com/video/news/turkiye-switches-to-sustainable-tourism-16067690
+=== trtworld ===
+{
+ "description": "TRT description here",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/trt/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/trt/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/trt/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/trt/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": null,
+   "format_id": "",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/trt-ott.m3u8"
+  }
+ ],
+ "id": "16067690",
+ "release_timestamp": 1701511200,
+ "thumbnail": "https://cdn.example.com/trt.jpg",
+ "title": "Turkiye switches to sustainable tourism"
+}
+[TrtWorld] Extracting URL: https://www.trtworld.com/video/africa-matters/locals-learning-to-cope-with-rising-tides-of-kenyas-great-lakes-16059545
+=== trtworld_yt ===
+{
+ "_type": "url",
+ "ie_key": "Youtube",
+ "url": "zEns2dWl00w"
+}
+[TrueID] Extracting URL: https://trueid.id/movie/XYNlDOZZJzL6/pengabdi-setan/
+=== trueid ===
+{
+ "age_limit": 7,
+ "average_rating": 4,
+ "cast": [
+  "Actor One",
+  "Director One"
+ ],
+ "categories": [
+  "Film Indonesia",
+  "Horror"
+ ],
+ "description": "TrueID description here",
+ "display_id": "pengabdi-setan",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/trueid/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/trueid/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/trueid/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/trueid/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "XYNlDOZZJzL6",
+ "like_count": 5,
+ "release_timestamp": 1593511200,
+ "release_year": 1982,
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "id": "thumb1",
+   "url": "https://cdn.example.com/trueid.jpg"
+  }
+ ],
+ "timestamp": 1600250400,
+ "title": "Pengabdi Setan",
+ "view_count": 100
+}
+[Tube8] Extracting URL: http://www.tube8.com/teen/kasia-music-video/229795/
+=== tube8 ===
+{
+ "age_limit": 18,
+ "categories": [
+  "Teen"
+ ],
+ "comment_count": 5,
+ "description": "hot teen Kasia grinding",
+ "dislike_count": 2,
+ "display_id": "kasia-music-video",
+ "duration": 230,
+ "formats": [
+  {
+   "format_id": "720p",
+   "height": 720,
+   "tbr": null,
+   "url": "https://cdn.example.com/tube8-720.mp4"
+  },
+  {
+   "format_id": "",
+   "height": null,
+   "tbr": null,
+   "url": "https://cdn.example.com/tube8.mp4"
+  }
+ ],
+ "id": "229795",
+ "like_count": 10,
+ "tags": [
+  "dancing"
+ ],
+ "thumbnail": "https://cdn.example.com/tube8.jpg",
+ "title": "Kasia music video",
+ "uploader": "unknown",
+ "view_count": 1234
+}
+[tubitv] Extracting URL: https://tubitv.com/tv-shows/554628/s01-e01-rise-of-the-snakes
+=== tubitv ===
+{
+ "description": "TubiTv description here",
+ "duration": 1376,
+ "episode": "Rise of the Snakes",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hlsv3-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tubi/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tubi/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hlsv3-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tubi/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tubi/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/tubi/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/tubi/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tubi/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/tubi/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/tubi/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tubi/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "554628",
+ "release_year": 2011,
+ "season_number": 1,
+ "subtitles": {
+  "English": [
+   {
+    "url": "https://cdn.example.com/tubi-en.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "url": "https://canvas-lb.tubitv.com/tubi.jpg"
+  }
+ ],
+ "title": "S01:E01 - Rise of the Snakes",
+ "uploader_id": "2a9273e728c510d22aa5c57d0646810b"
+}
+[tubitv:series] Extracting URL: https://tubitv.com/series/300000435/the-saddle-club/season-1
+=== tubitv_show ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "episode_number": 1,
+   "id": "111",
+   "ie_key": "TubiTv",
+   "season_number": 1,
+   "url": "https://tubitv.com/tv-shows/111/"
+  },
+  {
+   "_type": "url",
+   "episode_number": 2,
+   "id": "222",
+   "ie_key": "TubiTv",
+   "season_number": 1,
+   "url": "https://tubitv.com/tv-shows/222/"
+  }
+ ],
+ "id": "the-saddle-club-season-1"
+}
+[TV2DK] Extracting URL: https://www.tvsyd.dk/nyheder/28-10-2019/1930/1930-28-okt-2019?autoplay=1#player
+=== tv2dk ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "JWPlatform",
+   "url": "jwplatform:sPp5z21q"
+  },
+  {
+   "_type": "url",
+   "ie_key": "JWPlatform",
+   "url": "jwplatform:oD9cyq0m"
+  }
+ ],
+ "id": "1930-28-okt-2019"
+}
+[TV2DKBornholmPlay] Extracting URL: http://play.tv2bornholm.dk/?area=specifikTV&id=781021
+=== tv2dk_bornholm ===
+{
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/born.m3u8"
+  }
+ ],
+ "id": "781021",
+ "title": "Bornholm Title"
+}
+[tv2play.hu] Extracting URL: https://tv2play.hu/mintaapak/mintaapak_213_epizod_resz
+=== tv2hu ===
+{
+ "description": "TV2Hu description here",
+ "duration": 2164,
+ "episode_number": 213,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tv2hu/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tv2hu/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tv2hu/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tv2hu/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "249240",
+ "release_date": "20210825",
+ "season_number": 1,
+ "series": "Mintaapak",
+ "subtitles": {},
+ "thumbnail": "https://tv2play.hu/thumb.jpg",
+ "title": "Mintaapak - 213. epizod"
+}
+[tv2playseries.hu] Extracting URL: https://tv2play.hu/szalag/59?rendezes=nepszeruseg
+=== tv2hu_series ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "mintaapak/mintaapak_213_epizod_resz",
+   "ie_key": "TV2Hu",
+   "url": "https://tv2play.hu/mintaapak/mintaapak_213_epizod_resz"
+  },
+  {
+   "_type": "url",
+   "id": "taxi_2",
+   "ie_key": "TV2Hu",
+   "url": "https://tv2play.hu/taxi_2"
+  }
+ ],
+ "id": "59"
+}
+[TV4] Extracting URL: http://www.tv4.se/kalla-fakta/klipp/kalla-fakta-5-english-subtitles-2491650
+=== tv4 ===
+{
+ "description": "2491650",
+ "duration": 1335,
+ "episode": "Episode 5",
+ "episode_number": 5,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tv4/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tv4/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tv4/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tv4/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/tv4/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/tv4/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tv4/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/tv4/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/tv4/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tv4/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "2491650",
+ "is_live": false,
+ "season_number": 1,
+ "series": "Kalla fakta",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/tv4.jpg",
+ "timestamp": 1385373600,
+ "title": "Kalla Fakta 5 (english subtitles)"
+}
+[TV5MONDE] Extracting URL: https://www.tv5monde.com/tv/video/65931-baudouin-l-heritage-d-un-roi-baudouin-l-heritage-d-un-roi
+=== tv5mondeplus ===
+{
+ "description": "TV5MondePlus summary description here",
+ "display_id": "65931-baudouin-l-heritage-d-un-roi-baudouin-l-heritage-d-un-roi",
+ "duration": 4842,
+ "episode": "Baudouin Title",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tv5/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tv5/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tv5/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tv5/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/tv5/materials/ABCDEFGHIJ_1234567/deferred.m3u8"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/tv5/materials/ABCDEFGHIJ_1234567/deferred.m3u8"
+  }
+ ],
+ "id": "ABCDEFGHIJ_1234567",
+ "series": "Baudouin Series",
+ "subtitles": {
+  "fra": [
+   {
+    "url": "https://cdn.example.com/tv5-fr.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/tv5.jpg",
+ "timestamp": 1706641242,
+ "title": "Baudouin, l'heritage d'un roi"
+}
+[tv5unis:video] Extracting URL: https://www.tv5unis.ca/videos/bande-annonces/144041
+=== tv5unis_video ===
+{
+ "_old_archive_ids": [
+  "limelightmedia 56862325352147149dce0ae139afced6"
+ ],
+ "age_limit": 0,
+ "description": "TV5Unis video description here",
+ "duration": 61,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tv5unis/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tv5unis/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tv5unis/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tv5unis/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "56862325352147149dce0ae139afced6",
+ "series": "Collection Title",
+ "subtitles": {},
+ "tags": [
+  "drama"
+ ],
+ "title": "Antigone"
+}
+[tv5unis] Extracting URL: https://www.tv5unis.ca/videos/watatatow/saisons/11/episodes/1
+=== tv5unis ===
+{
+ "_old_archive_ids": [
+  "limelightmedia 2c06e4af20f0417b86c2536825287690"
+ ],
+ "age_limit": 8,
+ "description": "TV5Unis series description here",
+ "duration": 1440,
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tv5unis2/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tv5unis2/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tv5unis2/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tv5unis2/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "2c06e4af20f0417b86c2536825287690",
+ "season_number": 11,
+ "series": "Watatatow",
+ "subtitles": {},
+ "tags": [
+  "kids",
+  "series"
+ ],
+ "title": "Watatatow Episode"
+}
+[TVC] Extracting URL: http://www.tvc.ru/video/iframe/id/74622/isPlay/false/id_stat/channel/?acc_video_id=/channel/brand/id/17/show/episodes/episode_id/39702
+=== tvc ===
+{
+ "duration": 1122,
+ "formats": [
+  {
+   "format_id": "720p",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/cdnvideo/720p-abc/tvc-720.mp4",
+   "width": 1280
+  },
+  {
+   "format_id": "360p",
+   "height": 360,
+   "tbr": 800,
+   "url": "https://cdn.example.com/cdnvideo/360p-def/tvc-360.mp4",
+   "width": 640
+  }
+ ],
+ "id": "74622",
+ "thumbnail": "https://cdn.example.com/tvc.jpg",
+ "title": "TVC Title Here"
+}
+[TVCArticle] Extracting URL: http://www.tvc.ru/channel/brand/id/29/show/episodes/episode_id/39702/
+=== tvc_article ===
+{
+ "_type": "url_transparent",
+ "description": "TVC article description here",
+ "ie_key": "TVC",
+ "thumbnail": "https://cdn.example.com/tvc-article.jpg",
+ "title": "TVC Article Title Here",
+ "url": "http://www.tvc.ru/video/iframe/id/74622/isPlay/false/id_stat/channel/?acc_video_id=/channel/brand/id/17/show/episodes/episode_id/39702"
+}
+[tvigle] Extracting URL: http://www.tvigle.ru/video/sokrat/
+=== tvigle ===
+{
+ "age_limit": 12,
+ "description": "Tvigle description here",
+ "display_id": "sokrat",
+ "duration": 6586.0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tvigle/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tvigle/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tvigle/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tvigle/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/tvigle/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/tvigle/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tvigle/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/tvigle/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/tvigle/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tvigle/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "filesize": 123456,
+   "format_id": "mp4-720p",
+   "height": 720,
+   "url": "https://cdn.example.com/tvigle-720.mp4",
+   "vcodec": "mp4"
+  },
+  {
+   "filesize": 65432,
+   "format_id": "mp4-360p",
+   "height": 360,
+   "url": "https://cdn.example.com/tvigle-360.mp4",
+   "vcodec": "mp4"
+  }
+ ],
+ "id": "1848932",
+ "thumbnail": "https://cdn.example.com/tvigle.jpg",
+ "title": "Tvigle Title Here"
+}
+[TVN24] Extracting URL: http://www.tvn24.pl/wiadomosci-z-kraju,3/oredzie-artura-andrusa,702428.html
+=== tvn24 ===
+{
+ "description": "TVN24 description here",
+ "formats": [
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/tvn24-720.mp4"
+  },
+  {
+   "format_id": "480p",
+   "height": 480,
+   "url": "https://cdn.example.com/tvn24-480.mp4"
+  }
+ ],
+ "id": "1584444",
+ "thumbnail": "https://cdn.example.com/tvn24.jpg",
+ "title": "TVN24 Title Here"
+}
+[TVO] Extracting URL: https://www.tvo.org/video/how-can-ontario-survive-the-trade-war
+=== tvo ===
+{
+ "_type": "url_transparent",
+ "categories": [
+  "Documentaries"
+ ],
+ "description": "TVO description here",
+ "display_id": "how-can-ontario-survive-the-trade-war",
+ "duration": 3531,
+ "episode": "How Can Ontario Survive the Trade War?",
+ "episode_id": "how-can-ontario-survive-the-trade-war",
+ "episode_number": 1,
+ "ie_key": "BrightcoveNew",
+ "season_number": 1,
+ "series": "TVO at AMO",
+ "series_id": "tvo-at-amo",
+ "tags": [
+  "ontario",
+  "trade"
+ ],
+ "thumbnail": "https://cdn.example.com/tvo.jpg",
+ "timestamp": 1756980000,
+ "title": "How Can Ontario Survive the Trade War?",
+ "url": "https://players.brightcove.net/18140038001/default_default/index.html?videoId=6377531034112#__youtubedl_smuggle=%7B%22geo_countries%22%3A+%5B%22CA%22%5D%7D"
+}
+[tvopengr:watch] Extracting URL: https://www.tvopen.gr/watch/101009/nikoskaprabelosdenexoymekanenanasthenhsemethmethmetallaxhomikron
+=== tvopengr_watch ===
+{
+ "description": "TVOpenGr JSON-LD description",
+ "display_id": "nikoskaprabelosdenexoymekanenanasthenhsemethmethmetallaxhomikron",
+ "duration": 246,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "stream-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tvopen/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tvopen/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "stream-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tvopen/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tvopen/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "httpstream",
+   "url": "https://cdn.example.com/tvopen-http.mp4"
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "mp4-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/tvopen/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/tvopen/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tvopen/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "mp4-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/tvopen/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/tvopen/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tvopen/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "101009",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "height": 720,
+   "url": "https://opentv-static.siliconweb.com/imgHandler/1280/d573ba71-ec5f-43c6-b4cb-d181f327d3a8.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1641722400,
+ "title": "TVOpenGr Title Here",
+ "url": "https://cdn.example.com/tvopen.mp4"
+}
+[tvopengr:embed] Extracting URL: https://cdn.ethnos.gr/embed/100963
+=== tvopengr_embed ===
+{
+ "_type": "url",
+ "id": "100963",
+ "ie_key": "TVOpenGrWatch",
+ "title": "TVOpenGr Embed Title Here",
+ "url": "https://www.tvopen.gr/watch/100963/koronoiosapotoysdieythyntestonsxoleionselftestgiaosoysdenbrhkan"
+}
