@@ -106,14 +106,39 @@ std::string uppercase_escape(const std::string& s) {
     });
 }
 std::string lowercase_escape(const std::string& s) {
-    return regex_replace_fn(s, std::regex(R"(\u[0-9a-fA-F]{4})"), [](const std::smatch& m) {
-        unsigned long cp = std::stoul(m.str().substr(2), nullptr, 16);
-        std::string out;
-        if (cp < 0x80) out += (char)cp;
-        else if (cp < 0x800) { out += (char)(0xC0 | (cp >> 6)); out += (char)(0x80 | (cp & 0x3F)); }
-        else { out += (char)(0xE0 | (cp >> 12)); out += (char)(0x80 | ((cp >> 6) & 0x3F)); out += (char)(0x80 | (cp & 0x3F)); }
-        return out;
-    });
+    // Hand-rolled scan: std::regex (ECMAScript) rejects the \u escape
+    // that the old regex_replace_fn implementation used.
+    std::string out;
+    for (size_t i = 0; i < s.size();) {
+        if (s[i] == '\\' && i + 5 < s.size() && s[i + 1] == 'u') {
+            bool hex = true;
+            unsigned cp = 0;
+            for (size_t j = 0; j < 4; ++j) {
+                char c = s[i + 2 + j];
+                cp <<= 4;
+                if (c >= '0' && c <= '9') cp |= static_cast<unsigned>(c - '0');
+                else if (c >= 'a' && c <= 'f') cp |= static_cast<unsigned>(c - 'a' + 10);
+                else if (c >= 'A' && c <= 'F') cp |= static_cast<unsigned>(c - 'A' + 10);
+                else hex = false;
+            }
+            if (hex && cp != 0) {
+                if (cp < 0x80) {
+                    out += static_cast<char>(cp);
+                } else if (cp < 0x800) {
+                    out += static_cast<char>(0xC0 | (cp >> 6));
+                    out += static_cast<char>(0x80 | (cp & 0x3F));
+                } else {
+                    out += static_cast<char>(0xE0 | (cp >> 12));
+                    out += static_cast<char>(0x80 | ((cp >> 6) & 0x3F));
+                    out += static_cast<char>(0x80 | (cp & 0x3F));
+                }
+                i += 6;
+                continue;
+            }
+        }
+        out += s[i++];
+    }
+    return out;
 }
 
 std::string limit_length(const std::string& s, size_t length) {
