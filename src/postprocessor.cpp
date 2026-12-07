@@ -40,9 +40,10 @@ std::string shlex_quote_one(const std::string& s) {
         }
     }
     if (safe) return s;
+    // Python shlex.quote: wrap in single quotes, replacing each ' with '"'"'.
     std::string out = "'";
     for (char c : s) {
-        if (c == '\'') out += "'\\''";
+        if (c == '\'') out += "'\"'\"'";
         else out += c;
     }
     out += "'";

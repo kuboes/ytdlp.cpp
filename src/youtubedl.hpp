@@ -50,6 +50,25 @@ struct YdlSinks {
 
 std::string bug_reports_message(const std::string& before = ";");
 
+// Python TypeError raised by %-formatting (and by unicodedata.normalize
+// on a non-str).  Deliberately NOT an std::invalid_argument so that
+// _prepare_filename (which catches only ValueError) lets it propagate,
+// like Python does.
+struct PercentTypeError : std::runtime_error {
+    explicit PercentTypeError(const std::string& msg) : std::runtime_error(msg) {}
+};
+
+// Options for YoutubeDL::prepare_outtmpl / evaluate_outtmpl.
+// sanitize_fn is the deprecated callable-sanitize path (warns once, then
+// is used as sanitize(key, value)); sanitize=true picks the slash-replace
+// or filename sanitizer like Python does.
+using YdlSanitizeFn = std::function<std::string(const std::string& key, const Value& value)>;
+struct OuttmplOptions {
+    bool sanitize = false;
+    bool exec = false;
+    YdlSanitizeFn sanitize_fn = nullptr;
+};
+
 class YoutubeDL {
 public:
     Value params;
@@ -110,6 +129,42 @@ public:
     void parse_outtmpl_impl();
     std::string get_output_path(const std::string& dir_type = "",
                                 const std::string& filename = "") const;
+
+    // ---- outtmpl template engine (part 2) ----
+    // Returns {rewritten template, TMPL_DICT}.  Mutates info_dict's
+    // 'epoch' (via shared storage) like Python's setdefault does.
+    std::pair<std::string, Value> prepare_outtmpl(const std::string& outtmpl, Value info_dict,
+                                                  const OuttmplOptions& opts = OuttmplOptions());
+    std::string evaluate_outtmpl(const std::string& outtmpl, Value info_dict,
+                                 const OuttmplOptions& opts = OuttmplOptions());
+    // Python's `%` operator with a mapping: the final step of
+    // evaluate_outtmpl.  Throws std::invalid_argument on bad format
+    // strings (ValueError), PercentTypeError on type errors (TypeError),
+    // std::out_of_range on a missing key (KeyError).
+    static std::string percent_format(const std::string& tmpl, const Value& mapping);
+    // YoutubeDL.sort_formats: sorts info_dict['formats'] in place
+    // (best last) using FormatSorter with this ydl's params and the
+    // info dict's _format_sort_fields.  No formats (or a single
+    // implicit [info_dict] from _get_formats) is a no-op.
+    void sort_formats(Value& info_dict);
+
+    // YoutubeDL.format_resolution (static in Python).
+    static std::optional<std::string> format_resolution(
+        const Value& format, const std::optional<std::string>& def = std::string("unknown"));
+    // _copy_infodict: shallow copy without __postprocessors/__pending_error.
+    static Value copy_infodict(const Value& info_dict);
+    // _prepare_filename (nullopt == None: empty template or ValueError,
+    // which is reported).  tmpl_type nullopt means an explicit outtmpl
+    // was given (mutually exclusive with it).
+    std::optional<std::string> prepare_filename_impl(
+        const Value& info_dict, const std::optional<std::string>& outtmpl,
+        const std::optional<std::string>& tmpl_type);
+    // prepare_filename.  dir_type "" == default template; an explicit
+    // outtmpl forces dir_type "" (Python: dir_type=None).  Returns ""
+    // where Python returns None or ''.
+    std::string prepare_filename(const Value& info_dict, const std::string& dir_type = "",
+                                 const std::optional<std::string>& outtmpl = std::nullopt,
+                                 bool warn = false);
 
 protected:
     void write_string(const std::string& message,

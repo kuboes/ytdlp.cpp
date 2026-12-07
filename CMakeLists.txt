@@ -26,6 +26,7 @@ add_library(ytdlp_cpp
   src/downloader_hls.cpp
   src/downloader_ism.cpp
   src/downloader_registry.cpp
+  src/format_sorter.cpp
   src/infodict.cpp
   src/jsinterp.cpp
   src/jsruntime.cpp
@@ -63,7 +64,7 @@ target_link_libraries(ytdlp_cpp PUBLIC OpenSSL::Crypto)
 
 find_package(Threads REQUIRED)
 enable_testing()
-foreach(t aes cache cookies downloader_common downloader_dash downloader_external downloader_f4m downloader_fragment downloader_hls downloader_http downloader_ism downloader_registry embedthumbnail jsinterp jsruntime metadataparser minicurses modify_chapters networking options plugins postprocessor pp_ffmpeg progress socks sponsorblock traversal update utils_html utils_legacy utils_misc utils_networking utils_parse utils_url webvtt youtubedl)
+foreach(t aes cache cookies downloader_common downloader_dash downloader_external downloader_f4m downloader_fragment downloader_hls downloader_http downloader_ism downloader_registry embedthumbnail format_sorter jsinterp jsruntime metadataparser minicurses modify_chapters networking options plugins postprocessor pp_ffmpeg progress socks sponsorblock traversal update utils_html utils_legacy utils_misc utils_networking utils_parse utils_url webvtt youtubedl)
   add_executable(test_${t} tests/test_${t}.cpp)
   target_link_libraries(test_${t} PRIVATE ytdlp_cpp)
   target_include_directories(test_${t} PRIVATE tests)

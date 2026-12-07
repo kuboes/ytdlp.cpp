@@ -301,6 +301,12 @@ static void test_traverse_string() {
     CHECK_EQ(traverse_obj(obj({}), P({I(0), TravKey::func_key([](const Value&, const Value&) { return true; })}), o),
              arr({}));
     CHECK_EQ(traverse_obj(obj({}), P({I(0), TravKey::slice_key(std::nullopt, 1)}), o), arr({}));
+    // Int/slice keys on None with traverse_string give nothing (Python
+    // never does str(None)[key]); without traverse_string the same.
+    CHECK(traverse_obj(Value(), P({I(0)}), o).is_null());
+    CHECK(traverse_obj(Value(), P({I(0)})).is_null());
+    CHECK_EQ(traverse_obj(Value(), P({TravKey::slice_key(0, 1)}), o), arr({}));
+    CHECK(traverse_obj(Value(), P({S("x")}), o).is_null());
 }
 
 static void test_unbranching() {

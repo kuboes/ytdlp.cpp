@@ -154,11 +154,14 @@ Value traverse_obj_inner(const Value& obj, const TravPath& path, bool allow_empt
 
 KeyResult apply_key(const TravKey& key, const Value& obj, bool is_last, const TraverseOptions& opts) {
     const std::optional<Value>& default_value = opts.default_value;
-    // obj is None and traverse_string: Ellipsis/callable/slice branch empty.
+    // obj is None and traverse_string: Ellipsis/callable/slice branch empty;
+    // any other key gives no result (Python: the `if obj is None` branch
+    // is entered and result stays None, never str(None)[key]).
     if (obj.is_null() && opts.traverse_string) {
         if (key.kind == TravKey::Kind::Ellipsis || key.kind == TravKey::Kind::Func ||
             key.kind == TravKey::Kind::Slice)
             return {true, {}};
+        return {false, {Value()}};
     }
     switch (key.kind) {
         case TravKey::Kind::Null:

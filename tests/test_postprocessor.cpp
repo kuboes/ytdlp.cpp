@@ -79,6 +79,8 @@ int main() {
     CHECK_EQ(shell_quote({"echo", "file name"}), "echo 'file name'");
     CHECK_EQ(shell_quote({"echo"}), "echo");
     CHECK_EQ(shell_quote({""}), "''");
+    // Python shlex.quote style for embedded quotes.
+    CHECK_EQ(shell_quote({"it's"}), "'it'\"'\"'s'");
     CHECK_EQ(prepend_extension("dir/file.mp4", "temp"), "dir/file.temp.mp4");
     CHECK_EQ(prepend_extension("file", "temp"), "file.temp");
     CHECK(ordered_set({"a", "b", "a", "c", "b"}) == std::vector<std::string>({"a", "b", "c"}));

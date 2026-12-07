@@ -5,7 +5,9 @@
 (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/` /
 `utils/_utils.py` / `jsinterp.py`) も含めて全部 Muse が移植する。
 未着手は `YoutubeDL.py` 本体 (報告・出力コア＋outtmpl 純粋ヘルパは
-2026-12-07 第4弾で着手済み)・`extractor/`・`downloader/` の残り
+2026-12-07 第4弾、テンプレートエンジン `prepare_outtmpl` /
+`evaluate_outtmpl` / `prepare_filename` と `sort_formats` /
+`FormatSorter` は第5弾で着手済み)・`extractor/`・`downloader/` の残り
 (`rtmp.py` / `websocket.py` / `mhtml.py` / `niconico.py` /
 `fc2.py` / `soop.py` / `bunnycdn.py` / `youtube_live_chat.py` —
 ライブ系・外部プロトコル特化のもの)。`postprocessor/` は全9ファイル完了。
@@ -71,10 +73,11 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | downloader_ism | `yt_dlp/downloader/ism.py` (283行) | `src/downloader_ism.{hpp,cpp}` (PIFF ヘッダ生成付き) | `tests/test_downloader_ism.cpp` (36 checks) |
 | pp_ffmpeg | `yt_dlp/postprocessor/ffmpeg.py` (1,182行) | `src/pp_ffmpeg.{hpp,cpp}` (全サブクラス、ProcessRunner 注入式) | `tests/test_pp_ffmpeg.cpp` (116 checks) |
 | embedthumbnail | `yt_dlp/postprocessor/embedthumbnail.py` | `src/pp_embedthumbnail.{hpp,cpp}` (AtomicParsley 注入式、mutagen は未対応) | `tests/test_embedthumbnail.cpp` (28 checks) |
-| youtubedl (第1弾) | `yt_dlp/YoutubeDL.py` (4,552行) の報告・出力コア＋outtmpl 純粋ヘルパ | `src/youtubedl.{hpp,cpp}` (YdlSinks 注入式) | `tests/test_youtubedl.cpp` (87 checks) |
+| youtubedl (第1・2弾) | `yt_dlp/YoutubeDL.py` (4,552行) の報告・出力コア＋outtmpl 純粋ヘルパ＋テンプレートエンジン (`prepare_outtmpl` / `evaluate_outtmpl` / `prepare_filename` / `percent_format` / `format_resolution`、Python オラクル付き)＋`sort_formats` | `src/youtubedl.{hpp,cpp}` (YdlSinks 注入式) | `tests/test_youtubedl.cpp` (243 checks) |
+| format_sorter | `yt_dlp/utils/_utils.py` の `FormatSorter` (5318-5699行)＋`_fill_sorting_fields` | `src/format_sorter.{hpp,cpp}` | `tests/test_format_sorter.cpp` (84 checks) |
 | utils_html | `yt_dlp/utils/_utils.py` の HTML 系 | `src/utils_html.{hpp,cpp}`, `src/html_entities.hpp` (CPython の `html.entities` から生成) | `tests/test_utils_html.cpp` (84 checks) |
-| traversal | `yt_dlp/utils/traversal.py` (477行) | `src/traversal.{hpp,cpp}` | `tests/test_traversal.cpp` (174 checks) |
-| postprocessor (共通基盤) | `yt_dlp/postprocessor/common.py` (215行) + `utils/_utils.py` の一部 (hyphenate_date / shell_quote / write_xattr / prepend_extension / cli_configuration_args) | `src/postprocessor.{hpp,cpp}`, `src/infodict.{hpp,cpp}` (JSON Value 型) | `tests/test_postprocessor.cpp` (54 checks) |
+| traversal | `yt_dlp/utils/traversal.py` (477行) | `src/traversal.{hpp,cpp}` | `tests/test_traversal.cpp` (178 checks) |
+| postprocessor (共通基盤) | `yt_dlp/postprocessor/common.py` (215行) + `utils/_utils.py` の一部 (hyphenate_date / shell_quote / write_xattr / prepend_extension / cli_configuration_args) | `src/postprocessor.{hpp,cpp}`, `src/infodict.{hpp,cpp}` (JSON Value 型) | `tests/test_postprocessor.cpp` (55 checks) |
 | pp_exec | `yt_dlp/postprocessor/exec.py` (49行) | `src/pp_exec.{hpp,cpp}` | 同上 (ExecPP の parse_cmd / run / フック) |
 | pp_movefiles | `yt_dlp/postprocessor/movefilesafterdownload.py` (53行) | `src/pp_movefiles.{hpp,cpp}` | 同上 (移動・overwrites=false・欠損警告) |
 | pp_xattr | `yt_dlp/postprocessor/xattrpp.py` (79行) | `src/pp_xattr.{hpp,cpp}` | 同上 (実ファイルに setxattr して getxattr で検証) |
@@ -83,7 +86,7 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | modify_chapters | `yt_dlp/postprocessor/modify_chapters.py` (336行) + `ffmpeg.py` の純粋部分 (`_quote_for_ffmpeg` / `_concat_spec`) | `src/pp_modify_chapters.{hpp,cpp}` | `tests/test_modify_chapters.cpp` (152 checks) |
 | plugins | `yt_dlp/plugins.py` (247行) | `src/plugins.{hpp,cpp}` | `tests/test_plugins.cpp` (31 checks) |
 
-合計 4,716 checks、全て通過 (2026-12-07)。
+合計 4,961 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -216,10 +219,10 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
     (該当なし)。
   - help の端末幅は `COLUMNS` → ioctl → 80 の順で取得 (Python の
     `shutil.get_terminal_size()` と同等)。
-- 次の候補: `YoutubeDL.py` 本体 (次は `prepare_outtmpl` /
-  `evaluate_outtmpl` / `prepare_filename` のテンプレートエンジン、
-  `extract_info` / `process_ie_result` / フォーマット選択)、
-  `extractor/`、`downloader/` の残り
+- 次の候補: `YoutubeDL.py` 本体 (次は `extract_info` /
+  `process_ie_result` / フォーマット選択 `build_format_selector` /
+  `_check_formats` のダウンロード連携)、
+  `extractor/` (まず `common.py` の純粋ヘルパから)、`downloader/` の残り
   (`rtmp.py` / `websocket.py` / `mhtml.py` / `niconico.py` /
   `fc2.py` / `soop.py` / `bunnycdn.py` / `youtube_live_chat.py`)。
 - **networking** (2026-12-07 第3弾): 例外階層・`Request`・`Response`・
@@ -411,5 +414,36 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
   文字列で渡す。`escape_outtmpl` / `validate_outtmpl` は
   `std::regex` に lookbehind が無いため手書きスキャナ
   (`STR_FORMAT_RE_TMPL` 相当)。`validate_outtmpl` はエラー文言を
-  返す (Python は ValueError オブジェクト)。次は
-  `prepare_outtmpl` / `evaluate_outtmpl` / `prepare_filename`。
+  返す (Python は ValueError オブジェクト)。`validate_outtmpl` の
+  `[hlL]` 長さ修飾子は `match_spec` のバックトラック漏れを直してある
+  (第5弾で発見した latent bug)。
+- **youtubedl 第2弾** (2026-12-07): テンプレートエンジン
+  (`prepare_outtmpl` / `evaluate_outtmpl` / `prepare_filename` /
+  `percent_format` / `format_resolution`)。`%(fields maths >strf,alt
+  &repl |default)X` の手書きパーサ、変換チェーン (`l`/`j`/`h`/`q`/
+  `B`/`U`/`D`/`S`/`c` 等)、`_exec` の unsafe 検査を Python オラクル
+  (125テンプレートの差分テスト) で確認。既知の乖離: `Value` は
+  int/float を区別しないので `%x`/`%o`/`%X`/`%u` は数値に常に
+  `PercentTypeError` (prepare_outtmpl 経路では Python も float()
+  済みなので一致)。`U` 変換の Unicode 正規化は近似 (NFKC は全角
+  ASCII＋U+3000のみ、分解・再構成なし)。`prepare_filename` は
+  Python の None の代わりに `""` を返す。`params` に `outtmpl`
+  が無い場合、Python は KeyError だが C++ は既定テンプレートに
+  フォールバックする。`format_decimal_suffix` は fmt の幅・精度を
+  保持するよう改善した (Python 通り)。
+- **format_sorter** (2026-12-07 第5弾): `FormatSorter`＋
+  `YoutubeDL.sort_formats`。設定表は Python のクラス属性通り
+  プロセスで共有され、非数値リミットがその場の convert を
+  `string` に変えるリークまで再現する (`res:~720` は closest
+  ではなく文字列リミット。closest は `res~720` の形)。テストは
+  その順序依存に合わせて並べてある
+  (`tests/test_format_sorter.cpp` の頭の注記参照)。既知の乖離:
+  float_string 変換の数値判定は ASCII 数字のみで行う (Python の
+  `str.isnumeric()` は `1.5`/`-3` を弾き `²` 等で `float()` が
+  落ちるが、C++ はパース可否で決める)。非文字列の ordered 値や
+  文字列の `preference` と数値の `max` の比較など、Python が
+  `AttributeError`/`TypeError` で落ちる入力は穏やかに処理する。
+  拡張子が取れない URL の `ext` は未設定のままにする (Python は
+  `None.lower()` で落ちる)。`_check_formats` は未移植
+  (実ダウンロードを伴うため、注入式のテスタが必要)。次は
+  `extract_info` / `process_ie_result` / `build_format_selector`。

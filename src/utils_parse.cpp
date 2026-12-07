@@ -433,30 +433,21 @@ std::optional<std::string> format_decimal_suffix(double num, const std::string& 
         else if (!suffix.empty()) suffix += "i";
     }
     double converted = num / std::pow(factor, exponent);
-    char buf[64];
-    if (fmt.find("%.") != std::string::npos) {
-        int prec = 2;
-        size_t dot = fmt.find('.');
-        if (dot != std::string::npos) prec = std::stoi(fmt.substr(dot + 1));
-        std::snprintf(buf, sizeof buf, "%.*f%s", prec, converted, suffix.c_str());
-        // Python % formatting appends the suffix after the number; the fmt
-        // already contains %s for the suffix, so rebuild properly below.
-        std::string out;
-        // Rebuild from fmt: replace %.<n>f with the number and %s with suffix.
-        out = fmt;
-        char numbuf[64];
-        std::snprintf(numbuf, sizeof numbuf, "%.*f", prec, converted);
-        size_t p = out.find('%');
-        if (p != std::string::npos) {
-            size_t e = out.find('f', p);
-            out.replace(p, e - p + 1, numbuf);
-        }
-        p = out.find("%s");
-        if (p != std::string::npos) out.replace(p, 2, suffix);
-        else if (fmt.find("%s") == std::string::npos) { /* suffix already in fmt text (e.g. B) */ }
-        return out;
+    // fmt is a printf format with a numeric conversion then %s
+    // (e.g. "%d%s", "%.2f%sB", "%5.2f%s"): pass it straight to
+    // snprintf so width/precision survive (Python does fmt % (converted, suffix)).
+    size_t pct = fmt.find('%');
+    if (pct == std::string::npos) return std::nullopt;
+    size_t e = pct + 1;
+    while (e < fmt.size() && std::string("#0- +0123456789.").find(fmt[e]) != std::string::npos) ++e;
+    if (e >= fmt.size()) return std::nullopt;
+    char conv = fmt[e];
+    char buf[128];
+    if (conv == 'd' || conv == 'i' || conv == 'u' || conv == 'o' || conv == 'x' || conv == 'X') {
+        std::snprintf(buf, sizeof buf, fmt.c_str(), (long long)converted, suffix.c_str());
+    } else {
+        std::snprintf(buf, sizeof buf, fmt.c_str(), converted, suffix.c_str());
     }
-    std::snprintf(buf, sizeof buf, "%lld%s", (long long)converted, suffix.c_str());
     return std::string(buf);
 }
 std::string format_bytes(double bytes) {
