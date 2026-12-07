@@ -4,10 +4,13 @@
 方針: 2026-12-07 の本人指示「もう全部c++にしちゃえ」で、コア
 (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/` /
 `utils/_utils.py` / `jsinterp.py`) も含めて全部 Muse が移植する。
-未着手は `YoutubeDL.py` 本体 (報告・出力コア＋outtmpl 純粋ヘルパは
-2026-12-07 第4弾、テンプレートエンジン `prepare_outtmpl` /
-`evaluate_outtmpl` / `prepare_filename` と `sort_formats` /
-`FormatSorter` は第5弾で着手済み)・`extractor/`・`downloader/` の残り
+`YoutubeDL.py` は第6弾で抽出コア (`extract_info` /
+`process_ie_result` / `build_format_selector` / `_check_formats` 等)
+まで完了。`extractor/common.py` (4,195行) は純粋ヘルパから着手
+(`url_result` / `playlist_result` / `_search_regex` / OG・meta 系 /
+`_remove_duplicate_formats` / `_search_json` / `_search_nextjs_data`
+等)。未着手は `extractor/` のサイト別ファイルと `common.py` の
+ネットワーク依存部分 (webpage 取得・マニフェスト解析)・`downloader/` の残り
 (`rtmp.py` / `websocket.py` / `mhtml.py` / `niconico.py` /
 `fc2.py` / `soop.py` / `bunnycdn.py` / `youtube_live_chat.py` —
 ライブ系・外部プロトコル特化のもの)。`postprocessor/` は全9ファイル完了。
@@ -74,6 +77,8 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | pp_ffmpeg | `yt_dlp/postprocessor/ffmpeg.py` (1,182行) | `src/pp_ffmpeg.{hpp,cpp}` (全サブクラス、ProcessRunner 注入式) | `tests/test_pp_ffmpeg.cpp` (116 checks) |
 | embedthumbnail | `yt_dlp/postprocessor/embedthumbnail.py` | `src/pp_embedthumbnail.{hpp,cpp}` (AtomicParsley 注入式、mutagen は未対応) | `tests/test_embedthumbnail.cpp` (28 checks) |
 | youtubedl (第1・2弾) | `yt_dlp/YoutubeDL.py` (4,552行) の報告・出力コア＋outtmpl 純粋ヘルパ＋テンプレートエンジン (`prepare_outtmpl` / `evaluate_outtmpl` / `prepare_filename` / `percent_format` / `format_resolution`、Python オラクル付き)＋`sort_formats` | `src/youtubedl.{hpp,cpp}` (YdlSinks 注入式) | `tests/test_youtubedl.cpp` (243 checks) |
+| youtubedl_extract (第6弾) | `yt_dlp/YoutubeDL.py` の抽出コア (`extract_info` / `process_ie_result` / `process_playlist` / `build_format_selector` / `_check_formats` / `process_video_result` / `process_info` / `download` / アーカイブ / 書き出し群、Python オラクル付き)。サイト抽出器は未移植のため `add_default_info_extractors()` は no-op、テストは fake 抽出器・fake ダウンローダ・fake urlopener を注入 | `src/youtubedl_extract.cpp` (UrlOpener・ダウンローダ工場・match_filter・postprocessor 工場を注入式に) | `tests/test_youtubedl_extract.cpp` (213 checks) |
+| extractor_common (第6弾) | `yt_dlp/extractor/common.py` (4,195行) の純粋ヘルパ (`url_result` / `playlist_result` / `playlist_from_matches` / `_search_regex` / `_html_search_regex` / OG・meta 系 / `_hidden_inputs` / `_remove_duplicate_formats` / `_proto_relative_url` / `_int` / `_float` / `_generic_id` / `_generic_title` / `_merge_subtitles` / `_availability` / `_extract_chapters_from_description` / `_parse_json` / `_search_json` / `_search_nextjs_data`、Python オラクル付き) | `src/extractor_common.{hpp,cpp}` (警告は WarnFn 注入式) | `tests/test_extractor_common.cpp` (130 checks) |
 | format_sorter | `yt_dlp/utils/_utils.py` の `FormatSorter` (5318-5699行)＋`_fill_sorting_fields` | `src/format_sorter.{hpp,cpp}` | `tests/test_format_sorter.cpp` (84 checks) |
 | utils_html | `yt_dlp/utils/_utils.py` の HTML 系 | `src/utils_html.{hpp,cpp}`, `src/html_entities.hpp` (CPython の `html.entities` から生成) | `tests/test_utils_html.cpp` (84 checks) |
 | traversal | `yt_dlp/utils/traversal.py` (477行) | `src/traversal.{hpp,cpp}` | `tests/test_traversal.cpp` (178 checks) |
@@ -86,7 +91,7 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | modify_chapters | `yt_dlp/postprocessor/modify_chapters.py` (336行) + `ffmpeg.py` の純粋部分 (`_quote_for_ffmpeg` / `_concat_spec`) | `src/pp_modify_chapters.{hpp,cpp}` | `tests/test_modify_chapters.cpp` (152 checks) |
 | plugins | `yt_dlp/plugins.py` (247行) | `src/plugins.{hpp,cpp}` | `tests/test_plugins.cpp` (31 checks) |
 
-合計 4,961 checks、全て通過 (2026-12-07)。
+合計 5,304 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -443,6 +448,43 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
   落ちるが、C++ はパース可否で決める)。非文字列の ordered 値や
   文字列の `preference` と数値の `max` の比較など、Python が
   `AttributeError`/`TypeError` で落ちる入力は穏やかに処理する。
+- **youtubedl_extract 第6弾** (2026-12-07): `extract_info` /
+  `process_ie_result` / `build_format_selector` / `_check_formats` /
+  `process_video_result` / `process_info` / `download` 等。
+  注入点: urlopener・ダウンローダ工場・match_filter・
+  download_ranges・postprocessor 工場・sleep/now・cookiejar。
+  既知の乖離: `_check_formats` は eager (Python はジェネレータで
+  選ばれたものだけ試すが、C++ は候補を全部試す)。LazyList /
+  PagedList は配列で先に実体化する。色・スタイル出力なし
+  (`_format_screen` / `_format_out` は素通し)。`__post_extractor`
+  は `Value` に載せられないので `post_extract` では落とす。
+  `__postprocessors` も同様に `process_info` 内のローカル一覧で
+  扱う。`sanitize_info` はコンパクト JSON。`process_video_result`
+  は `_match_entry` に `incomplete=true` を渡す。平文の
+  `DownloadError` は `download()` からそのまま伝播する (Python
+  通り、`UnavailableVideoError` は未移植)。サイト抽出器は未移植。
+- **extractor_common 第6弾** (2026-12-07): `common.py` の純粋
+  ヘルパ。既知の乖離: `_html_search_meta` は Python の
+  `_meta_regex` (lookahead を含むため `std::regex` では表せない)
+  の代わりに `<meta>` タグ走査＋`extract_attributes` で実装。
+  引用符なし content 値は Python では不一致だが C++ では返す。
+  `_og_regexes` の末尾 `(?=\s|/?>)` lookahead は落とした (値の
+  文字クラスが終端を全て除外するので貪欲マッチと等価)。
+  `_extract_chapters_from_description` は `(?m)` の代わりに
+  行単位マッチ。`_search_json` の `ignore_extra` は末尾 `}` での
+  切り詰めリトライで近似。非 fatal 警告は `bug_reports_message()`
+  を付けず WarnFn に渡す。未移植: webpage 取得・マニフェスト
+  解析 (m3u8/mpd/smil/f4m/ism/akamai/wowza/jwplayer)・
+  `_search_nuxt_*` (devalue 未移植)・`_search_nextjs_v13_data`・
+  検索フレームワーク (`SearchInfoExtractor`)・`_yes_playlist` /
+  `_configuration_arg` (ダウンローダ要)。
+- **PyRegex 修正** (2026-12-07 第6弾、extractor_common の副産物):
+  名前付きグループの絶対キャプチャ番号を記録するようにした
+  (従来は名前付きグループだけを数えていたため、無名グループが
+  混ざると `(?P<name>)` の解決がずれる latent bug。
+  `MetadataParserPP::search` / `subn` の `\g<name>` も同じ修正)。
+  量指定子にならない `{` / `}` はリテラルとしてエスケープする
+  (Python 通り。従来は libstdc++ が `regex_error` を投げた)。
   拡張子が取れない URL の `ext` は未設定のままにする (Python は
   `None.lower()` で落ちる)。`_check_formats` は未移植
   (実ダウンロードを伴うため、注入式のテスタが必要)。次は

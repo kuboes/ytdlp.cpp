@@ -19,6 +19,7 @@
 #include <functional>
 #include <map>
 #include <optional>
+#include <regex>
 #include <string>
 #include <utility>
 #include <vector>
@@ -36,12 +37,21 @@ public:
     // Throws std::invalid_argument on unsupported constructs.
     explicit PyRegex(const std::string& pattern);
     const std::vector<std::string>& group_names() const { return names_; }
+    // Absolute (1-based) capture index of a named group, if it exists.
+    std::optional<size_t> group_index(const std::string& name) const;
     const std::string& pattern() const { return pattern_; }
 
     // re.search: leftmost match; returns the named groups that
     // participated (None groups dropped, like filter_dict(groupdict())).
     // Empty map + false when there is no match.
     bool search(const std::string& text, std::map<std::string, std::string>& groups) const;
+    // re.search with full positional groups: fills the smatch (group 0 is
+    // the whole match, groups 1..n are the captures in order). False when
+    // there is no match. Used by extractor_common._search_regex, which
+    // needs positional / first-non-null group semantics.
+    bool search_match(const std::string& text, std::smatch& m) const;
+    // re.fullmatch with full positional groups (whole text must match).
+    bool match(const std::string& text, std::smatch& m) const;
     // re.subn: returns (new_string, number_of_substitutions).
     std::pair<std::string, int> subn(const std::string& replacement,
                                      const std::string& text) const;
@@ -49,6 +59,8 @@ public:
 private:
     std::string pattern_;
     std::vector<std::string> names_;
+    // Named group -> absolute capture index (1-based).
+    std::map<std::string, size_t> name_index_;
     // Rebuilt lazily: std::regex is not copyable-friendly in headers.
     std::string translated_;
     bool icase_ = false;

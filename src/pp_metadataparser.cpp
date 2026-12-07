@@ -45,14 +45,16 @@ size_t find_outtmpl_field(const std::string& s, size_t from, size_t& field_begin
 }
 
 // Translate a Python `re` pattern to std::regex ECMAScript.
-// Fills group names in order; sets icase for (?i). Throws
+// Fills group names in order and the absolute (1-based) capture index
+// of each named group; sets icase for (?i). Throws
 // std::invalid_argument on unsupported constructs.
 std::string translate_pattern(const std::string& pattern, std::vector<std::string>& names,
-                              bool& icase) {
+                              std::map<std::string, size_t>& name_index, bool& icase) {
     std::string out;
     bool dotall = false;
     bool in_class = false;
     size_t i = 0;
+    size_t group_count = 0;  // capturing groups opened so far
     auto starts_with = [&](const std::string& prefix, size_t pos) {
         return pattern.compare(pos, prefix.size(), prefix) == 0;
     };
@@ -84,6 +86,41 @@ std::string translate_pattern(const std::string& pattern, std::vector<std::strin
             ++i;
             continue;
         }
+        if (!in_class && (c == '{' || c == '}')) {
+            // Python treats a '{' that does not form a valid counted
+            // repetition ({n}, {n,}, {n,m}) as a literal; libstdc++
+            // ECMAScript throws on it, so escape it. A valid quantifier
+            // is copied verbatim (including its closing '}').
+            if (c == '{') {
+                size_t close = pattern.find('}', i + 1);
+                bool valid = false;
+                if (close != std::string::npos) {
+                    std::string body = pattern.substr(i + 1, close - (i + 1));
+                    size_t comma = body.find(',');
+                    std::string a = comma == std::string::npos ? body : body.substr(0, comma);
+                    std::string b = comma == std::string::npos ? "" : body.substr(comma + 1);
+                    auto all_digits = [](const std::string& s) {
+                        return !s.empty() &&
+                               std::all_of(s.begin(), s.end(), [](unsigned char ch) {
+                                   return ch >= '0' && ch <= '9';
+                               });
+                    };
+                    valid = all_digits(a) &&
+                            (comma == std::string::npos || b.empty() || all_digits(b));
+                }
+                if (valid) {
+                    out += pattern.substr(i, close - i + 1);
+                    i = close + 1;
+                } else {
+                    out += "\\{";
+                    ++i;
+                }
+            } else {
+                out += "\\}";
+                ++i;
+            }
+            continue;
+        }
         if (!in_class && c == '.' && dotall) {
             out += "[\\s\\S]";
             ++i;
@@ -94,7 +131,9 @@ std::string translate_pattern(const std::string& pattern, std::vector<std::strin
             if (starts_with("(?P<", i)) {
                 size_t close = pattern.find('>', i + 4);
                 if (close == std::string::npos) throw std::invalid_argument("bad (?P< group");
-                names.push_back(pattern.substr(i + 4, close - (i + 4)));
+                std::string name = pattern.substr(i + 4, close - (i + 4));
+                names.push_back(name);
+                name_index[name] = ++group_count;
                 out += '(';
                 i = close + 1;
                 continue;
@@ -103,7 +142,9 @@ std::string translate_pattern(const std::string& pattern, std::vector<std::strin
                 pattern[i + 3] != '!') {
                 size_t close = pattern.find('>', i + 3);
                 if (close == std::string::npos) throw std::invalid_argument("bad (?< group");
-                names.push_back(pattern.substr(i + 3, close - (i + 3)));
+                std::string name = pattern.substr(i + 3, close - (i + 3));
+                names.push_back(name);
+                name_index[name] = ++group_count;
                 out += '(';
                 i = close + 1;
                 continue;
@@ -140,6 +181,7 @@ std::string translate_pattern(const std::string& pattern, std::vector<std::strin
             i = close + 1;
             continue;
         }
+        if (!in_class && c == '(') ++group_count;  // plain capturing group
         out += c;
         ++i;
     }
@@ -160,7 +202,25 @@ std::string py_re_escape(const std::string& s) {
 }
 
 PyRegex::PyRegex(const std::string& pattern) : pattern_(pattern) {
-    translated_ = translate_pattern(pattern, names_, icase_);
+    translated_ = translate_pattern(pattern, names_, name_index_, icase_);
+}
+
+std::optional<size_t> PyRegex::group_index(const std::string& name) const {
+    auto it = name_index_.find(name);
+    if (it == name_index_.end()) return std::nullopt;
+    return it->second;
+}
+
+bool PyRegex::search_match(const std::string& text, std::smatch& m) const {
+    std::regex re(translated_,
+                  std::regex::ECMAScript | (icase_ ? std::regex::icase : std::regex::flag_type(0)));
+    return std::regex_search(text, m, re);
+}
+
+bool PyRegex::match(const std::string& text, std::smatch& m) const {
+    std::regex re(translated_,
+                  std::regex::ECMAScript | (icase_ ? std::regex::icase : std::regex::flag_type(0)));
+    return std::regex_match(text, m, re);
 }
 
 bool PyRegex::search(const std::string& text, std::map<std::string, std::string>& groups) const {
@@ -169,10 +229,10 @@ bool PyRegex::search(const std::string& text, std::map<std::string, std::string>
     std::smatch m;
     if (!std::regex_search(text, m, re)) return false;
     groups.clear();
-    for (size_t i = 0; i < names_.size(); ++i) {
-        size_t idx = i + 1;
+    for (const auto& kv : name_index_) {
+        size_t idx = kv.second;
         if (idx < m.size() && m[idx].matched) {
-            groups[names_[i]] = m[idx].str();
+            groups[kv.first] = m[idx].str();
         }
     }
     return true;
@@ -196,10 +256,10 @@ std::pair<std::string, int> PyRegex::subn(const std::string& replacement,
                         throw std::invalid_argument("bad \\g<...> in replacement");
                     }
                     std::string name = replacement.substr(i + 3, close - (i + 3));
-                    for (size_t k = 0; k < names_.size(); ++k) {
-                        if (names_[k] == name && k + 1 < m.size() && m[k + 1].matched) {
-                            out += m[k + 1].str();
-                        }
+                    auto it = name_index_.find(name);
+                    if (it != name_index_.end() && it->second < m.size() &&
+                        m[it->second].matched) {
+                        out += m[it->second].str();
                     }
                     i = close + 1;
                     continue;

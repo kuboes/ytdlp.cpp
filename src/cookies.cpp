@@ -95,31 +95,8 @@ std::string base64_encode_bytes(const Bytes& b) {
 }
 
 // ---- paths ------------------------------------------------------------------
-std::string expand_path(const std::string& p) {
-    std::string out = p;
-    if (!out.empty() && out[0] == '~') {
-        const char* home = std::getenv("HOME");
-        if (home && (out.size() == 1 || out[1] == '/'))
-            out = std::string(home) + out.substr(1);
-    }
-    // $VAR / ${VAR} expansion (yt-dlp expand_path does this too)
-    std::string res;
-    for (size_t i = 0; i < out.size();) {
-        if (out[i] == '$' && i + 1 < out.size() &&
-            (std::isalnum((unsigned char)out[i + 1]) || out[i + 1] == '_' || out[i + 1] == '{')) {
-            size_t j = i + 1; bool braced = false;
-            if (out[j] == '{') { braced = true; ++j; }
-            size_t start = j;
-            while (j < out.size() && (std::isalnum((unsigned char)out[j]) || out[j] == '_')) ++j;
-            std::string name = out.substr(start, j - start);
-            if (braced && j < out.size() && out[j] == '}') ++j;
-            const char* v = std::getenv(name.c_str());
-            if (v) res += v;
-            i = j;
-        } else res += out[i++];
-    }
-    return res;
-}
+// expand_path is defined once in cache.cpp (same ~ / $VAR semantics);
+// it is declared in utils_misc.hpp.
 std::string config_home() {
     const char* x = std::getenv("XDG_CONFIG_HOME");
     if (x && *x) return x;

@@ -232,6 +232,7 @@ YoutubeDL::YoutubeDL(Value params_in, YdlSinks sinks) : params(std::move(params_
     if (!sinks_.error) sinks_.error = [](const std::string& s) { (void)default_err(s); };
     if (!sinks_.screen) sinks_.screen = sinks_.error;
     if (!sinks_.bidi) sinks_.bidi = [](const std::string& s) { return s; };
+    init_from_params();
 }
 
 Value YoutubeDL::get_param(const std::string& key, const Value& default_value) const {

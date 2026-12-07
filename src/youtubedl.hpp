@@ -20,15 +20,21 @@
 #pragma once
 
 #include <functional>
+#include <map>
+#include <memory>
 #include <optional>
 #include <set>
 #include <string>
 #include <unordered_map>
 #include <vector>
 
+#include "cookies.hpp"
+#include "downloader_common.hpp"
 #include "infodict.hpp"
+#include "postprocessor.hpp"
 #include "utils_errors.hpp"
 #include "utils_misc.hpp"  // UnsafeExtensionError
+#include "utils_networking.hpp"  // HTTPHeaderDict
 
 namespace ytdlp {
 
@@ -49,6 +55,79 @@ struct YdlSinks {
 };
 
 std::string bug_reports_message(const std::string& before = ";");
+
+// ---- extraction pipeline (YoutubeDL.py part 2: extract_info /
+// process_ie_result / format selection / process_info / download) ----
+//
+// The pipeline is driven by injected collaborators, like the rest of
+// this port: extractors are registered InfoExtractor objects (site
+// extractors are NOT ported yet, so tests register fakes), downloads
+// go through an injectable downloader factory (default: the real
+// make_downloader factory), and HTTP goes through an injectable
+// urlopener (default: none -- the networking handlers are stubs that
+// throw UnsupportedRequest, so real downloads need a wired opener).
+
+class InfoExtractor {
+public:
+    virtual ~InfoExtractor() = default;
+    virtual std::string ie_key() const = 0;
+    virtual std::string ie_name() const { return ie_key(); }
+    virtual bool suitable(const std::string& url) const = 0;
+    virtual bool working() const { return true; }
+    virtual std::optional<std::string> get_temp_id(const std::string& url) const {
+        (void)url;
+        return std::nullopt;
+    }
+    virtual bool is_single_video(const std::string& url) const {
+        (void)url;
+        return false;
+    }
+    // Returns the ie_result (Value::null() == Python None).
+    virtual Value extract(const std::string& url) = 0;
+};
+
+// Result of YoutubeDL::urlopen: HTTP status + body bytes as a string.
+struct UrlOpenResult {
+    int status = 200;
+    std::string body;
+    std::vector<std::pair<std::string, std::string>> headers;
+};
+
+// (url, method, headers) -> result on success, nullopt on a transport
+// error.  An HTTP error status is returned, not thrown (callers decide).
+using UrlOpenerFn = std::function<std::optional<UrlOpenResult>(
+    const std::string& url, const std::string& method, const HTTPHeaderDict& headers)>;
+
+// (downloader name, params, hooks) -> downloader instance.
+using DownloaderFactory = std::function<std::unique_ptr<FileDownloader>(
+    const std::string& name, const Value& params, const YdlHooks& hooks)>;
+
+// match_filter callable: (info_dict, incomplete) -> reason to skip, or
+// nullopt to download.  Params may also carry "match_filter" as a
+// filter-expression string (evaluated with match_filter_func).
+using MatchFilterFn = std::function<std::optional<std::string>(const Value& info_dict, bool incomplete)>;
+
+// download_ranges callable: (info_dict) -> list of range dicts.
+using DownloadRangesFn = std::function<std::vector<Value>(const Value& info_dict)>;
+
+// Factory for params['postprocessors'] entries: (key, ydl, pp_def).
+using PostProcessorFactory = std::function<std::shared_ptr<PostProcessor>(
+    const std::string& key, PpYdl* ydl, const Value& pp_def)>;
+
+// Context for a format selector function (YoutubeDL._select_formats).
+struct SelectorCtx {
+    std::vector<Value> formats;
+    bool has_merged_format = false;
+    bool incomplete_formats = false;
+};
+using FormatSelectorFn = std::function<std::vector<Value>(const SelectorCtx& ctx)>;
+
+// Built format selector: nullopt fn == default spec, interactive == the
+// user is asked (params['format'] == '-').
+struct BuiltFormatSelector {
+    std::optional<FormatSelectorFn> fn;
+    bool interactive = false;
+};
 
 // Python TypeError raised by %-formatting (and by unicodedata.normalize
 // on a non-str).  Deliberately NOT an std::invalid_argument so that
@@ -165,6 +244,192 @@ public:
     std::string prepare_filename(const Value& info_dict, const std::string& dir_type = "",
                                  const std::optional<std::string>& outtmpl = std::nullopt,
                                  bool warn = false);
+
+    // ---- extraction pipeline (part 2) ----
+    // Registry / hooks.
+    void add_info_extractor(std::shared_ptr<InfoExtractor> ie);
+    std::shared_ptr<InfoExtractor> get_info_extractor(const std::string& ie_key) const;
+    // No-op: site extractors are not ported yet (only registered fakes
+    // exist).  Kept so API users can call it like Python's __init__ does.
+    void add_default_info_extractors() {}
+    const std::vector<std::shared_ptr<InfoExtractor>>& info_extractors() const { return ies_list_; }
+    void add_post_processor(std::shared_ptr<PostProcessor> pp, const std::string& when = "post_process");
+    const std::vector<std::shared_ptr<PostProcessor>>& post_processors(const std::string& when) const;
+    // PpYdl wired to this instance (for postprocessors / merger probes).
+    PpYdl* pp_ydl();
+
+    // Injection points (all optional; defaults noted in the .cpp).
+    void set_urlopener(UrlOpenerFn fn) { urlopener_fn_ = std::move(fn); }
+    void set_downloader_factory(DownloaderFactory fn) { downloader_factory_ = std::move(fn); }
+    void set_input_fn(std::function<std::string()> fn) { input_fn_ = std::move(fn); }
+    void set_match_filter_fn(MatchFilterFn fn) { match_filter_fn_ = std::move(fn); }
+    void set_download_ranges_fn(DownloadRangesFn fn) { download_ranges_fn_ = std::move(fn); }
+    void set_sleep_fn(std::function<void(double)> fn) { sleep_fn_ = std::move(fn); }
+    void set_now_fn(std::function<double()> fn) { now_fn_ = std::move(fn); }
+    void set_postprocessor_factory(PostProcessorFactory fn) { pp_factory_ = std::move(fn); }
+    void set_cookiejar(std::shared_ptr<YoutubeDLCookieJar> jar) { cookiejar_ = std::move(jar); }
+
+    YoutubeDLCookieJar& cookiejar();
+    // Throws DownloadError when no urlopener is injected.
+    std::optional<UrlOpenResult> urlopen(const std::string& url, const std::string& method = "GET",
+                                         const HTTPHeaderDict& headers = HTTPHeaderDict());
+    // _load_cookies: autoscope_flag=true is Python's autoscope=True;
+    // false + a URL scopes to that URL; false + "" is autoscope=False.
+    void load_cookies(const std::string& data, bool autoscope_flag = true,
+                      const std::string& autoscope_url = "");
+    void apply_header_cookies(const std::string& url);
+
+    static void add_extra_info(Value& info_dict, const Value& extra_info);
+    void add_default_extra_info(Value& ie_result, const InfoExtractor* ie,
+                                const std::optional<std::string>& url);
+    void wait_for_video(const Value& ie_result = Value::object({}));
+
+    // nullopt == Python None (extraction failed / skipped).
+    std::optional<Value> extract_info(
+        const std::string& url, bool download = true,
+        const std::optional<std::string>& ie_key = std::nullopt,
+        const Value& extra_info = Value::object({}), bool process = true,
+        bool force_generic_extractor = false);
+    std::optional<Value> process_ie_result(Value ie_result, bool download = true,
+                                           const Value& extra_info = Value::object({}));
+    Value process_video_result(Value info_dict, bool download = true);
+
+    // nullopt == download it; otherwise the skip reason.
+    std::optional<std::string> match_entry(const Value& info_dict, bool incomplete = false,
+                                           bool silent = false);
+    void fill_common_fields(Value& info_dict, bool final = true);
+    void sort_thumbnails(Value& thumbnails);
+    void sanitize_thumbnails(Value& info_dict);
+    void raise_pending_errors(Value& info);
+
+    // Format selection.  build_format_filter throws std::invalid_argument
+    // (Python SyntaxError) on a bad spec; build_format_selector throws
+    // std::invalid_argument too.
+    std::function<bool(const Value&)> build_format_filter(const std::string& filter_spec);
+    // _check_formats (eager: Python's is a generator; see README).
+    std::vector<Value> check_formats(std::vector<Value> formats, bool warning = true);
+    std::vector<Value> select_formats(const std::vector<Value>& formats,
+                                      const FormatSelectorFn& selector);
+    std::string default_format_spec(const Value& info_dict);
+    FormatSelectorFn build_format_selector(const std::string& format_spec);
+    BuiltFormatSelector get_format_selector();
+
+    HTTPHeaderDict calc_headers(Value& info_dict, bool load_cookies = false);
+    std::string calc_cookies(const std::string& url);  // deprecated in Python
+    // null == Python None (no subtitles requested).
+    Value process_subtitles(const std::string& video_id, const Value& normal_subtitles,
+                            const Value& automatic_captions);
+
+    // {success, real_download} (FileDownloader.download).
+    std::pair<bool, bool> dl(const std::string& name, Value info, bool subtitle = false,
+                             bool test = false);
+    std::optional<std::string> existing_file(const std::vector<std::string>& filepaths,
+                                             bool default_overwrite = true);
+    void process_info(Value& info_dict);
+
+    int download(const std::vector<std::string>& url_list);
+    int download_with_info_file(const std::string& info_filename);
+
+    static Value sanitize_info(const Value& info_dict, bool remove_private_keys = false);
+    static Value filter_requested_info(const Value& info_dict, bool actually_filter = true);
+    static void post_extract(Value& info_dict);
+    Value run_pp(std::shared_ptr<PostProcessor> pp, Value infodict);
+    Value run_all_pps(const std::string& key, Value info,
+                      const std::vector<std::shared_ptr<PostProcessor>>& additional_pps = {});
+    std::pair<Value, Value> pre_process(Value ie_info, const std::string& key = "pre_process",
+                                        Value files_to_move = Value());
+    Value post_process(const std::string& filename, Value info, Value files_to_move = Value(),
+                       const std::vector<std::shared_ptr<PostProcessor>>& additional_pps = {});
+
+    std::optional<std::string> make_archive_id(const Value& info_dict);
+    bool in_download_archive(const Value& info_dict);
+    void record_download_archive(const Value& info_dict);
+
+    // _get_formats: the formats array (shared storage), or [info_dict]
+    // when the info dict itself is the only format.
+    Value get_formats(const Value& info_dict);
+    std::string format_note(const Value& fdict);
+    std::optional<std::string> render_formats_table(const Value& info_dict);
+    std::optional<std::string> render_thumbnails_table(const Value& info_dict);
+    std::optional<std::string> render_subtitles_table(const std::string& video_id,
+                                                      const Value& subtitles);
+    void list_formats(const Value& info_dict);
+    void list_thumbnails(const Value& info_dict);
+    void list_subtitles(const std::string& video_id, const Value& subtitles,
+                        const std::string& name = "subtitles");
+
+    Value forceprint(const std::string& key, Value& info_dict);
+    void forced_printings(Value& info_dict, const std::optional<std::string>& filename = std::nullopt,
+                          bool incomplete = true);
+
+    bool ensure_dir_exists(const std::string& path);
+    // write_info_json: true / "exists" / false / null (== None: error).
+    Value write_info_json(const std::string& label, const Value& ie_result,
+                          const std::string& infofn, std::optional<bool> overwrite = std::nullopt);
+    std::optional<bool> write_description(const std::string& label, const Value& ie_result,
+                                          const std::string& descfn);
+    std::optional<std::vector<std::pair<std::string, std::string>>> write_subtitles(
+        Value& info_dict, const std::string& filename);
+    std::optional<std::vector<std::pair<std::string, std::string>>> write_thumbnails(
+        const std::string& label, Value& info_dict, const std::string& filename,
+        const std::optional<std::string>& thumb_filename_base = std::nullopt);
+
+    void print_debug_header();
+    std::map<std::string, std::optional<std::string>> proxies();
+
+    static Value playlist_infodict(const Value& ie_result, bool strict = false,
+                                   const Value& kwargs = Value::object({}));
+
+    // Called at the end of the constructor (archive preload + format
+    // selection exts) and again after set_postprocessor_factory() to
+    // build params['postprocessors'] (params hold no callables, so a
+    // factory must be injected first).  Safe to call repeatedly: the
+    // PP build runs once.
+    void init_from_params();
+
+protected:
+    bool has_compat_opt(const std::string& name) const;
+    std::optional<Value> extract_info_impl(const std::string& url,
+                                           const std::shared_ptr<InfoExtractor>& ie,
+                                           bool download, const Value& extra_info, bool process);
+    std::optional<Value> process_playlist(Value ie_result, bool download);
+    std::optional<Value> process_iterable_entry(Value entry, bool download, const Value& extra_info);
+    std::optional<std::string> check_filter_body(const Value& info_dict,
+                                                 const std::string& video_title, bool incomplete);
+    void process_info_inner(Value& info_dict);
+    void download_wrapper(const std::function<std::optional<Value>()>& fn);
+    void handle_info_file_failure(const Value& info, const std::exception& e);
+    // The _handle_extraction_exceptions loop around fn (fn returns
+    // nullopt on a handled error, like Python's implicit None return).
+    std::optional<Value> with_extraction_exceptions(const std::function<std::optional<Value>()>& fn);
+    std::vector<Value> check_formats_for_selection(const std::vector<Value>& formats);
+    void load_archive();
+
+    std::vector<std::shared_ptr<InfoExtractor>> ies_list_;
+    std::map<std::string, std::shared_ptr<InfoExtractor>> ies_map_;
+    std::map<std::string, std::vector<std::shared_ptr<PostProcessor>>> pps_;
+    int playlist_level_ = 0;
+    std::set<std::string> playlist_urls_;
+    std::set<std::string> archive_;
+    bool archive_loaded_ = false;
+    std::vector<Cookie> header_cookies_;
+    std::shared_ptr<YoutubeDLCookieJar> cookiejar_;
+    UrlOpenerFn urlopener_fn_;
+    DownloaderFactory downloader_factory_;
+    std::function<std::string()> input_fn_;
+    MatchFilterFn match_filter_fn_;
+    DownloadRangesFn download_ranges_fn_;
+    std::function<void(double)> sleep_fn_;
+    std::function<double()> now_fn_;
+    PostProcessorFactory pp_factory_;
+    std::optional<FormatSelectorFn> format_selector_;
+    bool format_selector_built_ = false;
+    bool format_selector_interactive_ = false;
+    std::unique_ptr<PpYdl> pp_ydl_;
+    bool pp_from_params_built_ = false;
+    std::vector<std::string> format_selection_audio_exts_;
+    std::vector<std::string> format_selection_video_exts_;
+    std::vector<std::string> format_selection_storyboard_exts_;
 
 protected:
     void write_string(const std::string& message,
