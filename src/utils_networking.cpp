@@ -408,6 +408,18 @@ std::pair<std::string, std::optional<std::string>> splitport(const std::string& 
 
 }  // namespace
 
+ParsedUrl url_parse(const std::string& raw_url) {
+    UrlParts p = urlparse(raw_url);
+    return ParsedUrl{p.scheme, p.netloc, p.path, p.params, p.query, p.fragment};
+}
+std::string url_unparse(const ParsedUrl& p) {
+    UrlParts q{p.scheme, p.netloc, p.path, p.params, p.query, p.fragment};
+    return urlunsplit(q);
+}
+std::string idna_encode_netloc(const std::string& netloc) {
+    return idna_encode(netloc);
+}
+
 // ---------- HTTPHeaderDict ----------
 
 std::string HTTPHeaderDict::title_case(const std::string& key) { return title_ascii(key); }

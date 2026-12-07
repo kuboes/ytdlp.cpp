@@ -58,7 +58,10 @@ int version_tuple_compare(const std::vector<long long>& a, const std::vector<lon
 
 std::string detect_exe_version(const std::string& output, const std::string& version_re,
                                const std::string& unrecognized) {
-    std::regex re(version_re);
+    // Python default when version_re is None/empty:
+    // r'version\s+([-0-9._a-zA-Z]+)'.
+    std::string pat = version_re.empty() ? R"(version\s+([-0-9._a-zA-Z]+))" : version_re;
+    std::regex re(pat);
     std::smatch m;
     if (std::regex_search(output, m, re) && m.size() > 1) {
         return m[1].str();

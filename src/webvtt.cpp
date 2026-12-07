@@ -1,5 +1,6 @@
 // Literal port of yt_dlp/webvtt.py
 #include "webvtt.hpp"
+#include "infodict.hpp"
 #include <regex>
 #include <sstream>
 
@@ -24,25 +25,6 @@ std::string format_ts(int64_t ts) {
     std::snprintf(buf, sizeof(buf), "%02lld:%02lld:%02lld.%03lld", hrs, mins, secs, msec);
     return buf;
 }
-std::string json_escape(const std::string& s) {
-    std::string o = "\"";
-    for (unsigned char c : s) {
-        switch (c) {
-            case '"': o += "\\\""; break;
-            case '\\': o += "\\\\"; break;
-            case '\n': o += "\\n"; break;
-            case '\r': o += "\\r"; break;
-            case '\t': o += "\\t"; break;
-            case '\b': o += "\\b"; break;
-            case '\f': o += "\\f"; break;
-            default:
-                if (c < 0x20) { char b[8]; std::snprintf(b, sizeof(b), "\\u%04x", c); o += b; }
-                else o += (char)c;
-        }
-    }
-    o += "\""; return o;
-}
-
 // ---- _MatchParser ----
 struct MatchParser {
     const std::string* data;

@@ -322,16 +322,27 @@ struct Parser {
             i += 4;
             return Value(nullptr);
         }
+        // Strict JSON number: -?(0|[1-9][0-9]*)(\.[0-9]+)?([eE][+-]?[0-9]+)?
+        // (The old code swallowed any of [0-9.eE+-], so "2+3" parsed as 2
+        // and jsinterp's json.loads() fallback returned the left operand.)
         size_t start = i;
         if (i < s.size() && s[i] == '-') ++i;
-        bool any = false;
-        while (i < s.size() &&
-               ((s[i] >= '0' && s[i] <= '9') || s[i] == '.' || s[i] == 'e' || s[i] == 'E' ||
-                s[i] == '+' || s[i] == '-')) {
+        if (i >= s.size() || !std::isdigit((unsigned char)s[i])) fail("bad number");
+        if (s[i] == '0') ++i;
+        else while (i < s.size() && std::isdigit((unsigned char)s[i])) ++i;
+        if (i < s.size() && s[i] == '.') {
             ++i;
-            any = true;
+            if (i >= s.size() || !std::isdigit((unsigned char)s[i])) fail("bad number");
+            while (i < s.size() && std::isdigit((unsigned char)s[i])) ++i;
         }
-        if (!any) fail("bad value");
+        if (i < s.size() && (s[i] == 'e' || s[i] == 'E')) {
+            ++i;
+            if (i < s.size() && (s[i] == '+' || s[i] == '-')) ++i;
+            if (i >= s.size() || !std::isdigit((unsigned char)s[i])) fail("bad number");
+            while (i < s.size() && std::isdigit((unsigned char)s[i])) ++i;
+        }
+        if (i < s.size() && (std::isalnum((unsigned char)s[i]) || s[i] == '.' || s[i] == '+' || s[i] == '-'))
+            fail("bad number");
         try {
             return Value(std::stod(s.substr(start, i - start)));
         } catch (...) {

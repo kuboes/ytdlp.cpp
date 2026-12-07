@@ -92,6 +92,16 @@ void clean_proxies(std::map<std::string, std::optional<std::string>>& proxies,
                    HTTPHeaderDict& headers);
 void clean_headers(HTTPHeaderDict& headers);
 
+// urllib.parse.urlparse / urlunsplit equivalent (implemented in
+// utils_networking.cpp; shared with utils_url).
+struct ParsedUrl {
+    std::string scheme, netloc, path, params, query, fragment;
+};
+ParsedUrl url_parse(const std::string& raw_url);
+std::string url_unparse(const ParsedUrl& p);
+// IDNA (ToASCII) encoding of a whole netloc, as in normalize_url.
+std::string idna_encode_netloc(const std::string& netloc);
+
 std::string remove_dot_segments(const std::string& path);
 std::string escape_rfc3986(const std::string& s);
 std::string normalize_url(const std::string& url);

@@ -48,6 +48,5 @@ std::vector<Block> parse_fragment_bytes(const std::vector<uint8_t>& frag_content
 // Helpers (mirroring Python module functions)
 int64_t parse_ts_to_ticks(int64_t hours, int64_t minutes, int64_t seconds, int64_t millis);
 std::string format_ts(int64_t ts_ticks);
-std::string json_escape(const std::string& s);
 
 } // namespace ytdlp

@@ -37,8 +37,9 @@ std::optional<std::string> run_exe_version_output(
 
 // First capturing group of the regex, or `unrecognized` when no match.
 // The pattern is anchored the way Python's re.search() anchors ^
-// (start of string only, no MULTILINE).
-std::string detect_exe_version(const std::string& output, const std::string& version_re,
+// (start of string only, no MULTILINE). An empty `version_re` means
+// Python's default r'version\s+([-0-9._a-zA-Z]+)'.
+std::string detect_exe_version(const std::string& output, const std::string& version_re = "",
                                const std::string& unrecognized = "present");
 
 // version_tuple(v, lenient=True): split on '-' and '.', unparsable -> -1.

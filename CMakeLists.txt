@@ -18,6 +18,7 @@ add_library(ytdlp_cpp
   src/cookies_safari.cpp
   src/cookies_sqlite.cpp
   src/infodict.cpp
+  src/jsinterp.cpp
   src/jsruntime.cpp
   src/minicurses.cpp
   src/pp_exec.cpp
@@ -31,16 +32,23 @@ add_library(ytdlp_cpp
   src/progress.cpp
   src/socks.cpp
   src/update.cpp
+  src/utils_date.cpp
+  src/utils_html.cpp
+  src/utils_misc.cpp
   src/utils_networking.cpp
+  src/utils_parse.cpp
+  src/utils_url.cpp
+  src/utils_str.cpp
   src/webvtt.cpp
   src/options.cpp
+  src/traversal.cpp
 )
 target_include_directories(ytdlp_cpp PUBLIC src)
 target_link_libraries(ytdlp_cpp PUBLIC OpenSSL::Crypto)
 
 find_package(Threads REQUIRED)
 enable_testing()
-foreach(t aes cache cookies jsruntime metadataparser minicurses modify_chapters options plugins postprocessor progress socks sponsorblock update utils_networking webvtt)
+foreach(t aes cache cookies jsinterp jsruntime metadataparser minicurses modify_chapters options plugins postprocessor progress socks sponsorblock traversal update utils_html utils_misc utils_networking utils_parse utils_url webvtt)
   add_executable(test_${t} tests/test_${t}.cpp)
   target_link_libraries(test_${t} PRIVATE ytdlp_cpp)
   target_include_directories(test_${t} PRIVATE tests)

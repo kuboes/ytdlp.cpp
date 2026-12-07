@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ytdlp.cpp in the browser</title>
+<style>
+  :root {
+    --paper: #f7f3ea;
+    --surface: #fffdf6;
+    --ink: #1c1a16;
+    --ink-2: #57534a;
+    --ink-3: #8a8378;
+    --line: #d9d2c2;
+    --accent: #254a6b;
+    --accent-ink: #ffffff;
+    --good: #3d6b35;
+    --bad: #a33327;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font: 16px/1.6 -apple-system, "Segoe UI", "Hiragino Sans", sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 24px 64px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 32px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 32px; font-weight: 400; margin: 0 0 8px; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 20px; font-weight: 400; margin: 0 0 12px; }
+  p { margin: 0 0 12px; }
+  .sub { color: var(--ink-2); }
+  .status { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; color: var(--ink-2); }
+  .status b { color: var(--good); font-weight: 600; }
+  .status b.bad { color: var(--bad); }
+  section {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px 24px 24px; margin-bottom: 24px;
+  }
+  label { display: block; font-size: 13px; color: var(--ink-2); margin: 12px 0 4px; }
+  input[type="text"], textarea, select {
+    width: 100%; padding: 8px 10px; font: 14px/1.5 ui-monospace, "SF Mono", Menlo, monospace;
+    color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 8px;
+  }
+  textarea { min-height: 96px; resize: vertical; }
+  input:focus, textarea:focus, select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .row { display: flex; gap: 12px; flex-wrap: wrap; }
+  .row > div { flex: 1; min-width: 160px; }
+  button {
+    margin-top: 16px; padding: 8px 16px; font: 500 14px/1.4 -apple-system, "Segoe UI", sans-serif;
+    color: var(--accent-ink); background: var(--accent); border: 1px solid var(--accent);
+    border-radius: 8px; cursor: pointer; transition: background-color 120ms ease;
+  }
+  button:hover { background: #1d3c58; }
+  button.ghost { color: var(--ink); background: transparent; border-color: var(--line); }
+  button.ghost:hover { background: var(--paper); }
+  button:disabled { opacity: .5; cursor: default; }
+  output, .out {
+    display: block; margin-top: 16px; padding: 12px; background: var(--paper);
+    border: 1px solid var(--line); border-radius: 8px;
+    font: 13px/1.6 ui-monospace, "SF Mono", Menlo, monospace; white-space: pre-wrap; word-break: break-all;
+  }
+  .out:empty { display: none; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin-top: 16px; }
+  th, td { text-align: left; padding: 8px 8px 8px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--ink-3); font-weight: 500; font-size: 13px; }
+  td.mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 13px; white-space: nowrap; }
+  .meter { height: 8px; background: var(--paper); border: 1px solid var(--line); border-radius: 4px; overflow: hidden; margin-top: 16px; }
+  .meter > div { height: 100%; background: var(--accent); width: 0%; transition: width 120ms linear; }
+  .figures { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 12px; font-size: 14px; }
+  .figures span { color: var(--ink-3); font-size: 13px; display: block; }
+  .figures b { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-weight: 600; font-size: 15px; }
+  .note { font-size: 13px; color: var(--ink-3); }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 4px; }
+  footer { border-top: 1px solid var(--line); padding-top: 16px; color: var(--ink-3); font-size: 13px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>ytdlp.cpp in the browser</h1>
+    <p class="sub">yt-dlp の C++ 移植を WebAssembly にして、ブラウザで動かす試み。いま動くのは移植が済んだモジュールだけ。全体像は下の「動くもの・動かないもの」を見てください。</p>
+    <p class="status" id="status">wasm を読み込んでいます…</p>
+  </header>
+
+  <section id="aes">
+    <h2>AES</h2>
+    <p class="sub">CBC / CTR / ECB / GCM（復号のみ）。yt_dlp/aes.py の移植そのまま。鍵と IV は16進数で。</p>
+    <div class="row">
+      <div>
+        <label for="aes-mode">方式</label>
+        <select id="aes-mode">
+          <option value="cbc">CBC</option>
+          <option value="ctr">CTR</option>
+          <option value="ecb">ECB</option>
+          <option value="gcm">GCM（復号）</option>
+        </select>
+      </div>
+      <div>
+        <label for="aes-key">鍵（16進数、16 / 24 / 32 バイト）</label>
+        <input type="text" id="aes-key" value="20150000000000000000000000000000" spellcheck="false">
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label for="aes-iv">IV / nonce（16進数）</label>
+        <input type="text" id="aes-iv" value="20150000000000000000000000000000" spellcheck="false">
+      </div>
+      <div id="aes-tag-wrap" style="display:none">
+        <label for="aes-tag">GCM タグ（16進数）</label>
+        <input type="text" id="aes-tag" value="e82649807249079d7d59577555403a65" spellcheck="false">
+      </div>
+    </div>
+    <label for="aes-in">平文（暗号化） / 暗号文の16進数（復号）</label>
+    <textarea id="aes-in">Secret message goes here</textarea>
+    <div class="row">
+      <button id="aes-enc">暗号化</button>
+      <button id="aes-dec" class="ghost">復号</button>
+    </div>
+    <output class="out" id="aes-out"></output>
+    <p class="note">CBC は pkcs7 パディング。復号の末尾に 0x08 が残ることがあるのは、Python の unpad_pkcs7 の癖をそのまま再現しているため。</p>
+  </section>
+
+  <section id="webvtt">
+    <h2>WebVTT</h2>
+    <p class="sub">字幕断片を貼ると、yt_dlp/webvtt.py の移植がキューに分解する。時刻は 90 kHz ティックと表示用のタイムスタンプの両方で出す。</p>
+    <label for="vtt-in">WebVTT 断片</label>
+    <textarea id="vtt-in">WEBVTT
+
+00:00.000 --&gt; 00:01.500
+Hello world
+
+00:02.000 --&gt; 00:03.000
+Second cue
+</textarea>
+    <button id="vtt-parse">パースする</button>
+    <div id="vtt-out"></div>
+  </section>
+
+  <section id="progress">
+    <h2>Progress</h2>
+    <p class="sub">yt_dlp/utils/progress.py の ProgressCalculator。ダウンロードのシミュレーションで、速度と残り時間の計算がブラウザでも同じ式で動くことを確かめる。</p>
+    <div class="row">
+      <div>
+        <label for="pg-total">全体（バイト）</label>
+        <input type="text" id="pg-total" value="50000000" spellcheck="false">
+      </div>
+      <div>
+        <label for="pg-rate">速度（バイト/秒）</label>
+        <input type="text" id="pg-rate" value="8000000" spellcheck="false">
+      </div>
+    </div>
+    <button id="pg-start">シミュレーション開始</button>
+    <div class="meter"><div id="pg-bar"></div></div>
+    <div class="figures">
+      <div><span>ダウンロード済み</span><b id="pg-down">—</b></div>
+      <div><span>速度</span><b id="pg-speed">—</b></div>
+      <div><span>残り時間</span><b id="pg-eta">—</b></div>
+      <div><span>経過</span><b id="pg-elapsed">—</b></div>
+    </div>
+  </section>
+
+  <section id="scope">
+    <h2>動くもの・動かないもの</h2>
+    <p class="sub">2026-12-07 時点。第1弾のつなぎ。最終目標は ytdlp.cpp 全体をブラウザで動かすことで、ここはその途中経過。</p>
+    <ul>
+      <li>動く: AES（CBC / CTR / ECB / GCM）、WebVTT パース、ProgressCalculator の計算。ネイティブの ctest と同じベクタで確認済み。</li>
+      <li>まだ載せていない: 移植済みの cookies / options / update / jsruntime など。モジュールが増えたらここに足していく。</li>
+      <li>まだ移植されていない: extractor、downloader、networking の大半、YoutubeDL 本体。ブラウザで URL を入れて動画情報を取るには、まずこの移植が要る。</li>
+      <li>ブラウザの制限: 生ソケットは使えない。fetch は CORS に縛られる。動画の取得には CORS を通す仕組み（プロキシや Worker 経由）が別途要る。設計はこれからで、まだ作っていない。</li>
+    </ul>
+    <p class="note">ソース: <a href="https://github.com/kuboes/ytdlp.cpp">github.com/kuboes/ytdlp.cpp</a>　·　wasm は <span id="wasm-size">—</span></p>
+  </section>
+
+  <footer>
+    <p>ytdlp.cpp — yt-dlp の C++ 移植をブラウザへ。ビルドは Emscripten、AES の OpenSSL 部分は wasm では純粋実装にフォールバック（結果は同じ）。</p>
+  </footer>
+</main>
+<script src="ytdlp.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

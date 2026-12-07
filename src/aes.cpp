@@ -3,7 +3,13 @@
 #include "aes_tables.hpp"
 #include <algorithm>
 #include <cmath>
+// YTDLP_NO_OPENSSL (Emscripten / wasm build): OpenSSL is not available as
+// an Emscripten port, so the *_bytes wrappers fall back to the literal List
+// port below. Results are identical by construction (EVP was only a speed
+// optimisation); see wasm/README.md. Native builds keep EVP.
+#ifndef YTDLP_NO_OPENSSL
 #include <openssl/evp.h>
+#endif
 #include <stdexcept>
 
 namespace ytdlp {
@@ -302,6 +308,21 @@ List aes_gcm_decrypt_and_verify(const List& data, const List& key,
 // of the Python fallback, quirks included; the bytes wrappers below match
 // their observable behaviour (see the notes inside each one) and fall back
 // to the port for inputs EVP cannot express.
+#ifdef YTDLP_NO_OPENSSL
+// No OpenSSL (wasm): the List port IS the reference behaviour, so the
+// wrappers delegate to it directly. Same results, slower (see wasm/README).
+Bytes aes_cbc_encrypt_bytes(const Bytes& d, const Bytes& k, const Bytes& iv,
+                            const std::string& mode) {
+    return aes_cbc_encrypt(d, k, iv, mode);
+}
+Bytes aes_cbc_decrypt_bytes(const Bytes& d, const Bytes& k, const Bytes& iv) {
+    return aes_cbc_decrypt(d, k, iv);
+}
+Bytes aes_gcm_decrypt_and_verify_bytes(const Bytes& d, const Bytes& k,
+                                       const Bytes& tag, const Bytes& nonce) {
+    return aes_gcm_decrypt_and_verify(d, k, tag, nonce);
+}
+#else
 static const EVP_CIPHER* cbc_cipher(size_t key_len) {
     switch (key_len) {
         case 16: return EVP_aes_128_cbc();
@@ -404,6 +425,7 @@ Bytes aes_gcm_decrypt_and_verify_bytes(const Bytes& d, const Bytes& k,
     out.resize((size_t)outlen);
     return out;
 }
+#endif // YTDLP_NO_OPENSSL
 
 Bytes aes_decrypt_text(const std::string& data_b64, const std::string& password,
                        int key_size_bytes) {

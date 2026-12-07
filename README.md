@@ -15,6 +15,25 @@ cmake --build build -j
 ctest --test-dir build --output-on-failure
 ```
 
+## ブラウザ (WebAssembly)
+
+移植が済んだモジュールから順にブラウザへ載せていく。最終目標は
+ytdlp.cpp 全体をブラウザで動かすことだが、2026-12-07 時点では
+AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報を取る
+段階にはまだ行っていない。詳細は `wasm/README.md`。
+
+- デモ: https://ytdlp-wasm.pages.dev/
+- ビルド: `./wasm/build.sh` → `web/ytdlp.js` + `web/ytdlp.wasm` (約 292 KiB)
+- 検証: `node wasm/test_wasm.mjs` (39 checks、ネイティブの ctest と同じベクタ)
+- OpenSSL は Emscripten にポートが無いので、wasm ビルドでは
+  `YTDLP_NO_OPENSSL` で純粋実装 (List 版) にフォールバックする。結果は
+  ネイティブと同一で、代償は速度だけ。詳細は `wasm/README.md`。
+- 動かないもの: ネットワーク系 (socks / downloader / networking)、
+  まだ移植されていない extractor / YoutubeDL 本体。ブラウザの制限
+  (生ソケットなし、fetch は CORS に縛られる) と、情報取得・ダウンロード
+  に別途要る仕組み (CORS プロキシ / Worker 経由など) については
+  `wasm/README.md` の「動かないもの・ブラウザの制限」を見てください。
+
 ## モジュール
 
 | モジュール | 原本 | C++ | テスト |
@@ -30,6 +49,12 @@ ctest --test-dir build --output-on-failure
 | cache | `yt_dlp/cache.py` (91行) | `src/cache.{hpp,cpp}` | `tests/test_cache.cpp` (76 checks) |
 | utils_networking | `yt_dlp/utils/networking.py` (303行) | `src/utils_networking.{hpp,cpp}` | `tests/test_utils_networking.cpp` (143 checks) |
 | jsruntime | `yt_dlp/utils/_jsruntime.py` (153行) | `src/jsruntime.{hpp,cpp}` | `tests/test_jsruntime.cpp` (98 checks) |
+| jsinterp | `yt_dlp/jsinterp.py` (971行) | `src/jsinterp.{hpp,cpp}` (+ 基盤 `src/utils_date.*`, `src/utils_str.*`, `src/utils_errors.hpp`) | `tests/test_jsinterp.cpp` (225 checks) |
+| utils_parse | `yt_dlp/utils/_utils.py` の数値・期間・サイズ・JWT 等 | `src/utils_parse.{hpp,cpp}` | `tests/test_utils_parse.cpp` (180 checks) |
+| utils_url | `yt_dlp/utils/_utils.py` の URL 系 | `src/utils_url.{hpp,cpp}` (+ `utils_networking` の URL パースを公開 API 化) | `tests/test_utils_url.cpp` (167 checks) |
+| utils_misc | `yt_dlp/utils/_utils.py` の sanitize/match_str/LazyList/PagedList/RetryManager/cli/exe バージョン等 | `src/utils_misc.{hpp,cpp}` | `tests/test_utils_misc.cpp` (873 checks) |
+| utils_html | `yt_dlp/utils/_utils.py` の HTML 系 | `src/utils_html.{hpp,cpp}`, `src/html_entities.hpp` (CPython の `html.entities` から生成) | `tests/test_utils_html.cpp` (84 checks) |
+| traversal | `yt_dlp/utils/traversal.py` (477行) | `src/traversal.{hpp,cpp}` | `tests/test_traversal.cpp` (174 checks) |
 | postprocessor (共通基盤) | `yt_dlp/postprocessor/common.py` (215行) + `utils/_utils.py` の一部 (hyphenate_date / shell_quote / write_xattr / prepend_extension / cli_configuration_args) | `src/postprocessor.{hpp,cpp}`, `src/infodict.{hpp,cpp}` (JSON Value 型) | `tests/test_postprocessor.cpp` (54 checks) |
 | pp_exec | `yt_dlp/postprocessor/exec.py` (49行) | `src/pp_exec.{hpp,cpp}` | 同上 (ExecPP の parse_cmd / run / フック) |
 | pp_movefiles | `yt_dlp/postprocessor/movefilesafterdownload.py` (53行) | `src/pp_movefiles.{hpp,cpp}` | 同上 (移動・overwrites=false・欠損警告) |
@@ -39,7 +64,7 @@ ctest --test-dir build --output-on-failure
 | modify_chapters | `yt_dlp/postprocessor/modify_chapters.py` (336行) + `ffmpeg.py` の純粋部分 (`_quote_for_ffmpeg` / `_concat_spec`) | `src/pp_modify_chapters.{hpp,cpp}` | `tests/test_modify_chapters.cpp` (152 checks) |
 | plugins | `yt_dlp/plugins.py` (247行) | `src/plugins.{hpp,cpp}` | `tests/test_plugins.cpp` (31 checks) |
 
-合計 2,050 checks、全て通過 (2026-12-07)。
+合計 3,753 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -72,6 +97,30 @@ ctest --test-dir build --output-on-failure
   Firefox/Chrome 抽出は Python sqlite3 で合成 DB を作って読む
   (`scripts/gen_cookies_test_dbs.py`、生成物は /tmp に置くだけ)。
   SQLite は dlopen した `libsqlite3.so.0` を使う (dev ヘッダ不要)。
+- **jsinterp**: Python `test/test_jsinterp.py` を翻訳 (225 checks)。
+  Python オラクルも確認済み: `python3 -m unittest test.test_jsinterp`
+  59 tests OK (skipped=3)。3件の skip は Python 側の
+  `@unittest.skip('Not implemented')` (test_comments / test_replace /
+  test_packed) で、C++ 側も未実装。`JSValue` は `infodict.hpp` の
+  `Value` とは別型 (Undefined 独立型、Number は double＋整数フラグ)。
+  `switch` の `should_abort` 時の Python の `return ret` (タプルでない
+  バグ) は C++ では `{ret, false}` に直してある。
+  `catch(e)` の変数名は Python のバグ通りキー `(e)` (括弧付き) で格納。
+- **utils_parse / utils_url / utils_misc / utils_html / traversal**:
+  Python `test/test_utils.py`・`test/test_traversal.py` の該当テストを
+  翻訳。`utils_parse` は `parse_duration` のコロン形式のバックトラック、
+  `dfxp2srt` のミニ XML パーサと `_applied_styles` クラス変数リークの
+  再現まで含む。`utils_url` は `urljoin`・`smuggle_url`・`parse_codecs`
+  等。`utils_misc` は `sanitize_filename` (UTF-8 コードポイント処理、
+  ACCENT_CHARS 68文字、dedup/strip 手動実装)・`match_str`・`LazyList`・
+  `PagedList`・`RetryManager`・`cli_*`・`detect_exe_version` 等
+  (873 checks)。`utils_html` は CPython `html.parser` の規則を
+  手書きスキャナで再現 (`extract_attributes` の引用符・bare 値・`/`
+  セパレータまでライブ Python で確認)。`traversal` は
+  Ellipsis・分岐・dict・Set・`expected_type` (型はフィルタ、関数は変換)・
+  `subs_list_to_dict`・`get_first` 等。`get_first` は各パスに `...` を
+  前置する Python 通りの挙動で、トップレベルキーは見つからない
+  (実 Python で確認済み)。
 
 ## 互換性で守ったもの
 
@@ -149,7 +198,47 @@ ctest --test-dir build --output-on-failure
     `shutil.get_terminal_size()` と同等)。
 - 次の候補: `postprocessor/embedthumbnail.py` (ffmpeg/mutagen 依存)、
   コア (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/` /
-  `utils/_utils.py` / `jsinterp.py`)。
+  `utils/_utils.py` の残り (`match_filter_func` / `setproctitle` /
+  `Config.hide_login_info` / `locked_file` 等))。`jsinterp.py` は
+  2026-12-07 に移植済み。
+- jsinterp: `JSThrow` は `ExtractorError` へスライスされるため catch
+  変数には `what()` 文字列が入る (Python は投げた JS 値そのもの)。
+  巨大な整数部の `**` キャリーは double のままなので近似。
+  `decode_packed_codes` は置換が単語境界ベースでない近似。
+  `new Date(...)` は `unified_timestamp` を使い ms にする。
+  regex リテラルは文字列として `/パターン/フラグ数値` を返す。
+- utils_parse: `parse_bytes("5KB")` は Python 同様 None
+  (strict fullmatch)。`parse_resolution` の `×` は UTF-8 2バイトの
+  交代で処理。`parse_age_limit` の US_RATINGS は `parse_age_limit`
+  本体の値 (R:17、TV-PG:10 等。`_utils.py` 内の定数とは別)。
+  `str_or_none` の既定は Python 通り None (無引数時)。
+- utils_url: `parse_codecs` の未知コーデック WARNING は出さない。
+  `ext2mimetype` は小さい静的テーブルで近似 (Python はシステムの
+  `mimetypes.guess_type`)。`smuggle_url` の JSON は `Value::dump`
+  (Python の `json.dumps` と空白が違うがラウンドトリップは同じ)。
+- utils_html: `xpath_*` は XML Element 型が無いため未移植。
+  `get_element_text_and_html_by_tag` の CDATA モード (script 等)
+  未再現。`unescapeHTML` のセミコロンなしエンティティ未対応。
+  数値エンティティのサロゲート範囲・0x10FFFF 超えはリテラルのまま返す。
+- utils_misc: `match_filter_func` / `setproctitle` 未移植。
+  `Config.hide_login_info` (test_hide_login_info) /
+  `locked_file` (test_locked_file、ファイルロック) 未着手。
+  `sanitize_filename` の NFKC は最小限 (全角 ASCII・全角空白のみ) の
+  近似。`determine_file_encoding` の `(?m)` は行単位スキャンで再現
+  (std::regex にインライン `(?m)` は無い)。
+  `expand_path` は `cache.cpp`、`detect_exe_version` は
+  `jsruntime.cpp` に一本化 (重複定義を避けるため utils_misc.cpp から
+  削除。`detect_exe_version` は空の version_re に Python 既定パターン
+  `version\s+([-0-9._a-zA-Z]+)` を使う。`"no version here"` が
+  `"here"` になる Python の癖も再現済み)。
+  `get_exe_version` は実行失敗時に nullopt (Python は `'broken'`)、
+  出力空のとき `""` (Python の `out and detect...` 通り)。
+- traversal: re.Match / XML Element / Morsel の分岐は未対応。
+  数値の dict キーは `str()` 形で格納 (int 100 → `"100"`)。
+  関数キーの arity チェックなし (`__debug__` の署名検証は未再現)。
+  `subs_list_to_dict` は `id`・`quality`・`ext` を pop する
+  (Python 通り)。`traverse_string` 時の数値→文字列は最短 round-trip
+  表現 (`std::to_chars`)。
 - cache: store/load は JSON テキストを運ぶ (Python は任意オブジェクト)。
   `traverse_obj(data, 'yt-dlp_version')` はトップレベル文字列フィールド
   抽出だけを再実装。`expand_path` は POSIX のみ。store 失敗警告は
