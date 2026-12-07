@@ -10,7 +10,7 @@
 `download_json` / `download_xml`、m3u8・JWPlayer 解析、`_search_nuxt_*` /
 `_search_nextjs_v13_data`、`_yes_playlist` / `_configuration_arg`) まで
 完了。サイト別抽出器は第7弾で第1グループ 46 サイト、第8弾で第2グループ
-19 サイト、第9弾で第3グループ 30 サイトを移植済み (残り約 845 ファイル)。未着手は `common.py` の
+19 サイト、第9弾で第3グループ 30 サイト、第10弾で第4グループ 32 サイトを移植済み (残り約 813 ファイル)。未着手は `common.py` の
 残りマニフェスト解析 (mpd/smil/f4m/ism/akamai/wowza) — 第8弾で完了 —・
 `downloader/` の残り
 (`rtmp.py` / `websocket.py` / `mhtml.py` / `niconico.py` /
@@ -100,13 +100,14 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | extractor_common (第6弾) | `yt_dlp/extractor/common.py` (4,195行) の純粋ヘルパ (`url_result` / `playlist_result` / `playlist_from_matches` / `_search_regex` / `_html_search_regex` / OG・meta 系 / `_hidden_inputs` / `_remove_duplicate_formats` / `_proto_relative_url` / `_int` / `_float` / `_generic_id` / `_generic_title` / `_merge_subtitles` / `_availability` / `_extract_chapters_from_description` / `_parse_json` / `_search_json` / `_search_nextjs_data`、Python オラクル付き) | `src/extractor_common.{hpp,cpp}` (警告は WarnFn 注入式) | `tests/test_extractor_common.cpp` (130 checks) |
 | devalue (第7弾) | `yt_dlp/utils/jslib/devalue.py` (238行、Nuxt の `__NUXT_DATA__` 用シリアライズ形式) | `src/devalue.{hpp,cpp}` | `tests/test_devalue.cpp` (36 checks) |
 | extractor_net (第7弾) | `yt_dlp/extractor/common.py` のネットワーク依存部分: `request_webpage` / `download_webpage` / `download_json` / `download_xml` / `xml_find_text` / `is_valid_url` (注入式フェッチャ経由)、`_search_nextjs_v13_data`、`_search_nuxt_data` / `_search_nuxt_json` / `resolve_nuxt_array`、`_yes_playlist` / `_configuration_arg`、JWPlayer (`find_jwplayer_data` / `parse_jwplayer_data` / `extract_jwplayer_data` / `_parse_jwplayer_formats`)、m3u8 (`parse_m3u8_formats_and_subtitles` / `extract_m3u8_formats(_and_subtitles)` / `parse_m3u8_vod_duration`、Python オラクル付き) | `src/extractor_net.{hpp,cpp}` | `tests/test_extractor_net.cpp` (88 checks) |
-| extractor_base (第7弾) | `yt_dlp/extractor/common.py` の `InfoExtractor` 基底のうち URL マッチング・dispatch 部分 (`ie_key` / `valid_url` / `working` / `suitable` / `match_id` / `match_valid_url` / `real_extract`、`all_extractors` / `find_extractor` / `extract_url`)。`ExtractContext` にフェッチャ・params・警告/画面関数・マニフェスト回调を注入 | `src/extractor_base.{hpp,cpp}` | `tests/test_extractor_base.cpp` (206 checks) |
+| extractor_base (第7弾) | `yt_dlp/extractor/common.py` の `InfoExtractor` 基底のうち URL マッチング・dispatch 部分 (`ie_key` / `valid_url` / `working` / `suitable` / `match_id` / `match_valid_url` / `real_extract`、`all_extractors` / `find_extractor` / `extract_url`)。`ExtractContext` にフェッチャ・params・警告/画面関数・マニフェスト回调を注入 | `src/extractor_base.{hpp,cpp}` | `tests/test_extractor_base.cpp` (270 checks) |
 | extractors_group1 (第7弾) | サイト別抽出器 第1グループ 46 サイト: HrefLiRedirect、Formula1、OutsideTV、FOX9、FOX9News、DBTV、Rtmp、ViewSource、TeachingChannel、TheStar、MaoriTV、Canal1、Lenta、Lemonde、MyVidster、NRLTV、Ku6、EbaumsWorld、AdobeConnect、NZZ、CAM4、AtScaleConfEvent、Caltrans、HGTVComShow、Filmweb、Glide、SztvHu、ThisAmericanLife、AcademicEarthCourse、SkylineWebcams、Gazeta、WeiqiTV、Motorsport、JeuxVideo、Sexu、ElTreceTV、Karaoketv、Groupon、RTRFM、CloserToTruth、Soundgasm、SoundgasmProfile、Lcp、Photobucket、RadioDe、Webcamerapl。取得は注入式フェッチャ、テストは fixture (保存した HTML/JSON)＋Python オラクル。実サイトへのアクセスなし | `src/extractors_group1.{hpp,cpp}` | `tests/test_extractors_group1.cpp` (220 checks) |
 | xml_mini (第8弾) | `xml.etree.ElementTree` の最小代替 (マニフェスト解析用) | `src/xml_mini.{hpp,cpp}` | `tests/test_extractor_manifests.cpp` に含む |
 | extractor_manifests (第8弾) | `yt_dlp/extractor/common.py` のマニフェスト解析: `_extract_f4m_formats` / `_extract_smil_formats(_and_subtitles)` / `_extract_smil_info` / `_extract_mpd_formats(_and_subtitles)` / `_extract_mpd_periods` / `_extract_mpd_vod_duration` / `_extract_ism_formats(_and_subtitles)` / `_extract_akamai_formats(_and_subtitles)` / `_extract_wowza_formats` / `_parse_html5_media_entries`。取得は注入式フェッチャ、テストは fixture＋Python オラクル (`scripts/oracle_manifests.py`)。実サイトへのアクセスなし | `src/extractor_manifests.{hpp,cpp}` | `tests/test_extractor_manifests.cpp` (157 checks) |
 | extractor_search (第8弾) | `yt_dlp/extractor/common.py` の `SearchInfoExtractor` (`_SEARCH_KEY` / `_MAX_RESULTS` / `_VALID_URL` の prefix 解析 / `_get_n_results`、Python は遅延イテレータだが C++ は `search_results(query, limit)` で上限まで集める)＋`googlesearch.py` の `GoogleSearchIE` (`gvsearch`、100件/ページ、`pnnext` で次ページ) | `src/extractor_search.{hpp,cpp}` | `tests/test_extractor_search.cpp` (24 checks) |
 | extractors_group2 (第8弾) | サイト別抽出器 第2グループ 19 サイト: GoogleSearch、BreitBart、EuropeanTour、MatchTV、WorldStarHipHop、Restudy (_WORKING=False)、OnePlacePodcast、OktoberfestTV (_WORKING=False)、KankaNews (_WORKING=False、MD5署名)、Slutload、MuseScore (MD5 auth token)、TeleBruxelles (wowza)、GameSpot (m3u8＋mpd)、Bloomberg (f4m＋m3u8)、Toypics (_WORKING=False)、ToypicsUser (_WORKING=False、プレイリスト)、CloudflareStream (m3u8＋mpd、JWT の sub 抽出)、Mediaite (JWPlayer)、MLSSoccer (BrightcoveNew へ url_result)。取得は注入式フェッチャ、テストは fixture (保存した HTML/JSON)＋Python オラクル (`scripts/oracle_group2.py`)。実サイトへのアクセスなし | `src/extractors_group2.{hpp,cpp}` | `tests/test_extractors_group2.cpp` (258 checks) |
 | extractors_group3 (第9弾) | サイト別抽出器 第3グループ 30 サイト: KTH (smuggle_url→Kaltura)、Freespeech (YouTube へ url_result)、FuyinTV (JSON＋meta description)、Kommunetv (JSON＋m3u8、update_url の query/fragment 除去)、Unity (_WORKING=False、YouTube へ url_result)、Graspop (JSON＋m3u8、scheme を http へ)、Bundesliga (JWPlatform へ url_result)、UnitedNationsWebTv (Kaltura へ url_result)、DiscogsReleasePlaylist (YouTube へのプレイリスト)、BFIPlayer (_WORKING=False、Ooyala プレイリスト)、Sen (traverse の lambda フィルタ＋m3u8)、CozyTV (JSON＋m3u8)、Livestreamfails (JSON＋unified_timestamp)、Masters (JSON＋m3u8＋thumbnails)、Mir24Tv (iframe の parse_qs＋m3u8)、NowCanal (BrightcoveNew へ url_result)、VODPlatform (wowza)、SenalColombiaLive (_WORKING=False、RTVCKaltura へ url_result)、Funk (url_transparent Nexx)、BehindKink (_WORKING=False)、LiveJournal (_WORKING=False、url_transparent EaglePlatform)、PremiershipRugby (JSON＋m3u8)、Alibaba (JSON、formats は上流の traverse の癖で落ちる)、Studyflix (extract_attributes＋JSON＋m3u8)、TheSun (BrightcoveNew プレイリスト)、RoyaLive (JSON＋m3u8 live、traverse の lambda フィルタ)、MatchiTV (Next.js data＋m3u8)、TheHighWire (find_element＋html5 entries)、NonkTube (html5 entries)、LoveHomePorn (NuevoBase `_extract_nuevo`、XML config)。取得は注入式フェッチャ、テストは fixture (保存した HTML/JSON)＋Python オラクル (`scripts/oracle_group3.py`)。実サイトへのアクセスなし | `src/extractors_group3.{hpp,cpp}` | `tests/test_extractors_group3.cpp` (303 checks) |
+| extractors_group4 (第10弾) | サイト別抽出器 第4グループ 32 サイト: Shiey (Vimeo 埋め込み＋referer smuggle)、FootyRoom (Streamable 埋め込みプレイリスト)、AliExpressLive (runParams JSON＋m3u8)、Hypem (JSON＋serve API)、HistoricFilms (meta duration)、VideoKenPlayer (SlidesLive へ url_result)、ReverbNation (API JSON＋qualities)、Megaphone (OG audio＋episode JSON)、Fczenit (MSI API)、TeleTask (_WORKING=False、`<video>` プレイリスト)、MovingImage (m3u8＋フィールド検索)、GodTube (_WORKING=False、XML×2)、Huajiao (feed JSON＋m3u8)、Clubic (_WORKING=False、プレイヤー設定 JSON)、QingTing (`_search_json`＋traverse)、KrasView (_WORKING=False、flashvars JSON)、TOnline (_WORKING=False、JSON API)、C56 (Sohu 分岐 or 56.com JSON)、Tass (_WORKING=False、sources JSON)、TheIntercept (url_transparent JWPlatform)、BusinessInsider (JWPlatform へ url_result)、PGATour (BrightcoveNew へ url_result、tourcast 分岐)、BaiduVideo (API×2＋プレイリスト)、TrtCocukVideo (Nuxt＋m3u8)、CharlieRose (html5 entries＋`_format_sort_fields`)、Fathom (data-page JSON＋traverse dict)、DRBonanza (html5 entries＋asset JSON)、OfTVPlaylist (`_search_json`＋traverse ellipsis)、PornoXO (_WORKING=False、JWPlayer)、CommonMistakes／UnicodeBOM／Blob (メタ抽出器、URL そのものへのエラー／BOM 除去／blob エラー)。取得は注入式フェッチャ、テストは fixture (保存した HTML/JSON)＋Python オラクル (`scripts/oracle_group4.py`)。実サイトへのアクセスなし | `src/extractors_group4.{hpp,cpp}` | `tests/test_extractors_group4.cpp` (369 checks) |
 | format_sorter | `yt_dlp/utils/_utils.py` の `FormatSorter` (5318-5699行)＋`_fill_sorting_fields` | `src/format_sorter.{hpp,cpp}` | `tests/test_format_sorter.cpp` (84 checks) |
 | utils_html | `yt_dlp/utils/_utils.py` の HTML 系 | `src/utils_html.{hpp,cpp}`, `src/html_entities.hpp` (CPython の `html.entities` から生成) | `tests/test_utils_html.cpp` (84 checks) |
 | traversal | `yt_dlp/utils/traversal.py` (477行) | `src/traversal.{hpp,cpp}` | `tests/test_traversal.cpp` (178 checks) |
@@ -119,7 +120,7 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | modify_chapters | `yt_dlp/postprocessor/modify_chapters.py` (336行) + `ffmpeg.py` の純粋部分 (`_quote_for_ffmpeg` / `_concat_spec`) | `src/pp_modify_chapters.{hpp,cpp}` | `tests/test_modify_chapters.cpp` (152 checks) |
 | plugins | `yt_dlp/plugins.py` (247行) | `src/plugins.{hpp,cpp}` | `tests/test_plugins.cpp` (31 checks) |
 
-合計 6,597 checks、全て通過 (2026-12-07)。
+合計 7,030 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -583,3 +584,24 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
   `%3A%22` になり Python と違っていた)。未移植: SkyNewsAUIE
   (上流の API キーがこの環境で伏せ字)。残り約 845 サイト、downloader ライブ系
   (rtmp/websocket/mhtml/niconico/fc2/soop/bunnycdn/youtube_live_chat)。
+- **extractors_group4 第10弾** (2026-12-07):
+  サイト別抽出器 第4グループ 32 サイト。
+  既知の乖離: Clubic の `M6.Player.config` は Python の `(?m)...$`
+  を使わず `$` を落としてある (std::regex に multiline が無いため)。
+  捕獲グループは同一。VideoKenPlayer の `update_url_query` は
+  `std::map` のためクエリがアルファベット順になる (Python は挿入順)。
+  値は同一。TheIntercept / Funk と同様、url_transparent の結果にも
+  C++ では `ie_key` を付ける (Python の `_real_extract` 戻り値には無い)。
+  CommonMistakes の `-v` ヒントは params の verbose が偽のとき付く
+  (オラクルは FakeYDL＝verbose のためヒント無し。両方テスト済み)。
+  `search_nuxt_data` は引数ゼロの IIFE を Python が `zip(strict=True)`
+  で落とすため、fixture はダミー引数 1 個付き (C++ 側はゼロ引数でも動く)。
+  Shiey の Vimeo URL には Python 通り referer を smuggle する。
+  未移植: TruNewsIE (上流 Zype API キーがこの環境で伏せ字)、
+  SibnetEmbedIE (`_VALID_URL=False`、embed 専用)、OfTVIE
+  (ZypeIE.extract_from_webpage 未移植)、VTMIE (mychannels API 未移植)、
+  CellebriteIE (Vidyard 未移植)、NewsyIE (`_search_json_ld` 未移植)、
+  UFCTV/USANetwork/Cinemax/NationalGeographicTV/ClipRs/ComedyCentral/
+  Lumni/KompasVideo/Bet/Nick (未移植の基底クラス継承)。残り約 813 サイト、
+  downloader ライブ系 (rtmp/websocket/mhtml/niconico/fc2/soop/
+  bunnycdn/youtube_live_chat)。
