@@ -1,9 +1,11 @@
-# yt-dlp コア以外モジュールの C++ 移植
+# yt-dlp の C++ 移植
 
 原本: yt-dlp `yt_dlp/` (https://github.com/yt-dlp/yt-dlp, HEAD `2dac3f3`, 2026.12.06)
-方針: コア (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/`
-/ `utils/_utils.py` / `jsinterp.py`) は 2026-12-07 の本人指示で Muse が
-担当することになった (従来はユーザー担当)。ここはコア以外だけ。
+方針: 2026-12-07 の本人指示「もう全部c++にしちゃえ」で、コア
+(`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/` /
+`utils/_utils.py` / `jsinterp.py`) も含めて全部 Muse が移植する。
+未着手は `YoutubeDL.py` 本体・`extractor/`・`downloader/` の残り
+(`common.py` 以外)・`postprocessor/ffmpeg.py`。
 C++17。外部依存は OpenSSL のみ（AES の List 版は Python 純粋実装の逐語
 ポートで、`*_bytes` は OpenSSL EVP を使う。詳細は下の「AES」項）。
 
@@ -52,7 +54,10 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | jsinterp | `yt_dlp/jsinterp.py` (971行) | `src/jsinterp.{hpp,cpp}` (+ 基盤 `src/utils_date.*`, `src/utils_str.*`, `src/utils_errors.hpp`) | `tests/test_jsinterp.cpp` (225 checks) |
 | utils_parse | `yt_dlp/utils/_utils.py` の数値・期間・サイズ・JWT 等 | `src/utils_parse.{hpp,cpp}` | `tests/test_utils_parse.cpp` (180 checks) |
 | utils_url | `yt_dlp/utils/_utils.py` の URL 系 | `src/utils_url.{hpp,cpp}` (+ `utils_networking` の URL パースを公開 API 化) | `tests/test_utils_url.cpp` (167 checks) |
-| utils_misc | `yt_dlp/utils/_utils.py` の sanitize/match_str/LazyList/PagedList/RetryManager/cli/exe バージョン等 | `src/utils_misc.{hpp,cpp}` | `tests/test_utils_misc.cpp` (873 checks) |
+| utils_misc | `yt_dlp/utils/_utils.py` の sanitize/match_str/LazyList/PagedList/RetryManager/cli/exe バージョン等＋残り (`match_filter_func` / `setproctitle` / `locked_file` / `sanitize_open`) | `src/utils_misc.{hpp,cpp}` | `tests/test_utils_misc.cpp` (903 checks) |
+| utils_legacy | `yt_dlp/utils/_legacy.py` (269行)・`_deprecated.py` (89行) の移植可な部分 | `src/utils_legacy.{hpp,cpp}` | `tests/test_utils_legacy.cpp` (49 checks) |
+| networking | `yt_dlp/networking/` (`common.py` / `exceptions.py` / `impersonate.py` / `websocket.py` / `_helper.py`＋4ハンドラは能力スタブ) | `src/networking.{hpp,cpp}` | `tests/test_networking.cpp` (162 checks) |
+| downloader_common | `yt_dlp/downloader/common.py` (520行、`FileDownloader`、YdlHooks 注入式) | `src/downloader_common.{hpp,cpp}` | `tests/test_downloader_common.cpp` (100 checks) |
 | utils_html | `yt_dlp/utils/_utils.py` の HTML 系 | `src/utils_html.{hpp,cpp}`, `src/html_entities.hpp` (CPython の `html.entities` から生成) | `tests/test_utils_html.cpp` (84 checks) |
 | traversal | `yt_dlp/utils/traversal.py` (477行) | `src/traversal.{hpp,cpp}` | `tests/test_traversal.cpp` (174 checks) |
 | postprocessor (共通基盤) | `yt_dlp/postprocessor/common.py` (215行) + `utils/_utils.py` の一部 (hyphenate_date / shell_quote / write_xattr / prepend_extension / cli_configuration_args) | `src/postprocessor.{hpp,cpp}`, `src/infodict.{hpp,cpp}` (JSON Value 型) | `tests/test_postprocessor.cpp` (54 checks) |
@@ -64,7 +69,7 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
 | modify_chapters | `yt_dlp/postprocessor/modify_chapters.py` (336行) + `ffmpeg.py` の純粋部分 (`_quote_for_ffmpeg` / `_concat_spec`) | `src/pp_modify_chapters.{hpp,cpp}` | `tests/test_modify_chapters.cpp` (152 checks) |
 | plugins | `yt_dlp/plugins.py` (247行) | `src/plugins.{hpp,cpp}` | `tests/test_plugins.cpp` (31 checks) |
 
-合計 3,753 checks、全て通過 (2026-12-07)。
+合計 4,094 checks、全て通過 (2026-12-07)。
 
 ## 等価性の縛り方
 
@@ -114,7 +119,8 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
   等。`utils_misc` は `sanitize_filename` (UTF-8 コードポイント処理、
   ACCENT_CHARS 68文字、dedup/strip 手動実装)・`match_str`・`LazyList`・
   `PagedList`・`RetryManager`・`cli_*`・`detect_exe_version` 等
-  (873 checks)。`utils_html` は CPython `html.parser` の規則を
+  (903 checks、第3弾で `match_filter_func` / `setproctitle` /
+  `locked_file` / `sanitize_open` を追加)。`utils_html` は CPython `html.parser` の規則を
   手書きスキャナで再現 (`extract_attributes` の引用符・bare 値・`/`
   セパレータまでライブ Python で確認)。`traversal` は
   Ellipsis・分岐・dict・Set・`expected_type` (型はフィルタ、関数は変換)・
@@ -196,11 +202,63 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
     (該当なし)。
   - help の端末幅は `COLUMNS` → ioctl → 80 の順で取得 (Python の
     `shutil.get_terminal_size()` と同等)。
-- 次の候補: `postprocessor/embedthumbnail.py` (ffmpeg/mutagen 依存)、
-  コア (`YoutubeDL.py` / `downloader/` / `networking/` / `extractor/` /
-  `utils/_utils.py` の残り (`match_filter_func` / `setproctitle` /
-  `Config.hide_login_info` / `locked_file` 等))。`jsinterp.py` は
-  2026-12-07 に移植済み。
+- 次の候補: `YoutubeDL.py` 本体、`extractor/`、`downloader/` の残り
+  (`http.py` / `fragment.py` / `hls.py` 等)、`postprocessor/ffmpeg.py`
+  (FFmpegPostProcessor)、`postprocessor/embedthumbnail.py`
+  (ffmpeg/mutagen 依存)。
+- **networking** (2026-12-07 第3弾): 例外階層・`Request`・`Response`・
+  `RequestHandler`・`RequestDirector`・`ImpersonateTarget`・
+  `WebSocketResponse`・`_helper` (`get_redirect_method` /
+  `make_socks_proxy_opts` / `add_accept_encoding_header` /
+  `make_ssl_context` は設定値だけの `SslContextConfig` /
+  `InstanceStore`) を移植。トランスポートは注入式
+  (`RequestHandler::_send` は virtual、テストは FakeRH)。
+  4ハンドラ (`UrllibRH` / `RequestsRH` / `CurlCFFIRH` /
+  `WebsocketsRH`) は RH_KEY・対応スキーム・プロキシ・機能・
+  curl_cffi の impersonate ターゲット表 (46件、0.5〜0.17) まで
+  持つが、`_send()` は `UnsupportedRequest` を投げるスタブ
+  (libcurl / requests / websockets をリンクしていないため)。
+  `Request.data` は bytes のみ (iterable / file-like は非対応)。
+  `Response` はインメモリボディ (Python は file-like)。
+  `make_ssl_context` に TLS スタックは無い。`create_connection` /
+  `create_socks_proxy_socket` は socks 側に既にあるので重複させていない。
+  `ProxyError` は socks.hpp と名前が衝突するため networking 側は
+  `NetworkProxyError`。
+- **utils_legacy / utils_misc 残り** (2026-12-07 第3弾):
+  `match_filter_func` (Prompt＝NO_DEFAULT は `MatchFilterResult` で返す)、
+  `setproctitle` (Linux のみ prctl)、`locked_file` (flock、'w' は
+  ロック後に truncate)、`sanitize_open` (非ブロッキングロック→
+  平文 open→EACCES 時に sanitize_path で再試行)、`_deprecated.py` の
+  `jwt_encode_hs256` (`jwt_encode` とは別物: 標準 base64＋パディング、
+  `json.dumps` 既定セパレータ)、`bytes_to_long` / `long_to_bytes`
+  (unsigned long long、9バイト以上は overflow)、`decode_base` /
+  `platform_name` / `traverse_dict` / `load_plugins` 等。
+  `decode_png` (UNUSED・zlib 要り)・urllib 系ハンドラ・
+  `process_communicate_or_kill` (Popen 未移植) は未移植。
+  `timeconvert` は従来 ISO 8601 のみだったが、Python 本来の
+  RFC 2822 (Last-Modified 形式、`GMT` / `±HHMM` / 米 named zone)
+  にも対応させた (2026-12-07)。
+- **downloader_common** (2026-12-07 第3弾): `FileDownloader` の
+  純粋ヘルパ (`format_seconds` / `format_eta` / `calc_percent` /
+  `format_percent` / `calc_eta` / `calc_speed` / `format_speed` /
+  `format_retries` / `filesize_or_none` / `best_block_size`)・
+  `temp_name` / `try_remove` / `try_rename` / `try_utime` /
+  `sanitize_open`・`download()` (nooverwrites / continuedl /
+  sleep_interval / `available_at` まで)・`report_progress`
+  (ステータスの純粋な拡充＋テンプレート選択まで)・
+  `_get_impersonate_target` を移植。YoutubeDL 本体は無いので
+  ydl 向け呼び出しはすべて `YdlHooks` 注入式。
+  `_report_progress_status` は multiline プリンタ＋
+  `evaluate_outtmpl` の完全再現ではなく、最小の `%(key)s` 置換で
+  描画して `to_screen` へ出す近似。`format_retries` は文字列を返す
+  (Python は int/`'inf'`)。`real_download()` は純粋仮想。
+- **Value の ODR 衝突修正** (2026-12-07): `ytdlp::Value` が
+  `infodict.hpp` (JSON) と `options.hpp` (オプション値) の2つに
+  存在し、`deep_copy` 等が同名シンボルで衝突していた
+  (両方をリンクするテストが作れなかった)。options 側を
+  `OptValue` に改名 (`src/options.{hpp,cpp}` /
+  `src/options_table.hpp` / `tests/test_options.cpp` のみ)。
+  全 25 テストで回帰なし。
 - jsinterp: `JSThrow` は `ExtractorError` へスライスされるため catch
   変数には `what()` 文字列が入る (Python は投げた JS 値そのもの)。
   巨大な整数部の `**` キャリーは double のままなので近似。
@@ -220,9 +278,10 @@ AES / WebVTT / Progress の計算だけが動く。URL を入れて動画情報�
   `get_element_text_and_html_by_tag` の CDATA モード (script 等)
   未再現。`unescapeHTML` のセミコロンなしエンティティ未対応。
   数値エンティティのサロゲート範囲・0x10FFFF 超えはリテラルのまま返す。
-- utils_misc: `match_filter_func` / `setproctitle` 未移植。
-  `Config.hide_login_info` (test_hide_login_info) /
-  `locked_file` (test_locked_file、ファイルロック) 未着手。
+- utils_misc: `Config.hide_login_info` は options.cpp 側に移植済み
+  (`Config::hide_login_info`)。`match_filter_func` /
+  `setproctitle` / `locked_file` / `sanitize_open` は 2026-12-07
+  第3弾で移植済み。
   `sanitize_filename` の NFKC は最小限 (全角 ASCII・全角空白のみ) の
   近似。`determine_file_encoding` の `(?m)` は行単位スキャンで再現
   (std::regex にインライン `(?m)` は無い)。

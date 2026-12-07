@@ -91,7 +91,7 @@ std::string replace_all(std::string s, const std::string& from, const std::strin
 bool starts_with(const std::string& s, const std::string& prefix) {
     return s.size() >= prefix.size() && s.compare(0, prefix.size(), prefix) == 0;
 }
-bool python_truthy(const Value& v) {
+bool python_truthy(const OptValue& v) {
     if (v.is_none()) return false;
     if (v.is_bool()) return v.as_bool();
     if (v.is_int()) return v.as_int() != 0;
@@ -105,36 +105,36 @@ bool python_truthy(const Value& v) {
 
 }  // namespace
 
-// --- Value ------------------------------------------------------------------
-Value Value::dict(std::map<std::string, Value> m) {
+// --- OptValue ------------------------------------------------------------------
+OptValue OptValue::dict(std::map<std::string, OptValue> m) {
     Dict d;
-    for (auto& [k, v] : m) d[k] = std::make_shared<Value>(std::move(v));
-    return Value(Variant(std::move(d)));
+    for (auto& [k, v] : m) d[k] = std::make_shared<OptValue>(std::move(v));
+    return OptValue(Variant(std::move(d)));
 }
-Value Value::str_list(const std::vector<std::string>& v) {
+OptValue OptValue::str_list(const std::vector<std::string>& v) {
     List out;
-    for (const auto& s : v) out.push_back(Value::string(s));
-    return Value(Variant(std::move(out)));
+    for (const auto& s : v) out.push_back(OptValue::string(s));
+    return OptValue(Variant(std::move(out)));
 }
-std::vector<std::string> Value::as_str_list() const {
+std::vector<std::string> OptValue::as_str_list() const {
     std::vector<std::string> out;
     for (const auto& v : as_list()) out.push_back(v.as_string());
     return out;
 }
-std::map<std::string, Value> Value::as_dict_plain() const {
-    std::map<std::string, Value> out;
+std::map<std::string, OptValue> OptValue::as_dict_plain() const {
+    std::map<std::string, OptValue> out;
     for (const auto& [k, v] : as_dict()) out[k] = *v;
     return out;
 }
-Value Value::deep_copy() const {
+OptValue OptValue::deep_copy() const {
     if (is_dict()) {
         Dict d;
-        for (const auto& [k, v] : as_dict()) d[k] = std::make_shared<Value>(v->deep_copy());
-        return Value(Variant(std::move(d)));
+        for (const auto& [k, v] : as_dict()) d[k] = std::make_shared<OptValue>(v->deep_copy());
+        return OptValue(Variant(std::move(d)));
     }
     return *this;  // monostate/bool/int/double/string/list/set are values
 }
-bool Value::operator==(const Value& other) const {
+bool OptValue::operator==(const OptValue& other) const {
     if (data.index() != other.data.index()) return false;
     if (is_none()) return true;
     if (is_bool()) return as_bool() == other.as_bool();
@@ -162,7 +162,7 @@ bool Value::operator==(const Value& other) const {
     }
     return false;
 }
-std::string Value::python_repr_str(const std::string& s) {
+std::string OptValue::python_repr_str(const std::string& s) {
     std::string out = "'";
     for (char c : s) {
         if (c == '\'') out += "\\'";
@@ -176,9 +176,9 @@ std::string Value::python_repr_str(const std::string& s) {
     return out;
 }
 namespace {
-std::string repr_value(const Value& v);
-std::string repr_value(const Value& v) {
-    if (v.is_string()) return Value::python_repr_str(v.as_string());
+std::string repr_value(const OptValue& v);
+std::string repr_value(const OptValue& v) {
+    if (v.is_string()) return OptValue::python_repr_str(v.as_string());
     return v.python_str();
 }
 std::string double_repr(double d) {
@@ -191,7 +191,7 @@ std::string double_repr(double d) {
     return s;
 }
 }  // namespace
-std::string Value::python_str() const {
+std::string OptValue::python_str() const {
     if (is_none()) return "None";
     if (is_bool()) return as_bool() ? "True" : "False";
     if (is_int()) return std::to_string(as_int());
@@ -233,19 +233,19 @@ AmbiguousOptionError::AmbiguousOptionError(const std::string& opt,
       possibilities(std::move(poss)) {}
 
 // --- Values -------------------------------------------------------------------
-const Value& Values::get(const std::string& dest) const {
+const OptValue& Values::get(const std::string& dest) const {
     auto it = values.find(dest);
-    static const Value kNone = Value::none();
+    static const OptValue kNone = OptValue::none();
     return it == values.end() ? kNone : it->second;
 }
 bool Values::get_bool(const std::string& dest, bool dflt) const {
-    const Value& v = get(dest);
+    const OptValue& v = get(dest);
     if (v.is_none()) return dflt;
     if (v.is_bool()) return v.as_bool();
     return python_truthy(v);
 }
 std::string Values::get_string(const std::string& dest, const std::string& dflt) const {
-    const Value& v = get(dest);
+    const OptValue& v = get(dest);
     if (v.is_string()) return v.as_string();
     if (v.is_none()) return dflt;
     return v.python_str();
@@ -534,7 +534,7 @@ long long parse_optparse_int(const std::string& raw, const std::string& opt) {
     std::string s = trim_ascii(raw);
     auto fail = [&]() -> long long {
         throw OptionValueError("option " + opt + ": invalid integer value: " +
-                               Value::python_repr_str(raw));
+                               OptValue::python_repr_str(raw));
     };
     if (s.empty()) return fail();
     size_t i = 0;
@@ -595,7 +595,7 @@ double parse_optparse_float(const std::string& raw, const std::string& opt) {
     auto fail = [&]() -> double {
         throw OptionValueError("option " + opt +
                                ": invalid floating-point value: " +
-                               Value::python_repr_str(raw));
+                               OptValue::python_repr_str(raw));
     };
     if (s.empty()) return fail();
     std::string low = to_lower_ascii(s);
@@ -747,8 +747,8 @@ std::string format_python(const std::string& fmt, const std::vector<std::string>
             } else {
                 throw std::invalid_argument("'" + f.name + "'");
             }
-            if (f.conversion == "r") val = Value::python_repr_str(val);
-            else if (f.conversion == "a") val = Value::python_repr_str(val);
+            if (f.conversion == "r") val = OptValue::python_repr_str(val);
+            else if (f.conversion == "a") val = OptValue::python_repr_str(val);
             val = apply_format_spec(val, f.spec);
             out += val;
             i = close + 1;
@@ -849,7 +849,7 @@ OptionParser::OptionParser() : options_(kOptionDefs), group_order_(kOptionGroupO
     for (const auto& def : options_) {
         if (!def.dest.empty()) {
             if (def.has_default) defaults_[def.dest] = def.default_value;
-            else if (!defaults_.count(def.dest)) defaults_[def.dest] = Value::none();
+            else if (!defaults_.count(def.dest)) defaults_[def.dest] = OptValue::none();
         }
     }
     rebuild_maps();
@@ -946,20 +946,20 @@ std::string OptionParser::match_long_opt(const std::string& opt) const {
     throw AmbiguousOptionError(opt, poss);
 }
 
-Value OptionParser::check_value(const OptionDef& def, const std::string& opt_str,
+OptValue OptionParser::check_value(const OptionDef& def, const std::string& opt_str,
                                 const std::string& value) const {
-    if (def.type == "int") return Value::integer(parse_optparse_int(value, opt_str));
-    if (def.type == "float") return Value::real(parse_optparse_float(value, opt_str));
+    if (def.type == "int") return OptValue::integer(parse_optparse_int(value, opt_str));
+    if (def.type == "float") return OptValue::real(parse_optparse_float(value, opt_str));
     if (def.type == "choice") {
         if (std::find(def.choices.begin(), def.choices.end(), value) != def.choices.end())
-            return Value::string(value);
+            return OptValue::string(value);
         std::vector<std::string> reps;
-        for (const auto& c : def.choices) reps.push_back(Value::python_repr_str(c));
+        for (const auto& c : def.choices) reps.push_back(OptValue::python_repr_str(c));
         throw OptionValueError("option " + opt_str + ": invalid choice: " +
-                               Value::python_repr_str(value) + " (choose from " +
+                               OptValue::python_repr_str(value) + " (choose from " +
                                join_str(reps, ", ") + ")");
     }
-    return Value::string(value);
+    return OptValue::string(value);
 }
 
 void OptionParser::process_long_opt(Run& run) {
@@ -981,7 +981,7 @@ void OptionParser::process_long_opt(Run& run) {
             error(matched + " option requires " + std::to_string(nargs) +
                   (nargs == 1 ? " argument" : " arguments"));
         }
-        std::vector<Value> vals;
+        std::vector<OptValue> vals;
         if (nargs == 1) {
             vals.push_back(check_value(def, matched, run.rargs.front()));
             run.rargs.pop_front();
@@ -1019,7 +1019,7 @@ void OptionParser::process_short_opts(Run& run) {
                 error(opt + " option requires " + std::to_string(nargs) +
                       (nargs == 1 ? " argument" : " arguments"));
             }
-            std::vector<Value> vals;
+            std::vector<OptValue> vals;
             if (nargs == 1) {
                 vals.push_back(check_value(def, opt, run.rargs.front()));
                 run.rargs.pop_front();
@@ -1038,7 +1038,7 @@ void OptionParser::process_short_opts(Run& run) {
 }
 
 void OptionParser::take_action(const OptionDef& def, const std::string& opt_str,
-                               const std::vector<Value>& values, Run& run) {
+                               const std::vector<OptValue>& values, Run& run) {
     const std::string& action = def.action;
     const std::string& dest = def.dest;
     if (action == "store") {
@@ -1046,19 +1046,19 @@ void OptionParser::take_action(const OptionDef& def, const std::string& opt_str,
     } else if (action == "store_const") {
         run.values.set(dest, def.const_value.deep_copy());
     } else if (action == "store_true") {
-        run.values.set(dest, Value::boolean(true));
+        run.values.set(dest, OptValue::boolean(true));
     } else if (action == "store_false") {
-        run.values.set(dest, Value::boolean(false));
+        run.values.set(dest, OptValue::boolean(false));
     } else if (action == "append") {
-        Value cur = run.values.get(dest);
-        Value::List lst;
+        OptValue cur = run.values.get(dest);
+        OptValue::List lst;
         if (cur.is_list()) lst = cur.as_list();
         lst.push_back(values.at(0));
-        run.values.set(dest, Value::list(std::move(lst)));
+        run.values.set(dest, OptValue::list(std::move(lst)));
     } else if (action == "count") {
-        Value cur = run.values.get(dest);
+        OptValue cur = run.values.get(dest);
         long long n = cur.is_int() ? cur.as_int() : 0;
-        run.values.set(dest, Value::integer(n + 1));
+        run.values.set(dest, OptValue::integer(n + 1));
     } else if (action == "callback") {
         run_callback(def, opt_str, values, run);
     } else if (action == "version") {
@@ -1146,7 +1146,7 @@ std::string remove_end_str(const std::string& s, const std::string& suffix) {
 }
 
 // _postprocessor_opts_parser: dict(_postprocessor_opts_parser(*val.split(':', 1)))
-Value process_postprocessor_opts(const std::string& val) {
+OptValue process_postprocessor_opts(const std::string& val) {
     std::string key, rest;
     size_t colon = val.find(':');
     if (colon == std::string::npos) {
@@ -1155,7 +1155,7 @@ Value process_postprocessor_opts(const std::string& val) {
         key = val.substr(0, colon);
         rest = val.substr(colon + 1);
     }
-    std::map<std::string, Value> out;
+    std::map<std::string, OptValue> out;
     if (!rest.empty()) {
         for (const auto& item : split_keep_empty(rest, ';')) {
             size_t eq = item.find('=');
@@ -1163,16 +1163,16 @@ Value process_postprocessor_opts(const std::string& val) {
                 throw std::invalid_argument(
                     "dictionary update sequence element #0 has length 1; 2 is required");
             }
-            out[item.substr(0, eq)] = Value::string(item.substr(eq + 1));
+            out[item.substr(0, eq)] = OptValue::string(item.substr(eq + 1));
         }
     }
-    out["key"] = Value::string(remove_end_str(key, "PP"));
-    return Value::dict(std::move(out));
+    out["key"] = OptValue::string(remove_end_str(key, "PP"));
+    return OptValue::dict(std::move(out));
 }
 
 // _extractor_arg_parser lambda for --extractor-args
-Value process_extractor_args(const std::string& val) {
-    std::map<std::string, Value> out;
+OptValue process_extractor_args(const std::string& val) {
+    std::map<std::string, OptValue> out;
     for (const auto& arg : split_keep_empty(val, ';')) {
         size_t eq = arg.find('=');
         std::string key = eq == std::string::npos ? arg : arg.substr(0, eq);
@@ -1186,9 +1186,9 @@ Value process_extractor_args(const std::string& val) {
             p = replace_all(p, "\\,", ",");
             parts.push_back(trim_ascii(p));
         }
-        out[key] = Value::str_list(parts);
+        out[key] = OptValue::str_list(parts);
     }
-    return Value::dict(std::move(out));
+    return OptValue::dict(std::move(out));
 }
 
 std::string apply_list_process(const std::string& process, const std::string& value,
@@ -1201,7 +1201,7 @@ std::string apply_list_process(const std::string& process, const std::string& va
 }  // namespace
 
 void OptionParser::run_callback(OptionDef def, const std::string& opt_str,
-                                const std::vector<Value>& values, Run& run) {
+                                const std::vector<OptValue>& values, Run& run) {
     const std::string& cb = def.callback;
     if (cb == "_list_from_options_callback") {
         std::string v = values.empty() ? "" : values[0].as_string();
@@ -1237,18 +1237,18 @@ void OptionParser::cb_list_from_options(const OptionDef& def, const std::string&
                                         const std::string& value, Run& run) {
     (void)opt_str;
     const CallbackSpec& cb = def.cb;
-    std::vector<Value> parts;
+    std::vector<OptValue> parts;
     auto process_one = [&](const std::string& raw) {
         if (cb.process == "__lambda__") {
             // only --use-postprocessor: dict(_postprocessor_opts_parser(...))
             if (def.dest == "add_postprocessors") {
-                Value d = process_postprocessor_opts(raw);
+                OptValue d = process_postprocessor_opts(raw);
                 if (python_truthy(d)) parts.push_back(d);
             }
             return;
         }
         std::string v = apply_list_process(cb.process, raw, def.dest);
-        if (!v.empty()) parts.push_back(Value::string(v));
+        if (!v.empty()) parts.push_back(OptValue::string(v));
     };
     if (cb.has_delim && !cb.delim.has_value()) {
         // delim=None: whole value
@@ -1258,10 +1258,10 @@ void OptionParser::cb_list_from_options(const OptionDef& def, const std::string&
         for (const auto& p : split_keep_empty(value, delim.empty() ? ',' : delim[0]))
             process_one(p);
     }
-    Value cur = run.values.get(def.dest);
-    Value::List current;
+    OptValue cur = run.values.get(def.dest);
+    OptValue::List current;
     if (cur.is_list()) current = cur.as_list();
-    Value::List result;
+    OptValue::List result;
     if (cb.append == 1) {
         result = current;
         result.insert(result.end(), parts.begin(), parts.end());
@@ -1271,7 +1271,7 @@ void OptionParser::cb_list_from_options(const OptionDef& def, const std::string&
     } else {
         result = parts;
     }
-    run.values.set(def.dest, Value::list(std::move(result)));
+    run.values.set(def.dest, OptValue::list(std::move(result)));
 }
 
 void OptionParser::cb_set_from_options(const OptionDef& def, const std::string& opt_str,
@@ -1291,7 +1291,7 @@ void OptionParser::cb_set_from_options(const OptionDef& def, const std::string& 
         for (const auto& p : split_keep_empty(value, delim.empty() ? ',' : delim[0]))
             process_one(p);
     }
-    Value cur = run.values.get(def.dest);
+    OptValue cur = run.values.get(def.dest);
     std::vector<std::string> start;
     if (cur.is_set()) start.assign(cur.as_set().begin(), cur.as_set().end());
     // NOTE: start order for a Python set is hash order; C++ uses sorted
@@ -1303,15 +1303,15 @@ void OptionParser::cb_set_from_options(const OptionDef& def, const std::string& 
         throw OptionValueError("wrong " + def.metavar + " for " + opt_str + ": " +
                                err.what());
     }
-    run.values.set(def.dest, Value::set(std::set<std::string>(requested.begin(), requested.end())));
+    run.values.set(def.dest, OptValue::set(std::set<std::string>(requested.begin(), requested.end())));
 }
 
 void OptionParser::cb_dict_from_options(const OptionDef& def, const std::string& opt_str,
                                         const std::vector<std::string>& values, Run& run) {
     const CallbackSpec& cb = def.cb;
-    Value cur = run.values.get(def.dest);
-    std::map<std::string, Value> out =
-        cur.is_dict() ? cur.as_dict_plain() : std::map<std::string, Value>{};
+    OptValue cur = run.values.get(def.dest);
+    std::map<std::string, OptValue> out =
+        cur.is_dict() ? cur.as_dict_plain() : std::map<std::string, OptValue>{};
     bool multiple_args = values.size() > 1;
     std::string first = values.empty() ? "" : values[0];
     std::string keys_pat = cb.multiple_keys
@@ -1321,26 +1321,26 @@ void OptionParser::cb_dict_from_options(const OptionDef& def, const std::string&
     std::regex re(pattern, std::regex::ECMAScript | std::regex::icase);
     std::smatch m;
     std::vector<std::string> keys;
-    Value val;
+    OptValue val;
     if (std::regex_match(first, m, re)) {
         keys = split_keep_empty(m[1].str(), ',');
         std::string val_str = m[m.size() - 1].str();
         if (multiple_args) {
             std::vector<std::string> v = {val_str};
             for (size_t i = 1; i < values.size(); ++i) v.push_back(values[i]);
-            val = Value::str_list(v);
+            val = OptValue::str_list(v);
         } else {
-            val = Value::string(val_str);
+            val = OptValue::string(val_str);
         }
     } else if (cb.has_default_key) {
         keys = cb.default_key;
-        if (multiple_args) val = Value::str_list(values);
-        else val = Value::string(values.empty() ? "" : values[0]);
+        if (multiple_args) val = OptValue::str_list(values);
+        else val = OptValue::string(values.empty() ? "" : values[0]);
     } else {
         std::string shown;
         if (multiple_args) {
             std::vector<std::string> reps;
-            for (const auto& v : values) reps.push_back(Value::python_repr_str(v));
+            for (const auto& v : values) reps.push_back(OptValue::python_repr_str(v));
             shown = "(" + join_str(reps, ", ") + ")";
         } else {
             shown = first;
@@ -1353,9 +1353,9 @@ void OptionParser::cb_dict_from_options(const OptionDef& def, const std::string&
             for (auto& k : keys) k = to_lower_ascii(k);
         }
         if (cb.process == "strip") {
-            if (val.is_string()) val = Value::string(trim_ascii(val.as_string()));
+            if (val.is_string()) val = OptValue::string(trim_ascii(val.as_string()));
         } else if (cb.process == "shlex") {
-            if (val.is_string()) val = Value::str_list(shlex_split(val.as_string(), false));
+            if (val.is_string()) val = OptValue::str_list(shlex_split(val.as_string(), false));
         } else if (cb.process == "__lambda__") {
             if (def.dest == "extractor_args") {
                 if (val.is_string()) val = process_extractor_args(val.as_string());
@@ -1374,15 +1374,15 @@ void OptionParser::cb_dict_from_options(const OptionDef& def, const std::string&
     }
     for (const auto& key : keys) {
         if (cb.append_dict) {
-            Value existing = out.count(key) ? out[key] : Value::list({});
-            Value::List lst = existing.is_list() ? existing.as_list() : Value::List{};
+            OptValue existing = out.count(key) ? out[key] : OptValue::list({});
+            OptValue::List lst = existing.is_list() ? existing.as_list() : OptValue::List{};
             lst.push_back(val);
-            out[key] = Value::list(std::move(lst));
+            out[key] = OptValue::list(std::move(lst));
         } else {
             out[key] = val;
         }
     }
-    run.values.set(def.dest, Value::dict(std::move(out)));
+    run.values.set(def.dest, OptValue::dict(std::move(out)));
 }
 
 void OptionParser::cb_create_alias(const OptionDef& def, const std::string& opt_str,
@@ -1482,8 +1482,8 @@ void OptionParser::cb_deprecated(const OptionDef& def, const std::string& opt_st
 }
 
 void OptionParser::cb_write_thumbnail(const OptionDef& def, Run& run) {
-    Value cur = run.values.get(def.dest);
-    if (!python_truthy(cur)) run.values.set(def.dest, Value::boolean(true));
+    OptValue cur = run.values.get(def.dest);
+    if (!python_truthy(cur)) run.values.set(def.dest, OptValue::boolean(true));
 }
 
 // --- help formatting ------------------------------------------------------------
@@ -1842,7 +1842,7 @@ namespace {
 
 std::string python_list_repr(const std::vector<std::string>& items) {
     std::vector<std::string> reps;
-    for (const auto& s : items) reps.push_back(Value::python_repr_str(s));
+    for (const auto& s : items) reps.push_back(OptValue::python_repr_str(s));
     return "[" + join_str(reps, ", ") + "]";
 }
 
@@ -1991,7 +1991,7 @@ bool Config::load_configs() {
     initialized_ = true;
     auto [opts, ignored] = parser_.parse_known_args(own_args_);
     parsed_args_ = own_args_;
-    Value locs = opts.get("config_locations");
+    OptValue locs = opts.get("config_locations");
     std::vector<std::string> locations;
     if (locs.is_list()) locations = locs.as_str_list();
     for (const auto& location : locations) {
@@ -2103,8 +2103,8 @@ ParseOptsResult parse_opts(const ParseOptsParams& params) {
 
     // optparse.Values({'verbose': True, 'print_help': False})
     Values opts;
-    opts.set("verbose", Value::boolean(true));
-    opts.set("print_help", Value::boolean(false));
+    opts.set("verbose", OptValue::boolean(true));
+    opts.set("print_help", OptValue::boolean(false));
     std::vector<std::string> args;
     bool loaded_all = false;
 
@@ -2142,7 +2142,7 @@ ParseOptsResult parse_opts(const ParseOptsParams& params) {
     steps.push_back([&] {
         auto [v, ignored] = root.parse_known_args();
         std::string home;
-        Value paths = v.get("paths");
+        OptValue paths = v.get("paths");
         if (paths.is_dict()) {
             auto d = paths.as_dict_plain();
             auto it = d.find("home");
@@ -2210,11 +2210,11 @@ ParseOptsResult parse_opts(const ParseOptsParams& params) {
         finally_block();
         throw;
     } catch (const HelpExit&) {
-        opts.set("verbose", Value::boolean(false));
+        opts.set("verbose", OptValue::boolean(false));
         finally_block();
         throw;
     } catch (const VersionExit&) {
-        opts.set("verbose", Value::boolean(false));
+        opts.set("verbose", OptValue::boolean(false));
         finally_block();
         throw;
     }

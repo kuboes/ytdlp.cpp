@@ -1,9 +1,11 @@
 #include "utils_misc.hpp"
 #include "traversal.hpp"
+#include "utils_errors.hpp"
 #include "utils_parse.hpp"
 #include "utils_str.hpp"
 #include <algorithm>
 #include <cctype>
+#include <cerrno>
 #include <cmath>
 #include <stdexcept>
 #include <cstdio>
@@ -13,8 +15,12 @@
 #include <sstream>
 #include <unistd.h>
 #include <fcntl.h>
+#include <sys/file.h>
 #include <sys/types.h>
 #include <sys/wait.h>
+#if defined(__linux__)
+#include <sys/prctl.h>
+#endif
 
 namespace ytdlp {
 namespace {
@@ -1191,4 +1197,245 @@ void report_retry(const std::string& e, int count, int retries, std::optional<do
         usleep((useconds_t)(*sleep_seconds * 1000000));
     }
 }
+
+// ---- match_filter_func ----
+
+MatchFilterFunc::MatchFilterFunc(std::vector<std::string> filters,
+                                 std::optional<MatchFilterFunc> breaking)
+    : filters_(std::move(filters)) {
+    // Python: filters = set(variadic(filters or [])); '-' is interactive.
+    filters_ = ordered_set(filters_);
+    auto it = std::find(filters_.begin(), filters_.end(), "-");
+    if (it != filters_.end()) {
+        interactive_ = true;
+        filters_.erase(it);
+    }
+    if (breaking) breaking_ = std::make_shared<const MatchFilterFunc>(std::move(*breaking));
+}
+
+MatchFilterResult MatchFilterFunc::operator()(const Value& info_dict, bool incomplete) const {
+    if (breaking_) {
+        MatchFilterResult bret = (**breaking_)(info_dict, incomplete);
+        if (bret.outcome != MatchFilterOutcome::Pass)
+            throw RejectedVideoReached(bret.reason);
+    }
+    bool passes = filters_.empty();
+    if (!passes) {
+        for (const auto& f : filters_) {
+            if (match_str(f, info_dict, incomplete)) {
+                passes = true;
+                break;
+            }
+        }
+    }
+    if (passes) {
+        if (interactive_ && !incomplete)
+            return {MatchFilterOutcome::Prompt, ""};
+        return {MatchFilterOutcome::Pass, ""};
+    }
+    std::string title = info_dict.get_string("title");
+    if (title.empty()) title = info_dict.get_string("id");
+    if (title.empty()) title = "entry";
+    std::string filter_str;
+    for (size_t i = 0; i < filters_.size(); ++i) {
+        if (i) filter_str += ") | (";
+        // Python: map(str.strip, filters)
+        std::string f = filters_[i];
+        size_t a = f.find_first_not_of(" \t\r\n");
+        size_t b = f.find_last_not_of(" \t\r\n");
+        filter_str += (a == std::string::npos) ? "" : f.substr(a, b - a + 1);
+    }
+    return {MatchFilterOutcome::Reject,
+            title + " does not pass filter (" + filter_str + "), skipping .."};
+}
+
+std::optional<MatchFilterFunc> match_filter_func(
+    std::vector<std::string> filters,
+    std::optional<std::vector<std::string>> breaking_filters) {
+    if (filters.empty() && (!breaking_filters || breaking_filters->empty()))
+        return std::nullopt;
+    std::optional<MatchFilterFunc> breaking;
+    if (breaking_filters && !breaking_filters->empty())
+        breaking = match_filter_func(*breaking_filters);
+    return MatchFilterFunc(std::move(filters), std::move(breaking));
+}
+
+// ---- setproctitle ----
+
+void setproctitle(const std::string& title) {
+#if defined(__linux__)
+    // PR_SET_NAME = 15. Python ignores a missing prctl the same way
+    // (AttributeError -> return); here the call is unconditional on
+    // Linux and its return value is ignored.
+    prctl(PR_SET_NAME, title.c_str(), 0, 0, 0);
+#else
+    (void)title;
+#endif
+}
+
+// ---- locked_file ----
+
+LockedFile::LockedFile(const std::string& filename, const std::string& mode, bool block)
+    : mode_(mode) {
+    static const std::set<std::string> kModes = {"r", "rb", "a", "ab", "w", "wb"};
+    if (!kModes.count(mode))
+        throw std::invalid_argument("locked_file: unsupported mode '" + mode + "'");
+    bool writable = mode.find_first_of("wax+") != std::string::npos;
+    bool readable = mode.find_first_of("r+") != std::string::npos;
+    int flags = O_CLOEXEC;
+    if (writable) flags |= O_CREAT;
+    if (mode.find('a') != std::string::npos) flags |= O_APPEND;
+    if (writable && readable) flags |= O_RDWR;
+    else if (writable) flags |= O_WRONLY;
+    else flags |= O_RDONLY;
+    fd_ = ::open(filename.c_str(), flags, 0666);
+    if (fd_ < 0)
+        throw std::system_error(errno, std::generic_category(), "locked_file: open " + filename);
+    bool exclusive = mode.find('r') == std::string::npos;
+    int op = exclusive ? LOCK_EX : LOCK_SH;
+    if (!block) op |= LOCK_NB;
+    if (::flock(fd_, op) != 0) {
+        int e = errno;
+        ::close(fd_);
+        fd_ = -1;
+        throw std::system_error(e, std::generic_category(), "locked_file: flock " + filename);
+    }
+    locked_ = true;
+    if (mode.find('w') != std::string::npos) {
+        // O_TRUNC only after locking; ESPIPE (FIFO) is expected.
+        if (::ftruncate(fd_, 0) != 0 && errno != ESPIPE) {
+            int e = errno;
+            ::close(fd_);
+            fd_ = -1;
+            throw std::system_error(e, std::generic_category(), "locked_file: truncate " + filename);
+        }
+    }
+}
+
+LockedFile LockedFile::open_without_lock(const std::string& filename, const std::string& mode) {
+    static const std::set<std::string> kModes = {"r", "rb", "a", "ab", "w", "wb"};
+    if (!kModes.count(mode))
+        throw std::invalid_argument("locked_file: unsupported mode '" + mode + "'");
+    bool writable = mode.find_first_of("wax+") != std::string::npos;
+    bool readable = mode.find_first_of("r+") != std::string::npos;
+    int flags = O_CLOEXEC;
+    if (writable) flags |= O_CREAT;
+    if (mode.find('a') != std::string::npos) flags |= O_APPEND;
+    if (mode.find('w') != std::string::npos) flags |= O_TRUNC;
+    if (writable && readable) flags |= O_RDWR;
+    else if (writable) flags |= O_WRONLY;
+    else flags |= O_RDONLY;
+    int fd = ::open(filename.c_str(), flags, 0666);
+    if (fd < 0)
+        throw std::system_error(errno, std::generic_category(), "open " + filename);
+    LockedFile lf;
+    lf.fd_ = fd;
+    lf.mode_ = mode;
+    lf.locked_ = false;
+    return lf;
+}
+
+LockedFile::~LockedFile() { close(); }
+
+LockedFile::LockedFile(LockedFile&& other) noexcept
+    : fd_(other.fd_), locked_(other.locked_), mode_(std::move(other.mode_)) {
+    other.fd_ = -1;
+    other.locked_ = false;
+}
+
+LockedFile& LockedFile::operator=(LockedFile&& other) noexcept {
+    if (this != &other) {
+        close();
+        fd_ = other.fd_;
+        locked_ = other.locked_;
+        mode_ = std::move(other.mode_);
+        other.fd_ = -1;
+        other.locked_ = false;
+    }
+    return *this;
+}
+
+void LockedFile::close() {
+    if (fd_ >= 0) {
+        ::close(fd_);
+        fd_ = -1;
+    }
+    locked_ = false;
+}
+
+std::vector<uint8_t> LockedFile::read(size_t n) {
+    std::vector<uint8_t> buf(n);
+    size_t got = 0;
+    while (got < n) {
+        ssize_t r = ::read(fd_, buf.data() + got, n - got);
+        if (r < 0) {
+            if (errno == EINTR) continue;
+            throw std::system_error(errno, std::generic_category(), "locked_file: read");
+        }
+        if (r == 0) break;
+        got += (size_t)r;
+    }
+    buf.resize(got);
+    return buf;
+}
+
+std::vector<uint8_t> LockedFile::read_all() {
+    std::vector<uint8_t> out;
+    uint8_t chunk[8192];
+    for (;;) {
+        ssize_t r = ::read(fd_, chunk, sizeof(chunk));
+        if (r < 0) {
+            if (errno == EINTR) continue;
+            throw std::system_error(errno, std::generic_category(), "locked_file: read");
+        }
+        if (r == 0) break;
+        out.insert(out.end(), chunk, chunk + r);
+    }
+    return out;
+}
+
+void LockedFile::write(const std::vector<uint8_t>& data) {
+    size_t off = 0;
+    while (off < data.size()) {
+        ssize_t w = ::write(fd_, data.data() + off, data.size() - off);
+        if (w < 0) {
+            if (errno == EINTR) continue;
+            throw std::system_error(errno, std::generic_category(), "locked_file: write");
+        }
+        off += (size_t)w;
+    }
+}
+
+void LockedFile::write(const std::string& s) {
+    write(std::vector<uint8_t>(s.begin(), s.end()));
+}
+
+// ---- sanitize_open ----
+
+OpenedFile sanitize_open(const std::string& filename, const std::string& open_mode) {
+    if (filename == "-")
+        return {std::nullopt, filename, true, false};
+    std::string name = filename;
+    for (int attempt = 0; attempt < 2; ++attempt) {
+        try {
+            try {
+                LockedFile lf(name, open_mode, false);
+                return {std::move(lf), name, false, false};
+            } catch (const std::system_error&) {
+                LockedFile plain = LockedFile::open_without_lock(name, open_mode);
+                // Plain open used (locking unavailable or lock call
+                // failed); the file is opened without a lock, like
+                // Python's LockingUnsupportedError path on win32.
+                return {std::move(plain), name, false, true};
+            }
+        } catch (const std::system_error& err) {
+            if (attempt || err.code().value() == EACCES) throw;
+            std::string old = name;
+            name = sanitize_path(name);
+            if (old == name) throw;
+        }
+    }
+    throw std::system_error(EIO, std::generic_category(), "sanitize_open: " + filename);
+}
+
 }  // namespace ytdlp

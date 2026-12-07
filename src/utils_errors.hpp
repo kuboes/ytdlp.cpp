@@ -71,6 +71,12 @@ struct ReExtractInfo : YoutubeDLError {
     ReExtractInfo(const std::string& msg = "", bool expected_ = false) : YoutubeDLError(msg), expected(expected_) {}
 };
 struct ThrottledDownload : ReExtractInfo { ThrottledDownload() : ReExtractInfo("Throttled download") {} };
+// OSError subclass (utils/_utils.py): raised by sanitize_open on
+// platforms without file locking (win32); msg is a class attribute.
+struct LockingUnsupportedError : std::runtime_error {
+    static constexpr const char* msg = "File locking is not supported";
+    LockingUnsupportedError() : std::runtime_error(msg) {}
+};
 struct UnavailableVideoError : YoutubeDLError {
     explicit UnavailableVideoError(const std::string& msg = "") : YoutubeDLError(msg) {}
 };

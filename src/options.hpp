@@ -72,35 +72,35 @@ inline const std::vector<std::string> kUpdateSources = {
     "stable", "nightly", "master"};
 
 // ---------------------------------------------------------------------------
-// Value: one option value. Mirrors the Python runtime types used by the
+// OptValue: one option value. Mirrors the Python runtime types used by the
 // options: None / bool / int / float / str / list[str] / set[str] /
-// dict[str, Value]. Dict values may themselves be str, list[str] or
+// dict[str, OptValue]. Dict values may themselves be str, list[str] or
 // dict[str, list[str]] (see --extractor-args).
 // ---------------------------------------------------------------------------
-struct Value {
-    using List = std::vector<Value>;
+struct OptValue {
+    using List = std::vector<OptValue>;
     using Set = std::set<std::string>;
-    using Dict = std::map<std::string, std::shared_ptr<Value>>;
+    using Dict = std::map<std::string, std::shared_ptr<OptValue>>;
     using Variant = std::variant<std::monostate, bool, long long, double,
                                  std::string, List, Set, Dict>;
 
     Variant data;
 
-    Value() : data(std::monostate{}) {}
-    explicit Value(Variant v) : data(std::move(v)) {}
+    OptValue() : data(std::monostate{}) {}
+    explicit OptValue(Variant v) : data(std::move(v)) {}
 
-    static Value none() { return Value(); }
-    static Value boolean(bool b) { return Value(Variant(b)); }
-    static Value integer(long long i) { return Value(Variant(i)); }
-    static Value real(double d) { return Value(Variant(d)); }
-    static Value string(std::string s) { return Value(Variant(std::move(s))); }
-    static Value list(List v) { return Value(Variant(std::move(v))); }
-    // list of plain strings (each boxed as Value::string)
-    static Value str_list(const std::vector<std::string>& v);
-    static Value set(Set v) { return Value(Variant(std::move(v))); }
-    // dict from plain map<string, Value> (each value boxed)
-    static Value dict(std::map<std::string, Value> m);
-    static Value dict_raw(Dict d) { return Value(Variant(std::move(d))); }
+    static OptValue none() { return OptValue(); }
+    static OptValue boolean(bool b) { return OptValue(Variant(b)); }
+    static OptValue integer(long long i) { return OptValue(Variant(i)); }
+    static OptValue real(double d) { return OptValue(Variant(d)); }
+    static OptValue string(std::string s) { return OptValue(Variant(std::move(s))); }
+    static OptValue list(List v) { return OptValue(Variant(std::move(v))); }
+    // list of plain strings (each boxed as OptValue::string)
+    static OptValue str_list(const std::vector<std::string>& v);
+    static OptValue set(Set v) { return OptValue(Variant(std::move(v))); }
+    // dict from plain map<string, OptValue> (each value boxed)
+    static OptValue dict(std::map<std::string, OptValue> m);
+    static OptValue dict_raw(Dict d) { return OptValue(Variant(std::move(d))); }
 
     bool is_none() const { return std::holds_alternative<std::monostate>(data); }
     bool is_bool() const { return std::holds_alternative<bool>(data); }
@@ -120,13 +120,13 @@ struct Value {
     const Dict& as_dict() const { return std::get<Dict>(data); }
     // list elements as plain strings (throws if an element is not a string)
     std::vector<std::string> as_str_list() const;
-    // dict unwrapped to plain map<string, Value>
-    std::map<std::string, Value> as_dict_plain() const;
+    // dict unwrapped to plain map<string, OptValue>
+    std::map<std::string, OptValue> as_dict_plain() const;
 
     // Deep copy (dicts are shared_ptr; defaults must not alias).
-    Value deep_copy() const;
-    bool operator==(const Value& other) const;
-    bool operator!=(const Value& other) const { return !(*this == other); }
+    OptValue deep_copy() const;
+    bool operator==(const OptValue& other) const;
+    bool operator!=(const OptValue& other) const { return !(*this == other); }
     // Python str(value): None/True/1/0.75/'[]'/'{}'/'set()' etc.
     std::string python_str() const;
     // Python repr(value) for a plain string: 'abc' (single quotes).
@@ -174,10 +174,10 @@ struct OptionDef {
                         // count/callback/version
     std::string type;   // "" = None, else "string"/"int"/"float"/"choice"
     bool has_default = false;
-    Value default_value;
+    OptValue default_value;
     bool default_dynamic = false;  // default was a Python expression
     bool has_const = false;
-    Value const_value;
+    OptValue const_value;
     std::vector<std::string> choices;
     bool has_choices = false;
     std::string metavar;
@@ -232,12 +232,12 @@ struct HelpExit : std::exception {
 // (_triggered_aliases, _deprecated_options).
 // ---------------------------------------------------------------------------
 struct Values {
-    std::map<std::string, Value> values;
+    std::map<std::string, OptValue> values;
     std::map<std::string, long long> triggered_aliases;
     std::vector<std::string> deprecated_options;
 
-    const Value& get(const std::string& dest) const;
-    void set(const std::string& dest, Value v) { values[dest] = std::move(v); }
+    const OptValue& get(const std::string& dest) const;
+    void set(const std::string& dest, OptValue v) { values[dest] = std::move(v); }
     bool has(const std::string& dest) const { return values.count(dest) != 0; }
     bool get_bool(const std::string& dest, bool dflt = false) const;
     std::string get_string(const std::string& dest,
@@ -328,7 +328,7 @@ private:
     std::vector<std::string> group_order_; // kOptionGroupOrder (+ Aliases)
     std::map<std::string, size_t> long_map_;
     std::map<std::string, size_t> short_map_;
-    std::map<std::string, Value> defaults_;
+    std::map<std::string, OptValue> defaults_;
     std::string prog_;       // "" = derive
     int term_width_ = 0;
     bool alias_group_added_ = false;
@@ -341,12 +341,12 @@ private:
     void process_long_opt(Run& run);
     void process_short_opts(Run& run);
     std::string match_long_opt(const std::string& opt) const;
-    Value check_value(const OptionDef& def, const std::string& opt_str,
+    OptValue check_value(const OptionDef& def, const std::string& opt_str,
                       const std::string& value) const;
     void take_action(const OptionDef& def, const std::string& opt_str,
-                     const std::vector<Value>& values, Run& run);
+                     const std::vector<OptValue>& values, Run& run);
     void run_callback(OptionDef def, const std::string& opt_str,
-                      const std::vector<Value>& values, Run& run);
+                      const std::vector<OptValue>& values, Run& run);
 
     // callbacks (named after the Python originals; def is passed by value:
     // --alias registration may reallocate the option vector)

@@ -2,6 +2,7 @@
 #include <algorithm>
 #include <cctype>
 #include <cmath>
+#include <cstring>
 #include <ctime>
 #include <map>
 #include <regex>
@@ -316,9 +317,54 @@ std::optional<long long> unified_timestamp(const std::string& date_str, bool day
 }
 
 std::optional<long long> timeconvert(const std::string& timestr) {
-    // Python: time.strptime(timestr, '%Y-%m-%dT%H:%M:%S.%fZ') etc via
-    // calendar.timegm; here try the ISO forms.
-    return parse_iso8601(timestr);
+    // Python: email.utils.parsedate_tz + mktime_tz, i.e. RFC 2822.
+    // Try ISO 8601 first (previous behaviour), then RFC 2822.
+    if (auto iso = parse_iso8601(timestr)) return iso;
+    // RFC 2822: [Www, ] DD Mon YYYY HH:MM[:SS] [zone]
+    std::string s = trim_str(timestr);
+    size_t comma = s.find(',');
+    if (comma != std::string::npos) s = trim_str(s.substr(comma + 1));
+    static const char* kMonths[] = {"Jan", "Feb", "Mar", "Apr", "May", "Jun",
+                                    "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"};
+    int day = 0, year = 0, hour = 0, minute = 0, second = 0;
+    char mon[4] = {0};
+    int n = 0;
+    if (std::sscanf(s.c_str(), "%d %3s %d %d:%d:%d %n", &day, mon, &year, &hour, &minute,
+                    &second, &n) < 6 &&
+        std::sscanf(s.c_str(), "%d %3s %d %d:%d %n", &day, mon, &year, &hour, &minute, &n) < 5)
+        return std::nullopt;
+    int month = 0;
+    for (int i = 0; i < 12; ++i) {
+        if (std::strncmp(mon, kMonths[i], 3) == 0) {
+            month = i + 1;
+            break;
+        }
+    }
+    if (month == 0) return std::nullopt;
+    if (year < 100) year += (year < 50 ? 2000 : 1900);  // obsolete 2-digit year
+    std::string zone = n < (int)s.size() ? trim_str(s.substr((size_t)n)) : "";
+    long long offset = 0;  // seconds east of UTC
+    if (!zone.empty() && zone != "GMT" && zone != "UT" && zone != "UTC" && zone != "Z") {
+        static const std::map<std::string, int> kNamed = {
+            {"EST", -5}, {"EDT", -4}, {"CST", -6}, {"CDT", -5},
+            {"MST", -7}, {"MDT", -6}, {"PST", -8}, {"PDT", -7},
+        };
+        auto it = kNamed.find(zone);
+        if (it != kNamed.end()) {
+            offset = (long long)it->second * 3600;
+        } else if ((zone[0] == '+' || zone[0] == '-') && zone.size() == 5) {
+            int zh = 0, zm = 0;
+            if (std::sscanf(zone.c_str() + 1, "%2d%2d", &zh, &zm) != 2) return std::nullopt;
+            offset = (long long)(zh * 60 + zm) * 60 * (zone[0] == '+' ? 1 : -1);
+        } else {
+            return std::nullopt;
+        }
+    }
+    // days_from_civil is local to this file (Howard Hinnant's algorithm).
+    long long days = days_from_civil(year, (unsigned)month, (unsigned)day);
+    long long epoch = days * 86400LL + hour * 3600LL + minute * 60LL + second - offset;
+    if (day < 1 || day > 31 || hour > 23 || minute > 59 || second > 60) return std::nullopt;
+    return epoch;
 }
 
 std::string strftime_dt(const DateTime& dt_, const std::string& fmt) {

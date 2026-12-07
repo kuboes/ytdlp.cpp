@@ -198,4 +198,86 @@ void report_retry(const std::string& e, int count, int retries, std::optional<do
                   const std::function<void(const std::string&)>& warn,
                   const std::function<void(const std::string&)>& info);
 
+// ---- match_filter_func / setproctitle / locked_file (utils/_utils.py) ----
+
+enum class MatchFilterOutcome { Pass, Reject, Prompt };
+struct MatchFilterResult {
+    MatchFilterOutcome outcome = MatchFilterOutcome::Pass;
+    std::string reason;  // set when outcome == Reject
+};
+
+// match_filter_func(filters, breaking_filters): returns nullopt when
+// neither is given (Python returns None). operator() returns Pass,
+// Reject (with the 'X does not pass filter (...), skipping ..' message)
+// or Prompt (the interactive '-' case: Python returns NO_DEFAULT).
+// A rejecting breaking filter raises RejectedVideoReached.
+class MatchFilterFunc {
+public:
+    MatchFilterFunc(std::vector<std::string> filters,
+                    std::optional<MatchFilterFunc> breaking = std::nullopt);
+    MatchFilterResult operator()(const Value& info_dict, bool incomplete = false) const;
+    bool interactive() const { return interactive_; }
+    const std::vector<std::string>& filters() const { return filters_; }
+
+private:
+    std::vector<std::string> filters_;
+    bool interactive_ = false;
+    std::optional<std::shared_ptr<const MatchFilterFunc>> breaking_;
+};
+
+std::optional<MatchFilterFunc> match_filter_func(
+    std::vector<std::string> filters,
+    std::optional<std::vector<std::string>> breaking_filters = std::nullopt);
+
+// setproctitle(title): prctl(PR_SET_NAME) on Linux; no-op elsewhere
+// (and when libc has no prctl). The kernel truncates to 15 chars.
+void setproctitle(const std::string& title);
+
+// locked_file: exclusive (write modes) / shared (read modes) flock.
+// Python locks in __enter__; here the constructor is __enter__ (RAII:
+// the destructor closes). Modes: r/rb/a/ab/w/wb, anything else throws
+// std::invalid_argument (Python: NotImplementedError(mode)).
+// 'w' truncates only after the lock is held, like Python.
+class LockedFile {
+public:
+    LockedFile(const std::string& filename, const std::string& mode, bool block = true);
+    // Plain open without locking (sanitize_open fallback path).
+    // 'w' truncates immediately, like open().
+    static LockedFile open_without_lock(const std::string& filename, const std::string& mode);
+    ~LockedFile();
+    LockedFile(const LockedFile&) = delete;
+    LockedFile& operator=(const LockedFile&) = delete;
+    LockedFile(LockedFile&& other) noexcept;
+    LockedFile& operator=(LockedFile&& other) noexcept;
+
+    bool locked() const { return locked_; }
+    bool closed() const { return fd_ < 0; }
+    int fd() const { return fd_; }
+    const std::string& mode() const { return mode_; }
+    std::vector<uint8_t> read(size_t n);
+    std::vector<uint8_t> read_all();
+    void write(const std::vector<uint8_t>& data);
+    void write(const std::string& s);
+    void close();
+
+private:
+    LockedFile() = default;  // for open_without_lock
+    int fd_ = -1;
+    bool locked_ = false;
+    std::string mode_;
+};
+
+// sanitize_open(filename, open_mode): try a non-blocking locked open,
+// fall back to a plain open; on EACCES (first attempt only) retry with
+// sanitize_path(filename). Returns the opened file, the definitive
+// name, and whether it ended up opened without a lock (fallback path).
+// filename '-' means stdout (is_stdout, no file).
+struct OpenedFile {
+    std::optional<LockedFile> file;
+    std::string filename;
+    bool is_stdout = false;
+    bool unlocked = false;
+};
+OpenedFile sanitize_open(const std::string& filename, const std::string& open_mode);
+
 }  // namespace ytdlp

@@ -21,14 +21,14 @@ static OptionParser make_parser() {
 static Values parse_ok(OptionParser& p, std::vector<std::string> args) {
     return p.parse_args(args).first;
 }
-static std::string dict_str(const Value& d, const std::string& key) {
+static std::string dict_str(const OptValue& d, const std::string& key) {
     auto m = d.as_dict_plain();
     auto it = m.find(key);
     if (it == m.end()) return "<missing>";
     if (it->second.is_string()) return it->second.as_string();
     return it->second.python_str();
 }
-static std::vector<std::string> set_vec(const Value& v) {
+static std::vector<std::string> set_vec(const OptValue& v) {
     return std::vector<std::string>(v.as_set().begin(), v.as_set().end());
 }
 static bool contains(const std::string& hay, const std::string& needle) {
@@ -386,7 +386,7 @@ static std::vector<std::string> flat_groups(
     return out;
 }
 static std::string outtmpl_default(const Values& opts) {
-    Value t = opts.get("outtmpl");
+    OptValue t = opts.get("outtmpl");
     if (!t.is_dict()) return "<not-a-dict>";
     return dict_str(t, "default");
 }

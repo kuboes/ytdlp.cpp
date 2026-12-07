@@ -1,8 +1,13 @@
 // Tests for utils_misc (yt_dlp/utils/_utils.py misc helpers), translated
 // from test/test_utils.py.
 #include <cstdlib>
+#include <filesystem>
+#include <fstream>
 #include "test_common.hpp"
+#include "utils_errors.hpp"
 #include "utils_misc.hpp"
+
+namespace fs = std::filesystem;
 
 using namespace ytdlp;
 
@@ -517,6 +522,124 @@ static void test_retry_join_format() {
     CHECK_EQ(format_field(obj({{"n", Value(5)}}), Value("n"), "%s", Value(5)), "");
 }
 
+static void test_match_filter_func() {
+    // No filters at all -> nullopt (Python returns None).
+    CHECK(!match_filter_func({}).has_value());
+    CHECK(!match_filter_func({}, std::vector<std::string>{}).has_value());
+    auto f = match_filter_func({"like_count > 100"});
+    CHECK(f.has_value());
+    Value low = obj({{"id", Value("v1")}, {"title", Value("t")}, {"like_count", Value(50)}});
+    Value high = obj({{"id", Value("v1")}, {"title", Value("t")}, {"like_count", Value(150)}});
+    Value missing = obj({{"id", Value("v1")}, {"title", Value("t")}});
+    CHECK((*f)(low).outcome == MatchFilterOutcome::Reject);
+    CHECK_EQ((*f)(low).reason, "t does not pass filter (like_count > 100), skipping ..");
+    CHECK((*f)(high).outcome == MatchFilterOutcome::Pass);
+    // Missing field does not pass a numeric comparison (Python oracle).
+    CHECK((*f)(missing).outcome == MatchFilterOutcome::Reject);
+    // Title falls back to id, then 'entry'.
+    auto fid = match_filter_func({"like_count > 100"});
+    CHECK_EQ((*fid)(obj({{"id", Value("v9")}, {"like_count", Value(1)}})).reason,
+             "v9 does not pass filter (like_count > 100), skipping ..");
+    CHECK_EQ((*fid)(obj({{"like_count", Value(1)}})).reason,
+             "entry does not pass filter (like_count > 100), skipping ..");
+    // Any of several filters passing is enough.
+    auto f2 = match_filter_func({"like_count > 100", "title = \"t\""});
+    CHECK((*f2)(low).outcome == MatchFilterOutcome::Pass);
+    // Interactive '-' -> Prompt unless incomplete.
+    auto fi = match_filter_func({"-"});
+    CHECK(fi.has_value());
+    CHECK((*fi)(low).outcome == MatchFilterOutcome::Prompt);
+    CHECK((*fi)(low, true).outcome == MatchFilterOutcome::Pass);
+    auto fi2 = match_filter_func({"-", "like_count > 100"});
+    CHECK((*fi2)(high).outcome == MatchFilterOutcome::Prompt);
+    CHECK(fi2->interactive());
+    // Breaking filter that rejects raises RejectedVideoReached.
+    auto fb = match_filter_func({"title = \"x\""}, std::vector<std::string>{"like_count < 10"});
+    Value breaking = obj({{"id", Value("v1")}, {"title", Value("y")}, {"like_count", Value(50)}});
+    bool raised = false;
+    try {
+        (*fb)(breaking);
+    } catch (const RejectedVideoReached& e) {
+        raised = std::string(e.what()).find("like_count < 10") != std::string::npos;
+    }
+    CHECK(raised);
+    // Breaking filter that passes does not raise; the main filter decides.
+    Value ok_break = obj({{"id", Value("v1")}, {"title", Value("y")}, {"like_count", Value(5)}});
+    CHECK((*fb)(ok_break).outcome == MatchFilterOutcome::Reject);
+}
+
+static void test_setproctitle_locked_file() {
+    setproctitle("ytdlp-test");  // must not throw; kernel truncates to 15
+    setproctitle("");
+    // locked_file: bad mode.
+    CHECK_THROWS(LockedFile("/tmp/ytdlp_lf_x", "x"));
+    CHECK_THROWS(LockedFile("/tmp/ytdlp_lf_x", "r+"));
+    fs::path base = fs::temp_directory_path() / "ytdlp_lf_test";
+    fs::remove_all(base);
+    fs::create_directories(base);
+    std::string path = (base / "f.txt").string();
+    {
+        LockedFile lf(path, "w");
+        CHECK(lf.locked());
+        lf.write("hello");
+        CHECK_EQ(lf.fd() >= 0, true);
+    }
+    {
+        // Second open in 'w' truncates only after locking; content gone.
+        LockedFile lf(path, "r");
+        CHECK(lf.locked());
+        auto data = lf.read_all();
+        CHECK_EQ(std::string(data.begin(), data.end()), "hello");
+    }
+    {
+        LockedFile lf(path, "w");  // truncates after locking
+        lf.write(std::vector<uint8_t>{'a', 'b'});
+    }
+    {
+        LockedFile lf(path, "r");
+        auto data = lf.read_all();
+        CHECK_EQ(std::string(data.begin(), data.end()), "ab");
+    }
+    {
+        LockedFile lf(path, "a");
+        lf.write("c");
+    }
+    {
+        LockedFile lf(path, "r");
+        auto data = lf.read_all();
+        CHECK_EQ(std::string(data.begin(), data.end()), "abc");
+        auto head = lf.read(2);  // already at EOF after read_all
+        CHECK(head.empty());
+    }
+    {
+        // Non-blocking lock contention: a second exclusive lock fails.
+        LockedFile lf1(path, "w");
+        bool threw = false;
+        try {
+            LockedFile lf2(path, "w", false);
+        } catch (const std::system_error&) {
+            threw = true;
+        }
+        CHECK(threw);
+        // A shared (read) lock also blocks while the exclusive lock holds.
+        bool threw2 = false;
+        try {
+            LockedFile lf3(path, "r", false);
+        } catch (const std::system_error&) {
+            threw2 = true;
+        }
+        CHECK(threw2);
+    }
+    {
+        // Two shared locks can coexist.
+        LockedFile lf1(path, "r");
+        LockedFile lf2(path, "r");
+        CHECK(lf1.locked());
+        CHECK(lf2.locked());
+    }
+    fs::remove_all(base);
+}
+
 int main() {
     test_sanitize_filename();
     test_sanitize_filename_restricted();
@@ -534,5 +657,7 @@ int main() {
     test_lazy_paged();
     test_try_variadic();
     test_retry_join_format();
+    test_match_filter_func();
+    test_setproctitle_locked_file();
     return test_finish("utils_misc");
 }
