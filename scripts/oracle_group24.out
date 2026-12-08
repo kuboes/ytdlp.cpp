@@ -1,0 +1,1834 @@
+[Spreaker] Extracting URL: https://www.spreaker.com/episode/grunge-music-origins-the-raw-sound-that-defined-a-generation--60269615
+=== spreaker ===
+{
+ "comment_count": 7,
+ "container": "mp3",
+ "creator": "Katie Brown 2",
+ "description": "Spreaker desc",
+ "display_id": "grunge-music-origins-the-raw-sound-that-",
+ "duration": 818.83,
+ "ext": "mp3",
+ "extractor_key": "Spreaker",
+ "format": "MPEG Layer 3",
+ "format_id": "mp3",
+ "id": "60269615",
+ "like_count": 56,
+ "series": "90s Grunge",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/sp/thumb.jpg"
+  },
+  {
+   "url": "https://cdn.example.com/sp/thumb-m.jpg"
+  },
+  {
+   "url": "https://cdn.example.com/sp/thumb-s.jpg"
+  }
+ ],
+ "timestamp": 1717495200,
+ "title": "Grunge Music Origins - The Raw Sound that Defined a Generation",
+ "uploader": "Katie Brown 2",
+ "uploader_id": "17733249",
+ "url": "https://cdn.example.com/sp/ep.mp3",
+ "view_count": 1234
+}
+[SpreakerShow] Extracting URL: https://api.spreaker.com/show/4652058
+=== spreaker_show ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "comment_count": 7,
+   "container": "mp3",
+   "creator": "Katie Brown 2",
+   "description": "Spreaker desc",
+   "display_id": "grunge-music-origins-the-raw-sound-that-",
+   "duration": 818.83,
+   "ext": "mp3",
+   "extractor_key": "Spreaker",
+   "format": "MPEG Layer 3",
+   "format_id": "mp3",
+   "id": "60269615",
+   "like_count": 56,
+   "series": "90s Grunge",
+   "thumbnails": [
+    {
+     "url": "https://cdn.example.com/sp/thumb.jpg"
+    },
+    {
+     "url": "https://cdn.example.com/sp/thumb-m.jpg"
+    },
+    {
+     "url": "https://cdn.example.com/sp/thumb-s.jpg"
+    }
+   ],
+   "timestamp": 1717495200,
+   "title": "Ep one",
+   "uploader": "Katie Brown 2",
+   "uploader_id": "17733249",
+   "url": "https://cdn.example.com/sp/ep.mp3",
+   "view_count": 1234
+  },
+  {
+   "comment_count": 7,
+   "container": "mp3",
+   "creator": "Katie Brown 2",
+   "description": "Spreaker desc",
+   "display_id": "grunge-music-origins-the-raw-sound-that-",
+   "duration": 818.83,
+   "ext": "mp3",
+   "extractor_key": "Spreaker",
+   "format": "MPEG Layer 3",
+   "format_id": "mp3",
+   "id": "60269616",
+   "like_count": 56,
+   "series": "90s Grunge",
+   "thumbnails": [
+    {
+     "url": "https://cdn.example.com/sp/thumb.jpg"
+    },
+    {
+     "url": "https://cdn.example.com/sp/thumb-m.jpg"
+    },
+    {
+     "url": "https://cdn.example.com/sp/thumb-s.jpg"
+    }
+   ],
+   "timestamp": 1717495200,
+   "title": "Ep two",
+   "uploader": "Katie Brown 2",
+   "uploader_id": "17733249",
+   "url": "https://cdn.example.com/sp/ep.mp3",
+   "view_count": 1234
+  },
+  {
+   "comment_count": 7,
+   "container": "mp3",
+   "creator": "Katie Brown 2",
+   "description": "Spreaker desc",
+   "display_id": "grunge-music-origins-the-raw-sound-that-",
+   "duration": 818.83,
+   "ext": "mp3",
+   "extractor_key": "Spreaker",
+   "format": "MPEG Layer 3",
+   "format_id": "mp3",
+   "id": "60269617",
+   "like_count": 56,
+   "series": "90s Grunge",
+   "thumbnails": [
+    {
+     "url": "https://cdn.example.com/sp/thumb.jpg"
+    },
+    {
+     "url": "https://cdn.example.com/sp/thumb-m.jpg"
+    },
+    {
+     "url": "https://cdn.example.com/sp/thumb-s.jpg"
+    }
+   ],
+   "timestamp": 1717495200,
+   "title": "Ep three",
+   "uploader": "Katie Brown 2",
+   "uploader_id": "17733249",
+   "url": "https://cdn.example.com/sp/ep.mp3",
+   "view_count": 1234
+  }
+ ],
+ "id": "4652058"
+}
+[audiomack] Extracting URL: http://www.audiomack.com/song/roosh-williams/extraordinary
+=== audiomack ===
+{
+ "id": "310086",
+ "title": "Extraordinary",
+ "uploader": "Roosh Williams",
+ "url": "https://cdn.example.com/am/song.mp3"
+}
+[audiomack:album] Extracting URL: http://www.audiomack.com/album/flytunezcom/tha-tour-part-2-mixtape
+=== audiomack_album ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "id": "900001",
+   "title": "Track One",
+   "uploader": "Fly Tunes",
+   "url": "https://cdn.example.com/am/t1.mp3"
+  },
+  {
+   "id": "900002",
+   "title": "Track Two",
+   "uploader": "Fly Tunes",
+   "url": "https://cdn.example.com/am/t2.mp3"
+  }
+ ],
+ "id": "812251",
+ "title": "Tha Tour: Part 2 (Official Mixtape)"
+}
+[Art19] Extracting URL: https://rss.art19.com/episodes/5ba1413c-48b8-472b-9cc3-cfd952340bdb.mp3
+=== art19 ===
+{
+ "description": "Art19 rss desc",
+ "duration": 527.4,
+ "episode_id": "5ba1413c-48b8-472b-9cc3-cfd952340bdb",
+ "episode_number": 582,
+ "formats": [
+  {
+   "acodec": "mp3",
+   "format_id": "direct",
+   "url": "https://rss.art19.com/episodes/5ba1413c-48b8-472b-9cc3-cfd952340bdb.mp3",
+   "vcodec": "none"
+  },
+  {
+   "acodec": "mp3",
+   "format_id": "mp3",
+   "quality": -1,
+   "url": "https://cdn.example.com/art19/ep.mp3",
+   "vcodec": "none"
+  },
+  {
+   "acodec": "ogg",
+   "format_id": "ogg",
+   "quality": -2,
+   "url": "https://cdn.example.com/art19/ep.ogg",
+   "vcodec": "none"
+  }
+ ],
+ "id": "5ba1413c-48b8-472b-9cc3-cfd952340bdb",
+ "modified_timestamp": 1705917600,
+ "release_timestamp": 1705917600,
+ "season": "Season 6",
+ "season_id": "season-uuid-1",
+ "season_number": 6,
+ "series": "The Daily Briefing",
+ "series_id": "ed52a0ab-08b1-4def-8afc-549e4d93296d",
+ "thumbnail": "https://cdn.example.com/art19/cover.jpg",
+ "timestamp": 1705917600,
+ "title": "Why Did DeSantis Drop Out? (RSS)"
+}
+[Art19Show] Extracting URL: https://www.art19.com/shows/scamfluencers
+=== art19_show ===
+{
+ "_type": "playlist",
+ "description": "Scamfluencers desc",
+ "display_id": "scamfluencers",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Art19",
+   "url": "https://rss.art19.com/episodes/8319b776-4153-4d22-8630-631f204a03dd.mp3"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Art19",
+   "url": "https://rss.art19.com/episodes/aaaaaaaa-1111-2222-3333-444444444444.mp3"
+  }
+ ],
+ "id": "d3c9b8ca-26b3-42f4-9bd8-21d1a9031e75",
+ "modified_timestamp": 1705312800,
+ "tags": [
+  "true crime",
+  "podcast"
+ ],
+ "timestamp": 1647338400,
+ "title": "Scamfluencers"
+}
+[altcensored] Extracting URL: https://www.altcensored.com/watch?v=k0srjLSkga8
+=== altcensored ===
+{
+ "_type": "url_transparent",
+ "categories": [
+  "News & Politics"
+ ],
+ "ie_key": "ArchiveOrg",
+ "url": "https://archive.org/details/youtube-k0srjLSkga8",
+ "view_count": 1234
+}
+[altcensored:channel] Extracting URL: https://www.altcensored.com/channel/UCFPTO55xxHqFqkzRZHu4kcw
+=== altcensored_channel ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "AltCensored",
+   "url": "https://www.altcensored.com/watch?v=aaaa1111bbbb"
+  },
+  {
+   "_type": "url",
+   "ie_key": "AltCensored",
+   "url": "https://www.altcensored.com/watch?v=cccc2222dddd"
+  },
+  {
+   "_type": "url",
+   "ie_key": "AltCensored",
+   "url": "https://www.altcensored.com/watch?v=eeee3333ffff"
+  }
+ ],
+ "id": "UCFPTO55xxHqFqkzRZHu4kcw",
+ "title": "Virginie Vota"
+}
+[Jamendo] Extracting URL: https://www.jamendo.com/track/196219/stories-from-emona-i
+=== jamendo ===
+{
+ "album": "Between two worlds",
+ "artist": "Maya Filipič",
+ "average_rating": 4,
+ "description": "Jamendo desc",
+ "display_id": "stories-from-emona-i",
+ "duration": 210,
+ "formats": [
+  {
+   "ext": "mp3",
+   "format_id": "mp31",
+   "quality": 0,
+   "url": "https://mp3l.jamendo.com/?trackid=196219&format=mp31&from=app-97dab294"
+  },
+  {
+   "ext": "mp3",
+   "format_id": "mp32",
+   "quality": 1,
+   "url": "https://mp3d.jamendo.com/?trackid=196219&format=mp32&from=app-97dab294"
+  },
+  {
+   "ext": "ogg",
+   "format_id": "ogg1",
+   "quality": 2,
+   "url": "https://ogg.jamendo.com/?trackid=196219&format=ogg1&from=app-97dab294"
+  },
+  {
+   "ext": "flac",
+   "format_id": "flac",
+   "quality": 3,
+   "url": "https://flac.jamendo.com/?trackid=196219&format=flac&from=app-97dab294"
+  }
+ ],
+ "id": "196219",
+ "license": "by-nc-nd",
+ "like_count": 123,
+ "tags": [
+  "piano",
+  "peaceful"
+ ],
+ "thumbnails": [
+  {
+   "ext": "jpg",
+   "height": 300,
+   "id": "size300",
+   "url": "https://cdn.example.com/jam/cover300.jpg",
+   "width": 300
+  },
+  {
+   "ext": "jpg",
+   "height": 100,
+   "id": "size100",
+   "url": "https://cdn.example.com/jam/cover100.jpg",
+   "width": 100
+  }
+ ],
+ "timestamp": 1217438117,
+ "title": "Stories from Emona I",
+ "track": "Stories from Emona I",
+ "view_count": 5000
+}
+[JamendoAlbum] Extracting URL: https://www.jamendo.com/album/121486/duck-on-cover
+=== jamendo_album ===
+{
+ "_type": "playlist",
+ "description": "Duck desc",
+ "entries": [
+  {
+   "_type": "url_transparent",
+   "album": "Duck On Cover",
+   "id": "1032333",
+   "ie_key": "Jamendo",
+   "url": "https://www.jamendo.com/track/1032333"
+  },
+  {
+   "_type": "url_transparent",
+   "album": "Duck On Cover",
+   "id": "1032330",
+   "ie_key": "Jamendo",
+   "url": "https://www.jamendo.com/track/1032330"
+  }
+ ],
+ "id": "121486",
+ "title": "Duck On Cover"
+}
+[Bandlab] Extracting URL: https://www.bandlab.com/track/04b37e88dba24967b9dac8eb8567ff39_07d7f906fc96ee11b75e000d3a428fff
+=== bandlab ===
+{
+ "comment_count": 2,
+ "description": "composed by juanjn3737",
+ "duration": 54.63,
+ "extractor": "Bandlab",
+ "extractor_key": "Bandlab",
+ "genres": [
+  "Lofi"
+ ],
+ "id": "02d7f906-fc96-ee11-b75e-000d3a428fff",
+ "like_count": 5,
+ "media_type": "revision",
+ "thumbnail": "https://cdn.example.com/bl/thumb.jpg",
+ "timestamp": 1702202400,
+ "title": "sweet black",
+ "track": "sweet black",
+ "uploader": "ender milze",
+ "uploader_id": "ender_milze",
+ "url": "https://cdn.example.com/bl/song.m4a",
+ "vcodec": "none",
+ "view_count": 100,
+ "webpage_url": "https://www.bandlab.com/track/04b37e88dba24967b9dac8eb8567ff39_07d7f906fc96ee11b75e000d3a428fff"
+}
+[Bandlab] Extracting URL: https://www.bandlab.com/post/5cdf9036-3857-ef11-991a-6045bd36e0d9
+=== bandlab_video ===
+{
+ "comment_count": 1,
+ "description": "backing vocals",
+ "duration": 44.705,
+ "extractor": "Bandlab",
+ "extractor_key": "Bandlab",
+ "id": "5cdf9036-3857-ef11-991a-6045bd36e0d9",
+ "like_count": 3,
+ "media_type": "video",
+ "thumbnail": "https://cdn.example.com/bl/vthumb.jpg",
+ "title": "backing vocals",
+ "uploader": "auraa",
+ "uploader_id": "marliashya",
+ "url": "https://cdn.example.com/bl/video.mp4",
+ "view_count": 50,
+ "webpage_url": "https://www.bandlab.com/post/5cdf9036-3857-ef11-991a-6045bd36e0d9"
+}
+[Bandlab] Extracting URL: https://www.bandlab.com/track/55767ac51789ea11a94c0003ffd1fc09_2f007b0a37b94ec7a69bc25ae15108a5
+=== bandlab_track ===
+{
+ "comment_count": 1,
+ "description": "insame caption",
+ "duration": 84.03,
+ "extractor": "Bandlab",
+ "extractor_key": "Bandlab",
+ "id": "55767ac51789ea11a94c0003ffd1fc09_2f007b0a37b94ec7a69bc25ae15108a5",
+ "like_count": 4,
+ "media_type": "track",
+ "timestamp": 1691143200,
+ "title": "insame",
+ "track": "insame",
+ "uploader": "Sorakime",
+ "uploader_id": "sorakime",
+ "url": "https://cdn.example.com/bl/track.m4a",
+ "vcodec": "none",
+ "view_count": 70,
+ "webpage_url": "https://www.bandlab.com/track/55767ac51789ea11a94c0003ffd1fc09_2f007b0a37b94ec7a69bc25ae15108a5"
+}
+[BandlabPlaylist] Extracting URL: https://www.bandlab.com/davesnothome69/albums/89b79ea6-de42-ed11-b495-00224845aac7
+=== bandlab_playlist ===
+{
+ "_type": "playlist",
+ "album": "Remnants",
+ "album_type": "LP",
+ "comment_count": 3,
+ "description": "A collection of some feel good, rock hits.",
+ "entries": [
+  {
+   "comment_count": 2,
+   "description": "composed by juanjn3737",
+   "duration": 54.63,
+   "extractor": "Bandlab",
+   "extractor_key": "Bandlab",
+   "genres": [
+    "Lofi"
+   ],
+   "id": "02d7f906-fc96-ee11-b75e-000d3a428fff",
+   "like_count": 5,
+   "media_type": "revision",
+   "thumbnail": "https://cdn.example.com/bl/thumb.jpg",
+   "timestamp": 1702202400,
+   "title": "sweet black",
+   "track": "sweet black",
+   "uploader": "ender milze",
+   "uploader_id": "ender_milze",
+   "url": "https://cdn.example.com/bl/song.m4a",
+   "vcodec": "none",
+   "view_count": 100
+  },
+  {
+   "comment_count": 1,
+   "description": "insame caption",
+   "duration": 84.03,
+   "extractor": "Bandlab",
+   "extractor_key": "Bandlab",
+   "id": "55767ac51789ea11a94c0003ffd1fc09_2f007b0a37b94ec7a69bc25ae15108a5",
+   "like_count": 4,
+   "media_type": "track",
+   "timestamp": 1691143200,
+   "title": "insame",
+   "track": "insame",
+   "uploader": "Sorakime",
+   "uploader_id": "sorakime",
+   "url": "https://cdn.example.com/bl/track.m4a",
+   "vcodec": "none",
+   "view_count": 70,
+   "webpage_url": "https://www.bandlab.com/post/55767ac51789ea11a94c0003ffd1fc09_2f007b0a37b94ec7a69bc25ae15108a5"
+  },
+  {
+   "comment_count": 1,
+   "description": "backing vocals",
+   "duration": 44.705,
+   "extractor": "Bandlab",
+   "extractor_key": "Bandlab",
+   "id": "5cdf9036-3857-ef11-991a-6045bd36e0d9",
+   "like_count": 3,
+   "media_type": "video",
+   "thumbnail": "https://cdn.example.com/bl/vthumb.jpg",
+   "title": "backing vocals",
+   "uploader": "auraa",
+   "uploader_id": "marliashya",
+   "url": "https://cdn.example.com/bl/video.mp4",
+   "view_count": 50,
+   "webpage_url": "https://www.bandlab.com/post/5cdf9036-3857-ef11-991a-6045bd36e0d9"
+  }
+ ],
+ "id": "89b79ea6-de42-ed11-b495-00224845aac7",
+ "like_count": 10,
+ "release_date": "20221003",
+ "timestamp": 1664791200,
+ "title": "Remnants",
+ "uploader": "David R Sparks",
+ "uploader_id": "davesnothome69",
+ "view_count": 200
+}
+[imdb] Extracting URL: http://www.imdb.com/video/imdb/vi2524815897
+=== imdb ===
+{
+ "alt_title": null,
+ "description": "IMDb video desc",
+ "duration": 152,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "720p",
+   "quality": 2,
+   "url": "https://cdn.example.com/imdb/720.mp4"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "480p",
+   "quality": 1,
+   "url": "https://cdn.example.com/imdb/480.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/imdb/index.m3u8",
+   "preference": 1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/imdb/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/imdb/index.m3u8",
+   "preference": 1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/imdb/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "2524815897",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/imdb/thumb.jpg",
+ "title": "No. 2"
+}
+[imdb] Extracting URL: http://www.imdb.com/video/imdb/vi9999999999
+=== imdb_fallback ===
+{
+ "alt_title": null,
+ "description": "Fallback desc",
+ "duration": 100,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "1080p",
+   "quality": 3,
+   "url": "https://cdn.example.com/imdb/1080.mp4"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "SD",
+   "quality": 0,
+   "url": "https://cdn.example.com/imdb/360.mp4"
+  }
+ ],
+ "id": "9999999999",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/imdb/thumb2.jpg",
+ "title": "Fallback title"
+}
+[imdb:list] Extracting URL: https://www.imdb.com/list/ls009921623/
+=== imdb_list ===
+{
+ "_type": "playlist",
+ "description": "A list of trailers, clips, and more.",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Imdb",
+   "url": "http://www.imdb.com/list/ls009921623/videoplayer/vi260482329"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Imdb",
+   "url": "http://www.imdb.com/list/ls009921623/videoplayer/vi260482330"
+  }
+ ],
+ "id": "009921623",
+ "title": "The Bourne Legacy"
+}
+[khanacademy] Extracting URL: https://www.khanacademy.org/computing/computer-science/cryptography/crypt/v/one-time-pad
+=== khanacademy ===
+{
+ "_type": "url_transparent",
+ "creators": [
+  "Brit Cruise"
+ ],
+ "description": "The perfect cipher",
+ "display_id": "716378217",
+ "duration": 176,
+ "id": "FlIG3TvQCBQ",
+ "ie_key": "Youtube",
+ "license": "cc-by-nc-sa",
+ "thumbnail": "https://cdn.example.com/ka/thumb.jpg",
+ "timestamp": 1334138400,
+ "title": "The one-time pad",
+ "url": "FlIG3TvQCBQ"
+}
+[khanacademy:unit] Extracting URL: https://www.khanacademy.org/computing/computer-science/cryptography
+=== khanacademy_unit ===
+{
+ "_old_archive_ids": [
+  "khanacademyunit cryptography"
+ ],
+ "_type": "playlist",
+ "description": "How have humans protected their secret messages through history?",
+ "display_id": "computing/computer-science/cryptography",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "KhanAcademy",
+   "title": "The one-time pad",
+   "url": "https://www.khanacademy.org/computing/computer-science/cryptography/crypt/v/one-time-pad"
+  },
+  {
+   "_type": "url",
+   "ie_key": "KhanAcademy",
+   "title": "Ciphers",
+   "url": "https://www.khanacademy.org/computing/computer-science/cryptography/crypt/v/ciphers"
+  }
+ ],
+ "id": "x48c910b6",
+ "title": "Cryptography"
+}
+[Genius] Extracting URL: https://genius.com/videos/Vince-staples-breaks-down-the-meaning-of-when-sparks-fly
+=== genius ===
+{
+ "_type": "url",
+ "id": "6313303597112",
+ "ie_key": "BrightcoveNew",
+ "url": "https://players.brightcove.net/4863540648001/S1ZcmcOC1x_default/index.html?videoId=6313303597112#__youtubedl_smuggle=%7B%22referrer%22%3A+%22https%3A%2F%2Fgenius.com%2Fvideos%2FVince-staples-breaks-down-the-meaning-of-when-sparks-fly%22%7D"
+}
+[GeniusLyrics] Extracting URL: https://genius.com/Lil-baby-heyy-lyrics
+[GeniusLyrics] 8454545: Skipping Spotify audio embed
+=== genius_lyrics ===
+{
+ "_type": "playlist",
+ "description": "Heyy by Lil Baby",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://www.youtube.com/watch?v=abc123"
+  },
+  {
+   "_type": "url",
+   "url": "https://soundcloud.com/lilbaby/heyy"
+  }
+ ],
+ "id": "8454545",
+ "title": "Heyy"
+}
+[brightcove:legacy] Extracting URL: http://c.brightcove.com/services/viewer/htmlFederated?playerID=1654948606001&flashID=myExperience&%40videoPlayer=2371591881001
+=== brightcove_legacy ===
+{
+ "_type": "url",
+ "id": "2371591881001",
+ "ie_key": "BrightcoveNew",
+ "url": "https://players.brightcove.net/710857129001/default_default/index.html?videoId=2371591881001#__youtubedl_smuggle=%7B%22referrer%22%3A+%22http%3A%2F%2Fc.brightcove.com%2Fservices%2Fviewer%2FhtmlFederated%3FplayerID%3D1654948606001%26flashID%3DmyExperience%26%2540videoPlayer%3D2371591881001%22%7D"
+}
+[brightcove:legacy] Extracting URL: http://c.brightcove.com/services/viewer/htmlFederated?playerID=1654948606001&publisherId=1589608506001&%40videoPlayer=2371591881001
+=== brightcove_legacy_pubid ===
+{
+ "_type": "url",
+ "id": "2371591881001",
+ "ie_key": "BrightcoveNew",
+ "url": "https://players.brightcove.net/1589608506001/default_default/index.html?videoId=2371591881001#__youtubedl_smuggle=%7B%22referrer%22%3A+%22http%3A%2F%2Fc.brightcove.com%2Fservices%2Fviewer%2FhtmlFederated%3FplayerID%3D1654948606001%26publisherId%3D1589608506001%26%2540videoPlayer%3D2371591881001%22%7D"
+}
+[brightcove:new] Extracting URL: http://players.brightcove.net/929656772001/e41d32dc-ec74-459e-a845-6c69f7b724ea_default/index.html?videoId=4463358922001
+=== brightcove_new ===
+{
+ "description": "BC desc",
+ "duration": 165.768,
+ "formats": [
+  {
+   "container": "MP4",
+   "ext": "mp4",
+   "filesize": 123456,
+   "format_id": "http-2500k-720p",
+   "height": 720,
+   "http_headers": {
+    "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+   },
+   "source_preference": 0,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/bc/720.mp4",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "container": "MP4",
+   "ext": "mp4",
+   "filesize": 65432,
+   "format_id": "http-800k-360p",
+   "height": 360,
+   "http_headers": {
+    "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+   },
+   "source_preference": 0,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/bc/360.mp4",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "http_headers": {
+    "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+   },
+   "manifest_url": "https://cdn.example.com/bc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/bc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "http_headers": {
+    "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+   },
+   "manifest_url": "https://cdn.example.com/bc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/bc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/bc/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "http_headers": {
+    "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+   },
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/bc/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/bc/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/bc/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "http_headers": {
+    "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+   },
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/bc/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/bc/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "4463358922001",
+ "is_live": false,
+ "subtitles": {
+  "deutsch": [
+   {
+    "url": "https://cdn.example.com/bc/caps-de.vtt"
+   }
+  ],
+  "en": [
+   {
+    "url": "https://cdn.example.com/bc/caps-en.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "popcorn",
+  "time"
+ ],
+ "thumbnails": [
+  {
+   "height": 90,
+   "url": "https://cdn.example.com/bc/poster_160x90.jpg",
+   "width": 160
+  },
+  {
+   "height": 180,
+   "url": "https://cdn.example.com/bc/poster_320x180.jpg",
+   "width": 320
+  },
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/bc/poster_480x720.jpg",
+   "width": 480
+  },
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/bc/poster_640x360.jpg",
+   "width": 640
+  },
+  {
+   "height": 432,
+   "url": "https://cdn.example.com/bc/poster_768x432.jpg",
+   "width": 768
+  },
+  {
+   "height": 576,
+   "url": "https://cdn.example.com/bc/poster_1024x576.jpg",
+   "width": 1024
+  },
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/bc/poster_1280x720.jpg",
+   "width": 1280
+  },
+  {
+   "height": 768,
+   "url": "https://cdn.example.com/bc/poster_1366x768.jpg",
+   "width": 1366
+  },
+  {
+   "height": 1080,
+   "url": "https://cdn.example.com/bc/poster_1920x1080.jpg",
+   "width": 1920
+  }
+ ],
+ "timestamp": 1441360800,
+ "title": "Meet the man behind Popcorn Time",
+ "uploader_id": "929656772001"
+}
+[brightcove:new] Extracting URL: https://players.brightcove.net/1752604059001/S13cJdUBz_default/index.html?playlistId=5718313430001
+=== brightcove_playlist ===
+{
+ "_type": "playlist",
+ "description": "BC playlist desc",
+ "entries": [
+  {
+   "description": "BC desc",
+   "duration": 165.768,
+   "formats": [
+    {
+     "container": "MP4",
+     "ext": "mp4",
+     "filesize": 123456,
+     "format_id": "http-2500k-720p",
+     "height": 720,
+     "http_headers": {
+      "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+     },
+     "source_preference": 0,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/bc/720.mp4",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    },
+    {
+     "container": "MP4",
+     "ext": "mp4",
+     "filesize": 65432,
+     "format_id": "http-800k-360p",
+     "height": 360,
+     "http_headers": {
+      "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+     },
+     "source_preference": 0,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/bc/360.mp4",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "http_headers": {
+      "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+     },
+     "manifest_url": "https://cdn.example.com/bc/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/bc/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "http_headers": {
+      "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+     },
+     "manifest_url": "https://cdn.example.com/bc/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/bc/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    },
+    {
+     "acodec": "none",
+     "aspect_ratio": 1.78,
+     "asr": null,
+     "container": "mp4_dash",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "filesize": null,
+     "format_id": "dash-v720",
+     "format_note": "DASH video",
+     "fps": 30,
+     "fragment_base_url": "https://cdn.example.com/bc/",
+     "fragments": [
+      {
+       "path": "init-2500000.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-1.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-2.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-3.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-4.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-5.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-6.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-7.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-8.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-9.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-10.m4s"
+      }
+     ],
+     "height": 720,
+     "http_headers": {
+      "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+     },
+     "is_dash_periods": true,
+     "language": null,
+     "manifest_stream_number": 0,
+     "manifest_url": "https://cdn.example.com/bc/index.mpd",
+     "protocol": "http_dash_segments",
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/bc/index.mpd",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    },
+    {
+     "acodec": "none",
+     "aspect_ratio": 1.78,
+     "asr": null,
+     "container": "mp4_dash",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "filesize": null,
+     "format_id": "dash-v360",
+     "format_note": "DASH video",
+     "fps": null,
+     "fragment_base_url": "https://cdn.example.com/bc/",
+     "fragments": [
+      {
+       "path": "init-800000.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-1.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-2.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-3.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-4.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-5.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-6.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-7.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-8.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-9.m4s"
+      },
+      {
+       "duration": 6.0,
+       "path": "seg-10.m4s"
+      }
+     ],
+     "height": 360,
+     "http_headers": {
+      "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+     },
+     "is_dash_periods": true,
+     "language": null,
+     "manifest_stream_number": 1,
+     "manifest_url": "https://cdn.example.com/bc/index.mpd",
+     "protocol": "http_dash_segments",
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/bc/index.mpd",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    }
+   ],
+   "id": "4463358922001",
+   "is_live": false,
+   "subtitles": {
+    "deutsch": [
+     {
+      "url": "https://cdn.example.com/bc/caps-de.vtt"
+     }
+    ],
+    "en": [
+     {
+      "url": "https://cdn.example.com/bc/caps-en.vtt"
+     }
+    ]
+   },
+   "tags": [
+    "popcorn",
+    "time"
+   ],
+   "thumbnails": [
+    {
+     "height": 90,
+     "url": "https://cdn.example.com/bc/poster_160x90.jpg",
+     "width": 160
+    },
+    {
+     "height": 180,
+     "url": "https://cdn.example.com/bc/poster_320x180.jpg",
+     "width": 320
+    },
+    {
+     "height": 720,
+     "url": "https://cdn.example.com/bc/poster_480x720.jpg",
+     "width": 480
+    },
+    {
+     "height": 360,
+     "url": "https://cdn.example.com/bc/poster_640x360.jpg",
+     "width": 640
+    },
+    {
+     "height": 432,
+     "url": "https://cdn.example.com/bc/poster_768x432.jpg",
+     "width": 768
+    },
+    {
+     "height": 576,
+     "url": "https://cdn.example.com/bc/poster_1024x576.jpg",
+     "width": 1024
+    },
+    {
+     "height": 720,
+     "url": "https://cdn.example.com/bc/poster_1280x720.jpg",
+     "width": 1280
+    },
+    {
+     "height": 768,
+     "url": "https://cdn.example.com/bc/poster_1366x768.jpg",
+     "width": 1366
+    },
+    {
+     "height": 1080,
+     "url": "https://cdn.example.com/bc/poster_1920x1080.jpg",
+     "width": 1920
+    }
+   ],
+   "timestamp": 1441360800,
+   "title": "Meet the man behind Popcorn Time",
+   "uploader_id": "929656772001"
+  },
+  {
+   "description": "BC desc 2",
+   "duration": 60.0,
+   "formats": [
+    {
+     "container": "MP4",
+     "ext": "mp4",
+     "filesize": null,
+     "format_id": "http-1000k-360p",
+     "height": 360,
+     "http_headers": {
+      "Accept": "application/json;pk=BCpkADawqM1BCpolicykey123"
+     },
+     "source_preference": 0,
+     "tbr": 1000.0,
+     "url": "https://cdn.example.com/bc/v2.mp4",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    }
+   ],
+   "id": "4463358922002",
+   "is_live": false,
+   "subtitles": {},
+   "thumbnails": [
+    {
+     "height": 90,
+     "url": "https://cdn.example.com/bc/poster2_160x90.jpg",
+     "width": 160
+    },
+    {
+     "height": 180,
+     "url": "https://cdn.example.com/bc/poster2_320x180.jpg",
+     "width": 320
+    },
+    {
+     "height": 720,
+     "url": "https://cdn.example.com/bc/poster2_480x720.jpg",
+     "width": 480
+    },
+    {
+     "height": 360,
+     "url": "https://cdn.example.com/bc/poster2_640x360.jpg",
+     "width": 640
+    },
+    {
+     "height": 432,
+     "url": "https://cdn.example.com/bc/poster2_768x432.jpg",
+     "width": 768
+    },
+    {
+     "height": 576,
+     "url": "https://cdn.example.com/bc/poster2_1024x576.jpg",
+     "width": 1024
+    },
+    {
+     "height": 720,
+     "url": "https://cdn.example.com/bc/poster2_1280x720.jpg",
+     "width": 1280
+    },
+    {
+     "height": 768,
+     "url": "https://cdn.example.com/bc/poster2_1366x768.jpg",
+     "width": 1366
+    },
+    {
+     "height": 1080,
+     "url": "https://cdn.example.com/bc/poster2_1920x1080.jpg",
+     "width": 1920
+    }
+   ],
+   "timestamp": 1441447200,
+   "title": "Second video",
+   "uploader_id": "929656772001"
+  }
+ ],
+ "id": "5718313430001",
+ "title": "No Audio Playlist"
+}
+[ThePlatform] Extracting URL: http://link.theplatform.com/s/dJ5BDC/e9I_cZgTgIPd
+=== theplatform ===
+{
+ "age_limit": 14,
+ "categories": [
+  "Tech"
+ ],
+ "creators": [
+  "TP Author"
+ ],
+ "description": "The Z30 is the biggest device yet.",
+ "duration": 247.0,
+ "episode": "Blackberry's big, bold Z30",
+ "episode_number": 5,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "http-2500",
+   "height": 720,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tp/video.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tp/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tp/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "http-800",
+   "height": 360,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tp/video360.mp4",
+   "width": 640
+  }
+ ],
+ "id": "e9I_cZgTgIPd",
+ "season_number": 2,
+ "series": "Tech Show",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/tp/caps.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "blackberry",
+  "z30"
+ ],
+ "thumbnail": "https://cdn.example.com/tp/thumb.jpg",
+ "timestamp": 1383239700.0,
+ "title": "Blackberry's big, bold Z30",
+ "uploader": "CBSI-NEW"
+}
+[ThePlatform] Extracting URL: http://player.theplatform.com/p/NnzsPC/onsite_universal/select/media/guid/2410887629/2928790?fwsitesection=nbc_the_blacklist_video_library&autoPlay=true&carouselID=137781
+=== theplatform_guid ===
+{
+ "age_limit": 14,
+ "categories": [
+  "Tech"
+ ],
+ "creators": [
+  "TP Author"
+ ],
+ "description": "The Z30 is the biggest device yet.",
+ "duration": 247.0,
+ "episode": "Blackberry's big, bold Z30",
+ "episode_number": 5,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "http-2500",
+   "height": 720,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tp/video.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tp/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tp/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "http-800",
+   "height": 360,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tp/video360.mp4",
+   "width": 640
+  }
+ ],
+ "id": "2928790",
+ "season_number": 2,
+ "series": "Tech Show",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/tp/caps.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "blackberry",
+  "z30"
+ ],
+ "thumbnail": "https://cdn.example.com/tp/thumb.jpg",
+ "timestamp": 1383239700.0,
+ "title": "Blackberry's big, bold Z30",
+ "uploader": "CBSI-NEW"
+}
+[ThePlatformFeed] Extracting URL: http://feed.theplatform.com/f/7wvmTC/msnbc_video-p-test?form=json&pretty=true&range=-40&byGuid=n_hardball_5biden_140207
+=== theplatform_feed ===
+{
+ "age_limit": 14,
+ "categories": [
+  "MSNBC/Issues/Democrats",
+  "MSNBC/Issues/Elections/Election 2016"
+ ],
+ "creators": [
+  "TP Author"
+ ],
+ "description": "The Z30 is the biggest device yet.",
+ "duration": 467.0,
+ "episode": "Blackberry's big, bold Z30",
+ "episode_number": 5,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "http-2500",
+   "height": 720,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tp/video.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/tp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tp/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/tp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/tp/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "http-800",
+   "height": 360,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/tp/video360.mp4",
+   "width": 640
+  }
+ ],
+ "id": "n_hardball_5biden_140207",
+ "season_number": 2,
+ "series": "Tech Show",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/tp/caps.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "blackberry",
+  "z30"
+ ],
+ "thumbnail": "https://cdn.example.com/tp/thumb.jpg",
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/tp/feed-thumb.jpg",
+   "width": 640
+  }
+ ],
+ "timestamp": 1391824260,
+ "title": "Blackberry's big, bold Z30",
+ "uploader": "CBSI-NEW"
+}
+[SpankBang] Extracting URL: https://spankbang.com/56b3d/video/the+slut+maker+hmv
+=== spankbang ===
+{
+ "age_limit": 18,
+ "description": "Girls getting converted into cock slaves.",
+ "duration": 694,
+ "formats": [
+  {
+   "format_id": "480p",
+   "height": 480,
+   "url": "https://cdn.example.com/sb/480.mp4"
+  },
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/sb/720.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/sb/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/sb/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/sb/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/sb/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "56b3d",
+ "thumbnail": "https://cdn.example.com/sb/thumb.jpg",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/sb/ld-thumb.jpg"
+  }
+ ],
+ "timestamp": 1617098400,
+ "title": "The Slut Maker HMV",
+ "uploader": "Mindself",
+ "uploader_id": "mindself",
+ "view_count": 1234
+}
+[SpankBang] Extracting URL: https://spankbang.com/9ab12/video/key+video
+=== spankbang_key ===
+{
+ "description": "Key desc.",
+ "duration": 300,
+ "formats": [
+  {
+   "format_id": "480p",
+   "height": 480,
+   "url": "https://cdn.example.com/sb/k480.mp4"
+  },
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/sb/k720.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/sb/k.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/sb/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/sb/k.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/sb/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "9ab12",
+ "thumbnail": "https://cdn.example.com/sb/thumb2.jpg",
+ "thumbnails": [],
+ "timestamp": 1641031200,
+ "title": "Key video",
+ "view_count": 99
+}
+[SpankBangPlaylist] Extracting URL: https://spankbang.com/ug0k/playlist/big+ass+titties
+=== spankbang_playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "abc123",
+   "ie_key": "SpankBang",
+   "url": "https://spankbang.com/ug0k-abc123/playlist/big+ass+titties"
+  },
+  {
+   "_type": "url",
+   "id": "def456",
+   "ie_key": "SpankBang",
+   "url": "https://spankbang.com/ug0k-def456/playlist/big+ass+titties"
+  }
+ ],
+ "id": "ug0k",
+ "title": "Big Ass Titties"
+}
+[Txxx] Extracting URL: https://txxx.com/videos/16574965/digital-desire-malena-morgan/
+=== txxx ===
+{
+ "age_limit": 18,
+ "dislike_count": 10,
+ "display_id": "digital-desire-malena-morgan",
+ "duration": 694,
+ "formats": [
+  {
+   "format_id": "720p",
+   "quality": 0,
+   "url": "https://cdn.example.com/tx/720.mp4"
+  },
+  {
+   "format_id": "360p",
+   "quality": 1,
+   "url": "https://cdn.example.com/tx/360.mp4"
+  }
+ ],
+ "id": "16574965",
+ "like_count": 500,
+ "thumbnail": "https://tn.txxx.tube/contents/videos_sources/16574000/16574965/screenshots/1.jpg",
+ "title": "Digital Desire - Malena Morgan",
+ "uploader": "Lois Argentum",
+ "view_count": 100000
+}
+[PornTop] Extracting URL: https://porntop.com/video/101569/triple-threat-with-lia-lor-malena-morgan-and-dani-daniels/
+=== porntop ===
+{
+ "age_limit": 18,
+ "description": "PT desc",
+ "display_id": "triple-threat-with-lia-lor-malena-morgan-and-dani-daniels",
+ "duration": 480,
+ "formats": [
+  {
+   "format_id": "720p",
+   "quality": 0,
+   "url": "https://cdn.example.com/tx/720.mp4"
+  },
+  {
+   "format_id": "360p",
+   "quality": 1,
+   "url": "https://cdn.example.com/tx/360.mp4"
+  }
+ ],
+ "id": "101569",
+ "thumbnails": [
+  {
+   "url": "https://tn.porntop.com/media/tn/sources/101569_1.jpg"
+  }
+ ],
+ "timestamp": 1609495200,
+ "title": "Triple Threat With Lia Lor, Malena Morgan And Dani Daniels"
+}
