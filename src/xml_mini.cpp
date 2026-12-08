@@ -199,7 +199,9 @@ struct Parser {
             if (starts_with("<![CDATA[")) {
                 size_t e = s.find("]]>", pos + 9);
                 if (e == std::string::npos) { ns_stack.pop_back(); return false; }
-                out.text += s.substr(pos + 9, e - (pos + 9));
+                std::string cdata = s.substr(pos + 9, e - (pos + 9));
+                out.text += cdata;
+                if (out.children.empty()) out.text_before += cdata;
                 pos = e + 3;
                 continue;
             }
@@ -217,7 +219,9 @@ struct Parser {
             }
             size_t lt = s.find('<', pos);
             if (lt == std::string::npos) lt = s.size();
-            out.text += xml_unescape(s.substr(pos, lt - pos));
+            std::string chunk = xml_unescape(s.substr(pos, lt - pos));
+            out.text += chunk;
+            if (out.children.empty()) out.text_before += chunk;
             pos = lt;
         }
     }

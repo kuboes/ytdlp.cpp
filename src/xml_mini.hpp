@@ -36,6 +36,10 @@ struct XmlNode {
     // Direct text content (concatenated, entity-unescaped). Whitespace
     // is kept verbatim; callers strip when Python does (.strip()).
     std::string text;
+    // Text before the first child element (Python ElementTree's
+    // `.text`). Equals `text` for leaf elements; differs when an element
+    // has both children and interleaved text (e.g. HBO's <sources>).
+    std::string text_before;
 
     // Attribute lookup; nullopt when absent.
     std::optional<std::string> attr(const std::string& name) const;

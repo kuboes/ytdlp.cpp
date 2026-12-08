@@ -1,0 +1,1420 @@
+[Tele5] Extracting URL: https://tele5.de/mediathek/star-trek-enterprise/vox-sola
+=== tele5 ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "creator": "Tele5",
+   "description": "Tele5 desc A",
+   "display_id": "4140114",
+   "duration": 2542.76,
+   "episode_number": 22,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/tele5/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/tele5/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/tele5/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/tele5/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    },
+    {
+     "format_id": "mp4",
+     "url": "https://cdn.example.com/tele5/video.mp4"
+    }
+   ],
+   "http_headers": {
+    "referer": ""
+   },
+   "id": "4140114",
+   "season_number": 1,
+   "series": "Star Trek - Enterprise",
+   "subtitles": {},
+   "tags": [],
+   "thumbnails": [
+    {
+     "height": 720,
+     "url": "https://eu1-prod-images.disco-api.com/tele5/thumb.jpg",
+     "width": 1280
+    }
+   ],
+   "timestamp": 1770458400,
+   "title": "Vox Sola"
+  },
+  {
+   "creator": "Tele5",
+   "description": "Tele5 desc B",
+   "display_id": "4140115",
+   "duration": 2400.0,
+   "episode_number": 23,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/tele5/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/tele5/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/tele5/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/tele5/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    },
+    {
+     "format_id": "mp4",
+     "url": "https://cdn.example.com/tele5/video.mp4"
+    }
+   ],
+   "http_headers": {
+    "referer": ""
+   },
+   "id": "4140115",
+   "season_number": 1,
+   "series": "Star Trek - Enterprise",
+   "subtitles": {},
+   "tags": [],
+   "thumbnails": [
+    {
+     "height": 720,
+     "url": "https://eu1-prod-images.disco-api.com/tele5/thumb.jpg",
+     "width": 1280
+    }
+   ],
+   "timestamp": 1770462000,
+   "title": "Vox Sola 2"
+  }
+ ],
+ "id": "mediathek-star-trek-enterprise-vox-sola"
+}
+[Tele5] Extracting URL: https://tele5.de/mediathek/30-miles-from-nowhere-im-wald-hoert-dich-niemand-schreien
+=== tele5_single ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "creator": "Tele5",
+   "description": "Tele5 desc C",
+   "display_id": "4102641",
+   "duration": 4849.96,
+   "episode_number": null,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/tele5/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/tele5/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/tele5/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/tele5/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    },
+    {
+     "format_id": "mp4",
+     "url": "https://cdn.example.com/tele5/video.mp4"
+    }
+   ],
+   "http_headers": {
+    "referer": ""
+   },
+   "id": "4102641",
+   "season_number": null,
+   "series": "30 Miles from Nowhere - Im Wald hört dich niemand schreien",
+   "subtitles": {},
+   "tags": [],
+   "thumbnails": [
+    {
+     "height": 720,
+     "url": "https://eu1-prod-images.disco-api.com/tele5/thumb.jpg",
+     "width": 1280
+    }
+   ],
+   "timestamp": 1770372000,
+   "title": "30 Miles from Nowhere - Im Wald hört dich niemand schreien"
+  }
+ ],
+ "id": "mediathek-30-miles-from-nowhere-im-wald-hoert-dich-niemand-schreien"
+}
+[phoenix.de] Extracting URL: https://www.phoenix.de/sendungen/dokumentationen/spitzbergen-a-893349.html
+=== phoenix ===
+{
+ "__x_forwarded_for_ip": "53.235.207.67",
+ "description": "Film von Tilmann Bünz",
+ "duration": 728.0,
+ "episode": "Spitzbergen",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "filesize": 123456,
+   "format_id": "http-http",
+   "format_note": "main",
+   "height": 720,
+   "language": "deu",
+   "language_preference": 10,
+   "preference": -1,
+   "tbr": null,
+   "url": "https://cdn.example.com/phx/video720.mp4",
+   "vcodec": "avc1.640028",
+   "width": null
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "filesize": 65432,
+   "format_id": "http-http",
+   "format_note": "main",
+   "height": 720,
+   "language": "deu",
+   "language_preference": 10,
+   "preference": -1,
+   "tbr": null,
+   "url": "https://cdn.example.com/phx/video360.mp4",
+   "vcodec": "avc1.640028",
+   "width": null
+  }
+ ],
+ "id": "221215_phx_spitzbergen",
+ "series": "Dokumentationen",
+ "subtitles": {
+  "deu": [
+   {
+    "url": "https://cdn.example.com/phx/subs.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "height": 432,
+   "id": "768x432",
+   "preference": 0,
+   "url": "https://www.phoenix.de/sixcms/media.php/21/Bergspitzen1.png",
+   "width": 768
+  },
+  {
+   "id": "original",
+   "preference": 1,
+   "url": "https://www.phoenix.de/sixcms/media.php/21/Bergspitzen1-orig.png"
+  }
+ ],
+ "timestamp": 1555581600,
+ "title": "Spitzbergen",
+ "uploader": "Phoenix"
+}
+[phoenix.de] Extracting URL: https://www.phoenix.de/sendungen/dokumentationen/yt-a-893350.html
+=== phoenix_youtube ===
+{
+ "__x_forwarded_for_ip": "53.38.191.229",
+ "_type": "url",
+ "id": "dQw4w9WgXcQ",
+ "ie_key": "Youtube",
+ "title": "YT title",
+ "url": "dQw4w9WgXcQ"
+}
+[TheWeatherChannel] Extracting URL: https://weather.com/storms/hurricane/video/invest-95l-in-atlantic-has-a-medium-chance-of-development
+=== twc ===
+{
+ "description": "TWC desc",
+ "display_id": "invest-95l-in-atlantic-has-a-medium-chance-of-development",
+ "duration": 34,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/twc/smil-index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/twc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/twc/smil-index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/twc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "http-2500",
+   "height": 720,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/twc/smil-video.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/twc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/twc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/twc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/twc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "mp4",
+   "url": "https://cdn.example.com/twc/video.mp4"
+  }
+ ],
+ "id": "81acef2d-ee8c-4545-ba83-bff3cc80db97",
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/twc/cc.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "id": "thumb",
+   "url": "https://cdn.example.com/twc/thumb.jpg"
+  }
+ ],
+ "timestamp": 1689933600,
+ "title": "Invest 95L In Atlantic Has A Medium Chance Of Development",
+ "uploader": "TWC - Digital",
+ "uploader_id": "b5a999e0-9e04-11e1-9ee2-001d092f5a10"
+}
+[ciscowebex] Extracting URL: https://demosubdomain.webex.com/recordingservice/sites/demositeurl/recording/88e7a42f7b19f5b423c54754aecc2ce9/playback
+=== webex ===
+{
+ "description": "Webex desc",
+ "duration": 3600,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "ext": "mp4",
+   "format_id": "video",
+   "url": "https://cdn.example.com/webex/video.mp4",
+   "vcodec": "avc1.640028"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "ext": "mp4",
+   "format_id": "video",
+   "url": "https://cdn.example.com/webex/dl.mp4",
+   "vcodec": "avc1.640028"
+  },
+  {
+   "acodec": "mp3",
+   "ext": "mp3",
+   "format_id": "audio",
+   "url": "https://cdn.example.com/webex/audio.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "88e7a42f7b19f5b423c54754aecc2ce9",
+ "timestamp": 1673776800,
+ "title": "Webex recording title",
+ "uploader": "Owner Name",
+ "uploader_id": "owneruser",
+ "webpage_url": "https://demosubdomain.webex.com/recordingservice/sites/demositeurl/recording/playback/88e7a42f7b19f5b423c54754aecc2ce9"
+}
+[ciscowebex] Extracting URL: https://demosubdomain.webex.com/demositeurl/ldr.php?RCID=e58e803bc0f766bb5f6376d2e86adb5b
+=== webex_rcid ===
+{
+ "description": "Webex desc",
+ "duration": 3600,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "ext": "mp4",
+   "format_id": "video",
+   "url": "https://cdn.example.com/webex/video.mp4",
+   "vcodec": "avc1.640028"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "ext": "mp4",
+   "format_id": "video",
+   "url": "https://cdn.example.com/webex/dl.mp4",
+   "vcodec": "avc1.640028"
+  },
+  {
+   "acodec": "mp3",
+   "ext": "mp3",
+   "format_id": "audio",
+   "url": "https://cdn.example.com/webex/audio.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "88e7a42f7b19f5b423c54754aecc2ce9",
+ "timestamp": 1673776800,
+ "title": "Webex recording title",
+ "uploader": "Owner Name",
+ "uploader_id": "owneruser",
+ "webpage_url": "https://demosubdomain.webex.com/recordingservice/sites/demositeurl/recording/playback/88e7a42f7b19f5b423c54754aecc2ce9"
+}
+[RadioRadicale] Extracting URL: https://www.radioradicale.it/scheda/471591
+=== radioradicale ===
+{
+ "description": "RadioRadicale desc",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/rr/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/rr/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/rr/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/rr/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "471591",
+ "location": "Napoli",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://www.radioradicale.it/photo400/0/0/9/0/1/00901768.jpg"
+  }
+ ],
+ "timestamp": 1460023200,
+ "title": "LD title"
+}
+[RadioRadicale] Extracting URL: https://www.radioradicale.it/scheda/742783/parlamento-riunito-in-seduta-comune-11a-della-xix-legislatura
+=== radioradicale_multi ===
+{
+ "_type": "multi_video",
+ "description": "RR multi desc",
+ "entries": [
+  {
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/rr/p1.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/rr/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/rr/p1.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/rr/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "742783-0",
+   "subtitles": {},
+   "title": "Part 1"
+  },
+  {
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/rr/p2.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/rr/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/rr/p2.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/rr/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "742783-1",
+   "subtitles": {},
+   "title": "Part 2"
+  }
+ ],
+ "id": "742783",
+ "location": "CAMERA",
+ "thumbnails": [],
+ "timestamp": 1730282400,
+ "title": "LD title 2"
+}
+[Flickr] Extracting URL: http://www.flickr.com/photos/forestwander-nature-pictures/5645318632/in/photostream/
+=== flickr ===
+{
+ "comment_count": 12,
+ "description": "Waterfalls desc",
+ "duration": 19,
+ "formats": [
+  {
+   "format_id": "720p",
+   "quality": 7,
+   "url": "https://cdn.example.com/flickr/720.mp4"
+  },
+  {
+   "format_id": "360p",
+   "quality": 5,
+   "url": "https://cdn.example.com/flickr/360.mp4"
+  },
+  {
+   "format_id": "orig",
+   "quality": 9,
+   "url": "https://cdn.example.com/flickr/orig.mp4"
+  }
+ ],
+ "id": "5645318632",
+ "license": "Attribution-ShareAlike",
+ "tags": [
+  "waterfall",
+  "virginia"
+ ],
+ "timestamp": 1303528740,
+ "title": "Dark Hollow Waterfalls",
+ "uploader": "Forest Wander",
+ "uploader_id": "10922353@N03",
+ "uploader_url": "https://www.flickr.com/photos/forestwander-nature-pictures/",
+ "view_count": 12345
+}
+[NBC] Extracting URL: http://www.nbc.com/the-tonight-show/video/jimmy-fallon-surprises-fans-at-ben-jerrys/2848237
+=== nbc ===
+{
+ "_old_archive_ids": [
+  "theplatform 4185302"
+ ],
+ "age_limit": 14,
+ "categories": [
+  "Series/The Tonight Show Starring Jimmy Fallon"
+ ],
+ "creators": [
+  "NBC Author"
+ ],
+ "description": "TP desc",
+ "duration": 236.504,
+ "episode": "Jimmy Fallon Surprises Fans at Ben & Jerry's",
+ "episode_number": 86,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nbc/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nbc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nbc/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nbc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "4185302",
+ "season_number": 2,
+ "series": "Tonight",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/nbc/caps.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "tonight",
+  "fallon"
+ ],
+ "thumbnail": "https://cdn.example.com/nbc/thumb.jpg",
+ "timestamp": 1424246400.0,
+ "title": "Jimmy Fallon Surprises Fans at Ben & Jerry's",
+ "uploader": "NBCU-COM"
+}
+[USANetwork] Extracting URL: https://www.usanetwork.com/peacock-trailers/video/intelligence-trailer/4185302
+=== usanetwork ===
+{
+ "_old_archive_ids": [
+  "theplatform 4185302"
+ ],
+ "age_limit": 14,
+ "categories": [
+  "Series/The Tonight Show Starring Jimmy Fallon"
+ ],
+ "creators": [
+  "NBC Author"
+ ],
+ "description": "TP desc",
+ "duration": 236.504,
+ "episode": "Jimmy Fallon Surprises Fans at Ben & Jerry's",
+ "episode_number": 86,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nbc/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nbc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nbc/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nbc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "4185302",
+ "season_number": 2,
+ "series": "Tonight",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/nbc/caps.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "tonight",
+  "fallon"
+ ],
+ "thumbnail": "https://cdn.example.com/nbc/thumb.jpg",
+ "timestamp": 1424246400.0,
+ "title": "Jimmy Fallon Surprises Fans at Ben & Jerry's",
+ "uploader": "NBCU-COM"
+}
+[hbo] Extracting URL: https://www.hbo.com/video/game-of-thrones/seasons/season-8/videos/trailer
+=== hbo ===
+{
+ "duration": 120,
+ "episode": "Trailer",
+ "formats": [
+  {
+   "format_id": "http-sources",
+   "height": null,
+   "url": "\n",
+   "width": null
+  }
+ ],
+ "id": "22113301",
+ "series": "Game of Thrones",
+ "subtitles": null,
+ "thumbnails": [
+  {
+   "id": 640,
+   "url": "https://cdn.example.com/hbo/got640.jpg",
+   "width": 640
+  }
+ ],
+ "title": "Game of Thrones - Trailer"
+}
+[Cinemax] Extracting URL: https://www.cinemax.com/warrior/video/s1-ep-1-recap-20126903
+=== cinemax ===
+{
+ "duration": 2700,
+ "episode": "S1 Ep 1: Recap",
+ "formats": [
+  {
+   "format_id": "http-sources",
+   "height": null,
+   "url": "\n",
+   "width": null
+  }
+ ],
+ "id": "20126903",
+ "series": "Warrior",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "ttml",
+    "url": "https://cdn.example.com/hbo/caps.ttml"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "id": 640,
+   "url": "https://cdn.example.com/hbo/thumb640.jpg",
+   "width": 640
+  }
+ ],
+ "title": "Warrior - S1 Ep 1: Recap"
+}
+[Floatplane] Extracting URL: https://www.floatplane.com/post/2Yf3UedF7C
+=== floatplane ===
+{
+ "automatic_captions": {},
+ "availability": "subscriber_only",
+ "channel": "Linus Tech Tips",
+ "channel_id": "63fe42c309e691e4e36de93d",
+ "channel_url": "https://www.floatplane.com/channel/linustechtips/home/linustechtips",
+ "comment_count": 42,
+ "description": "FP desc",
+ "dislike_count": 5,
+ "display_id": "2Yf3UedF7C",
+ "duration": 36035,
+ "formats": [
+  {
+   "abr": 128,
+   "acodec": "mp4a",
+   "audio_channels": 2,
+   "ext": "mp4",
+   "format_id": "720p",
+   "format_note": "720p",
+   "fps": 30.0,
+   "height": 720,
+   "hls_aes": null,
+   "hls_media_playlist_data": null,
+   "url": "https://cdn.example.com/fp/chunk.m3u8",
+   "vbr": 2500,
+   "vcodec": "avc1",
+   "width": 1280
+  },
+  {
+   "abr": 96,
+   "acodec": "mp4a",
+   "audio_channels": 2,
+   "ext": "m3u8",
+   "format_id": "360p",
+   "format_note": "360p",
+   "fps": 30.0,
+   "height": 360,
+   "hls_aes": null,
+   "hls_media_playlist_data": null,
+   "url": "https://cdn.example.com/fp/chunk-360.m3u8",
+   "vbr": 800,
+   "vcodec": "avc1",
+   "width": 640
+  }
+ ],
+ "http_headers": {
+  "Origin": "https://www.floatplane.com",
+  "Referer": "https://www.floatplane.com/"
+ },
+ "id": "yuleLogLTT",
+ "like_count": 100,
+ "release_timestamp": 1575626400,
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/fp/subs.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://pbs.floatplane.com/video_thumbnails/yuleLogLTT/thumb.jpg",
+ "title": "8K Yule Log Fireplace with Crackling Fire Sounds - 10 Hours",
+ "uploader": "LinusTechTips",
+ "uploader_id": "59f94c0bdd241b70349eb72b",
+ "uploader_url": "https://www.floatplane.com/channel/linustechtips/home"
+}
+[FloatplaneChannel] Extracting URL: https://www.floatplane.com/channel/linustechtips/home/linustechtips
+=== floatplane_channel ===
+{
+ "_type": "playlist",
+ "description": "Channel about",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "2Yf3UedF7C",
+   "ie_key": "Floatplane",
+   "release_timestamp": 1575626400,
+   "title": "Post one",
+   "url": "https://www.floatplane.com/post/2Yf3UedF7C"
+  },
+  {
+   "_type": "url",
+   "id": "3tK2tInhoN",
+   "ie_key": "Floatplane",
+   "release_timestamp": 1575712800,
+   "title": "Post two",
+   "url": "https://www.floatplane.com/post/3tK2tInhoN"
+  }
+ ],
+ "id": "linustechtips/linustechtips",
+ "title": "Linus Tech Tips"
+}
+[SaucePlus] Extracting URL: https://www.sauceplus.com/post/YbBwIa2A5g
+=== sauceplus ===
+{
+ "automatic_captions": {},
+ "availability": "subscriber_only",
+ "channel": "Scare The Coyote",
+ "channel_id": "683e0a326968866ceba49a45",
+ "channel_url": "https://www.sauceplus.com/channel/ScareTheCoyote/home/ScareTheCoyote",
+ "comment_count": 42,
+ "description": "",
+ "dislike_count": 5,
+ "display_id": "YbBwIa2A5g",
+ "duration": 36035,
+ "formats": [
+  {
+   "abr": 128,
+   "acodec": "mp4a",
+   "audio_channels": 2,
+   "ext": "mp4",
+   "format_id": "720p",
+   "format_note": "720p",
+   "fps": 30.0,
+   "height": 720,
+   "hls_aes": null,
+   "hls_media_playlist_data": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=800000,RESOLUTION=640x360,CODECS=\"avc1.4d401e,mp4a.40.2\"\nlow.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1280x720,CODECS=\"avc1.64001f,mp4a.40.2\"\nhigh.m3u8\n",
+   "url": "https://cdn.example.com/fp/chunk.m3u8",
+   "vbr": 2500,
+   "vcodec": "avc1",
+   "width": 1280
+  },
+  {
+   "abr": 96,
+   "acodec": "mp4a",
+   "audio_channels": 2,
+   "ext": "m3u8",
+   "format_id": "360p",
+   "format_note": "360p",
+   "fps": 30.0,
+   "height": 360,
+   "hls_aes": null,
+   "hls_media_playlist_data": "#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-STREAM-INF:BANDWIDTH=800000,RESOLUTION=640x360,CODECS=\"avc1.4d401e,mp4a.40.2\"\nlow.m3u8\n#EXT-X-STREAM-INF:BANDWIDTH=2500000,RESOLUTION=1280x720,CODECS=\"avc1.64001f,mp4a.40.2\"\nhigh.m3u8\n",
+   "url": "https://cdn.example.com/fp/chunk-360.m3u8",
+   "vbr": 800,
+   "vcodec": "avc1",
+   "width": 640
+  }
+ ],
+ "http_headers": {
+  "Origin": "https://www.sauceplus.com",
+  "Referer": "https://www.sauceplus.com/"
+ },
+ "id": "eit4Ugu5TL",
+ "like_count": 100,
+ "release_timestamp": 1575626400,
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/fp/subs.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://pbs.floatplane.com/video_thumbnails/yuleLogLTT/thumb.jpg",
+ "title": "8K Yule Log Fireplace with Crackling Fire Sounds - 10 Hours",
+ "uploader": "Scare The Coyote",
+ "uploader_id": "683e0a3269688656a5a49a44",
+ "uploader_url": "https://www.sauceplus.com/channel/ScareTheCoyote/home"
+}
+[SaucePlusChannel] Extracting URL: https://www.sauceplus.com/channel/ScareTheCoyote/home
+=== sauceplus_channel ===
+{
+ "_type": "playlist",
+ "description": "LTT about",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "2Yf3UedF7C",
+   "ie_key": "SaucePlus",
+   "release_timestamp": 1575626400,
+   "title": "Post one",
+   "url": "https://www.sauceplus.com/post/2Yf3UedF7C"
+  },
+  {
+   "_type": "url",
+   "id": "3tK2tInhoN",
+   "ie_key": "SaucePlus",
+   "release_timestamp": 1575712800,
+   "title": "Post two",
+   "url": "https://www.sauceplus.com/post/3tK2tInhoN"
+  }
+ ],
+ "id": "ScareTheCoyote",
+ "title": "LinusTechTips"
+}
+[RENTV] Extracting URL: http://ren.tv/video/epizod/118577
+=== rentv ===
+{
+ "description": "RENTV desc",
+ "duration": 1200,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/rentv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/rentv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/rentv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/rentv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "url": "https://cdn.example.com/rentv/video.mp4"
+  }
+ ],
+ "id": "118577",
+ "thumbnail": "https://cdn.example.com/rentv/thumb.jpg",
+ "timestamp": 1472230800,
+ "title": "RENTV title"
+}
+[RENTVArticle] Extracting URL: http://ren.tv/novosti/2016-10-26/video-mikroavtobus-popavshiy-v-dtp-s-gruzovikami-v-podmoskove-prevratilsya-v
+=== rentv_article ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "118577",
+   "ie_key": "RENTV",
+   "url": "rentv:118577"
+  },
+  {
+   "_type": "url",
+   "id": "118578",
+   "ie_key": "RENTV",
+   "url": "rentv:118578"
+  }
+ ],
+ "id": "video-mikroavtobus-popavshiy-v-dtp-s-gruzovikami-v-podmoskove-prevratilsya-v"
+}
+[Screencast] Extracting URL: http://www.screencast.com/t/3ZEjQXlT
+=== screencast ===
+{
+ "description": "Screencast desc",
+ "id": "3ZEjQXlT",
+ "thumbnail": "https://cdn.example.com/sc/thumb.jpg",
+ "title": "Color Measurement with Ocean Optics Spectrometers",
+ "url": "https://cdn.example.com/sc/video.m4v"
+}
+[HearThisAt] Extracting URL: https://hearthis.at/moofi/dr-kreep
+=== hearthisat ===
+{
+ "description": "HearThis desc",
+ "display_id": "moofi - dr-kreep",
+ "duration": 70,
+ "formats": [
+  {
+   "acodec": "mp3",
+   "ext": "mp3",
+   "format_id": "mp3",
+   "url": "https://cdn.example.com/ht/stream.mp3",
+   "vcodec": "none"
+  },
+  {
+   "acodec": "wav",
+   "ext": "wav",
+   "format_id": "wav",
+   "quality": 2,
+   "url": "https://cdn.example.com/ht/dl.wav",
+   "vcodec": "none"
+  }
+ ],
+ "genre": "Experimental",
+ "id": 150939,
+ "thumbnail": "https://cdn.example.com/ht/thumb.jpg",
+ "timestamp": 1421564134,
+ "title": "Moofi - Dr. Kreep",
+ "view_count": 1234
+}
+[InfoQ] Extracting URL: http://www.infoq.com/presentations/A-Few-of-My-Favorite-Python-Things
+=== infoq ===
+{
+ "description": "Mike Pirnat presents some tips.",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "rtmp_video",
+   "play_path": "mp4:http://example.com/video.mp4",
+   "url": "rtmpe://videof.infoq.com/cfx/st/"
+  },
+  {
+   "format_id": "http_video",
+   "http_headers": {
+    "Referer": "https://www.infoq.com/"
+   },
+   "url": "https://cdn.example.com/infoq/video.mp4?Policy=policy-abc&Signature=sig-xyz&Key-Pair-Id=key-123"
+  },
+  {
+   "format_id": "http_audio",
+   "url": "http://ress.infoq.com/downloads/mp3downloads/talk.mp3?Policy=policy-abc&Signature=sig-xyz&Key-Pair-Id=key-123",
+   "vcodec": "none"
+  }
+ ],
+ "id": "A-Few-of-My-Favorite-Python-Things",
+ "title": "A Few of My Favorite [Python] Things"
+}
+[Nintendo] Extracting URL: https://www.nintendo.com/nintendo-direct/09-04-2019/
+=== nintendo ===
+{
+ "age_limit": 17,
+ "description": "Nintendo desc",
+ "display_id": "09-04-2019",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://assets.nintendo.com/video/upload/sp_full_hd/v1/2oPmiviVePUA1IqAZzjuVh.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://assets.nintendo.com/video/upload/sp_full_hd/v1/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://assets.nintendo.com/video/upload/sp_full_hd/v1/2oPmiviVePUA1IqAZzjuVh.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://assets.nintendo.com/video/upload/sp_full_hd/v1/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "direct-1",
+ "tags": [
+  "Mild Fantasy Violence",
+  "In-Game Purchases"
+ ],
+ "thumbnail": "https://assets.nintendo.com/thumb/direct.jpg",
+ "timestamp": 1567609200,
+ "title": "Nintendo Direct 9.4.2019"
+}
+[Nintendo] Extracting URL: https://www.nintendo.com/en-ca/nintendo-direct/08-31-2023/
+=== nintendo_youtube ===
+{
+ "_type": "url_transparent",
+ "age_limit": 6,
+ "description": "YT desc",
+ "display_id": "08-31-2023",
+ "id": "direct-2",
+ "thumbnail": "https://assets.nintendo.com/thumb/yt.jpg",
+ "timestamp": 1693476000,
+ "title": "YT Direct",
+ "url": "dQw4w9WgXcQ"
+}
+[Podchaser] Extracting URL: https://www.podchaser.com/podcasts/cum-town-36924/episodes/ep-285-freeze-me-off-104365585
+=== podchaser ===
+{
+ "average_rating": 4.0,
+ "categories": [
+  "Comedy",
+  "News"
+ ],
+ "description": "cam ahn",
+ "duration": 3708,
+ "id": "104365585",
+ "series": "The Adam Friedland Show Podcast",
+ "series_id": "36924",
+ "tags": [
+  "comedy",
+  "dark humor"
+ ],
+ "thumbnail": "https://cdn.example.com/pc/thumb.jpg",
+ "timestamp": 1636538400,
+ "title": "Ep. 285 – freeze me off",
+ "url": "https://cdn.example.com/pc/ep.mp3",
+ "vcodec": "none",
+ "webpage_url": "https://www.podchaser.com/podcasts/the-adam-friedland-show-podcas-36924/ep-285-freeze-me-off-104365585"
+}
+[Podchaser] Extracting URL: https://www.podchaser.com/podcasts/the-bone-zone-28853
+=== podchaser_list ===
+{
+ "_type": "playlist",
+ "description": "Podchaser desc",
+ "entries": [
+  {
+   "average_rating": 4.0,
+   "categories": [
+    "Comedy",
+    "News"
+   ],
+   "description": "cam ahn",
+   "duration": 3708,
+   "id": "104365585",
+   "series": "The Adam Friedland Show Podcast",
+   "series_id": "28853",
+   "tags": [
+    "comedy",
+    "dark humor"
+   ],
+   "thumbnail": "https://cdn.example.com/pc/thumb.jpg",
+   "timestamp": 1636538400,
+   "title": "Ep. 285 – freeze me off",
+   "url": "https://cdn.example.com/pc/ep.mp3",
+   "vcodec": "none",
+   "webpage_url": "https://www.podchaser.com/podcasts/the-adam-friedland-show-podcas-28853/ep-285-freeze-me-off-104365585"
+  },
+  {
+   "average_rating": 4.0,
+   "categories": [
+    "Comedy",
+    "News"
+   ],
+   "description": "cam ahn",
+   "duration": 3708,
+   "id": "104365586",
+   "series": "The Adam Friedland Show Podcast",
+   "series_id": "28853",
+   "tags": [
+    "comedy",
+    "dark humor"
+   ],
+   "thumbnail": "https://cdn.example.com/pc/thumb.jpg",
+   "timestamp": 1636538400,
+   "title": "Ep. 286",
+   "url": "https://cdn.example.com/pc/ep.mp3",
+   "vcodec": "none",
+   "webpage_url": "https://www.podchaser.com/podcasts/the-adam-friedland-show-podcas-28853/ep-285-freeze-me-off-104365586"
+  }
+ ],
+ "id": "28853",
+ "title": "The Adam Friedland Show Podcast"
+}
+[Npr] Extracting URL: https://www.npr.org/sections/allsongs/2015/10/21/449974205/new-music-from-beach-house-chairlift-cmj-discoveries-and-more
+=== npr ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "duration": 402,
+   "formats": [
+    {
+     "format_id": "mp3",
+     "quality": 4,
+     "url": "https://cdn.example.com/npr/audio.mp3"
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/npr/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/npr/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/npr/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/npr/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "446929930",
+   "thumbnail": "https://cdn.example.com/npr/thumb.jpg",
+   "title": "Your Mercy is Boundless (Bazum en Qo gtutyunqd)"
+  }
+ ],
+ "id": "449974205",
+ "title": "New Music From Beach House"
+}
+[Sapo] Extracting URL: http://videos.sapo.pt/UBz95kOtiWYUMTA5Ghfi
+=== sapo ===
+{
+ "age_limit": 0,
+ "categories": [
+  "benfica",
+  "cabral",
+  "desporto"
+ ],
+ "comment_count": 5,
+ "description": "Sapo desc",
+ "duration": 264,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "sd",
+   "height": 360,
+   "url": "https://cdn.example.com/sapo/video/mov/1",
+   "width": 640
+  }
+ ],
+ "id": "UBz95kOtiWYUMTA5Ghfi",
+ "thumbnail": "https://cdn.example.com/sapo/thumb.jpg",
+ "title": "Benfica - Marcas na Hitória",
+ "upload_date": "20080229",
+ "uploader": "tiago_1988",
+ "view_count": 1000
+}
