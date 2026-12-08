@@ -1,0 +1,5 @@
+WARNING: [dw] unable to extract OpenGraph description; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+WARNING: [drtv] unable to extract data; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+[debug] Using fake IP 87.57.210.31 (DK) as X-Forwarded-For
+[debug] Using fake IP 87.62.32.1 (DK) as X-Forwarded-For
+[debug] Using fake IP 87.55.20.22 (DK) as X-Forwarded-For

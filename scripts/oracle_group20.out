@@ -1,0 +1,1139 @@
+[DacastVOD] Extracting URL: https://iframe.dacast.com/vod/acae82153ef4d7a7344ae4eaa86af534/1c6143e3-5a06-371d-8695-19b96ea49090
+=== dacast_vod ===
+{
+ "duration": 1234.5,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dacast/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dacast/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dacast/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dacast/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "hls_aes": null,
+ "id": "1c6143e3-5a06-371d-8695-19b96ea49090",
+ "thumbnail": "https://universe-files.dacast.com/thumb123",
+ "title": "Adnexal mass characterisation",
+ "uploader_id": "acae82153ef4d7a7344ae4eaa86af534"
+}
+[DacastVOD] Extracting URL: https://iframe.dacast.com/vod/f9823fc6-faba-b98f-0d00-4a7b50a58c5b/348c5c84-b6af-4859-bb9d-1d01009c795b
+=== dacast_vod_aes ===
+{
+ "duration": 1234.5,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dacast/uspaes/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dacast/uspaes/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dacast/uspaes/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dacast/uspaes/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "hls_aes": {
+  "uri": "https://keys.dacast.com/uspaes/348c5c84-b6af-4859-bb9d-1d01009c795b.key?s=39be0775ff06963da7121342140f3f936a2678d9&ts=1796689256"
+ },
+ "id": "348c5c84-b6af-4859-bb9d-1d01009c795b",
+ "thumbnail": "https://universe-files.dacast.com/thumb123",
+ "title": "Adnexal mass characterisation",
+ "uploader_id": "f9823fc6-faba-b98f-0d00-4a7b50a58c5b"
+}
+[DacastPlaylist] Extracting URL: https://iframe.dacast.com/playlist/943bb1ab3c03695ba85330d92d6d226e/b632eb053cac17a9c9a02bcfc827f2d8
+=== dacast_playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "943bb1ab3c03695ba85330d92d6d226e-vod-1c6143e3-5a06-371d-8695-19b96ea49090",
+   "ie_key": "DacastVOD",
+   "title": "Sermon One",
+   "url": "https://iframe.dacast.com/vod/943bb1ab3c03695ba85330d92d6d226e/1c6143e3-5a06-371d-8695-19b96ea49090"
+  },
+  {
+   "_type": "url",
+   "id": "943bb1ab3c03695ba85330d92d6d226e-vod-348c5c84-b6af-4859-bb9d-1d01009c795b",
+   "ie_key": "DacastVOD",
+   "title": "Sermon Two",
+   "url": "https://iframe.dacast.com/vod/943bb1ab3c03695ba85330d92d6d226e/348c5c84-b6af-4859-bb9d-1d01009c795b"
+  }
+ ],
+ "id": "b632eb053cac17a9c9a02bcfc827f2d8",
+ "title": "Archive Sermons"
+}
+[DailyWire] Extracting URL: https://www.dailywire.com/episode/1-fauci
+=== dailywire_episode ===
+{
+ "creator": "Caroline Roberts",
+ "description": "DW desc",
+ "display_id": "1-fauci",
+ "duration": 1500.5,
+ "formats": [],
+ "id": "ckzsl50xnqpy30850in3v4bu7",
+ "is_live": false,
+ "series": "China: The Enemy Within",
+ "series_id": "ckzplm0a097fn0826r2vc3j7h",
+ "subtitles": {},
+ "thumbnail": null,
+ "title": "1. Fauci"
+}
+[DailyWirePodcast] Extracting URL: https://www.dailywire.com/podcasts/morning-wire/get-ready-for-recession-6-15-22
+=== dailywire_podcast ===
+{
+ "description": "Podcast desc",
+ "display_id": "get-ready-for-recession-6-15-22",
+ "duration": 900.117667,
+ "id": "cl4f01d0w8pbe0a98ydd0cfn1",
+ "thumbnail": "https://daily-wire-production.imgix.net/pod.jpg",
+ "title": "Get Ready for Recession | 6.15.22",
+ "url": "https://stream.media.dailywire.com/AbCdEfGh12345678/audio.m4a"
+}
+[DctpTv] Extracting URL: http://www.dctp.tv/filme/videoinstallation-fuer-eine-kaufhausfassade/
+=== dctptv ===
+{
+ "alt_title": "Kurzfilm subtitle",
+ "description": "Kurzfilm",
+ "display_id": "videoinstallation-fuer-eine-kaufhausfassade",
+ "duration": 71.24,
+ "formats": [
+  {
+   "format_id": "hls-0500_4x3",
+   "protocol": "m3u8_native",
+   "url": "https://cdn-segments.dctp.tv/95eaa4f33dad413aa17b4ee613cccc6c_dctp_0500_4x3.m4v/playlist.m3u8"
+  },
+  {
+   "format_id": "s3-0500_4x3",
+   "url": "https://completed-media.s3.amazonaws.com/95eaa4f33dad413aa17b4ee613cccc6c_dctp_0500_4x3.m4v"
+  },
+  {
+   "format_id": "http-0500_4x3",
+   "url": "https://cdn-media.dctp.tv/95eaa4f33dad413aa17b4ee613cccc6c_dctp_0500_4x3.m4v"
+  }
+ ],
+ "id": "95eaa4f33dad413aa17b4ee613cccc6c",
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/dctp/thumb.jpg",
+   "width": 640
+  }
+ ],
+ "timestamp": 1302170400,
+ "title": "Videoinstallation fuer eine Kaufhausfassade"
+}
+[dvtv] Extracting URL: http://video.aktualne.cz/dvtv/vondra-o-ceskem-stoleti-pri-pohledu-na-havla-mi-bylo-trapne/r~e5efe9ca855511e4833a0025900fea04/
+=== dvtv ===
+{
+ "description": "DVTV desc",
+ "duration": 1484,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dvtv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dvtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dvtv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dvtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "http-mp4-720p",
+   "height": 720,
+   "url": "https://cdn.example.com/dvtv/video.mp4"
+  }
+ ],
+ "id": "dc0768de855511e49e4b0025900fea04",
+ "thumbnail": "https://cdn.example.com/dvtv/thumb.jpg",
+ "timestamp": 1418810400,
+ "title": "Vondra o Ceskem stoleti"
+}
+[dvtv] Extracting URL: http://video.aktualne.cz/dvtv/dvtv-16-12-2014-utok-talibanu-boj-o-kliniku-uprchlici/r~973eb3bc854e11e498be002590604f2e/
+=== dvtv_playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "description": "DVTV desc",
+   "duration": 1484,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/dvtv/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/dvtv/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/dvtv/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/dvtv/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    },
+    {
+     "format_id": "http-mp4-720p",
+     "height": 720,
+     "url": "https://cdn.example.com/dvtv/video.mp4"
+    }
+   ],
+   "id": "dc0768de855511e49e4b0025900fea04",
+   "thumbnail": "https://cdn.example.com/dvtv/thumb.jpg",
+   "timestamp": 1418724000,
+   "title": "Vondra o Ceskem stoleti"
+  },
+  {
+   "description": "DVTV desc",
+   "duration": 1484,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/dvtv/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/dvtv/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/dvtv/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/dvtv/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    },
+    {
+     "format_id": "http-mp4-720p",
+     "height": 720,
+     "url": "https://cdn.example.com/dvtv/video.mp4"
+    }
+   ],
+   "id": "b0b40906854d11e4bdad0025900fea04",
+   "thumbnail": "https://cdn.example.com/dvtv/thumb.jpg",
+   "timestamp": 1418724000,
+   "title": "Second video"
+  }
+ ],
+ "id": "973eb3bc854e11e498be002590604f2e",
+ "title": "DVTV playlist"
+}
+[dw] Extracting URL: http://www.dw.com/en/intelligent-light/av-19112290
+=== dw ===
+{
+ "description": "DW desc",
+ "duration": 300,
+ "formats": [
+  {
+   "url": "https://cdn.example.com/dw/video.mp4"
+  }
+ ],
+ "id": "19112290",
+ "thumbnail": "https://cdn.example.com/dw/thumb.jpg",
+ "title": "Intelligent light",
+ "upload_date": "2016-06-05"
+}
+[dw] Extracting URL: http://www.dw.com/en/worldlink-my-business/av-19111941
+=== dw_smil ===
+{
+ "description": null,
+ "duration": null,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "http-1",
+   "height": null,
+   "tbr": 1.5,
+   "url": "http://cdn.example.com/dw/video.mp4",
+   "width": null
+  }
+ ],
+ "id": "19111941",
+ "thumbnail": null,
+ "title": "SMIL video",
+ "upload_date": "2016-03-11"
+}
+[dw:article] Extracting URL: http://www.dw.com/en/no-hope-limited-options-for-refugees-in-idomeni/a-19111009
+=== dw_article ===
+{
+ "_type": "url",
+ "id": "19105868",
+ "ie_key": "DW",
+ "url": "http://www.dw.com/en/worldlink/av-19105868"
+}
+[damtomo:video] Extracting URL: https://www.clubdam.com/app/damtomo/karaokeMovie/StreamingDkm.do?karaokeMovieId=2414316
+=== damtomo_video ===
+{
+ "artist": "TM NETWORK(TMN)",
+ "description": "Damtomo description here",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/damtomo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/damtomo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/damtomo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/damtomo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "2414316",
+ "like_count": 45,
+ "title": "Get Wild",
+ "track": "Get Wild",
+ "upload_date": "20201226",
+ "uploader": "�ｼｫ繝峨Ο繝ｳ縺輔ｓ",
+ "uploader_id": "ODk5NTQwMzQ",
+ "view_count": 123
+}
+[damtomo:record] Extracting URL: https://www.clubdam.com/app/damtomo/karaokePost/StreamingKrk.do?karaokeContributeId=27376862
+=== damtomo_record ===
+{
+ "artist": "ORANGE RANGE",
+ "description": "Damtomo description here",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/damtomo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/damtomo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/damtomo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/damtomo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "27376862",
+ "like_count": 1,
+ "title": "繧､繧ｫSUMMER [濶ｯ髻ｳ]",
+ "track": "繧､繧ｫSUMMER [濶ｯ髻ｳ]",
+ "upload_date": "20210721",
+ "uploader": "�ｼｮ�ｼ｡�ｼｮ�ｼ｡縺輔ｓ",
+ "uploader_id": "ODk5NTQwMzQ",
+ "view_count": 4
+}
+[Digiview] Extracting URL: https://ladigitale.dev/digiview/#/v/67a8e50aee2ec
+=== digiview ===
+{
+ "_type": "url_transparent",
+ "description": "Digiview desc",
+ "id": "67a8e50aee2ec",
+ "ie_key": "Youtube",
+ "section_end": 10,
+ "section_start": 5,
+ "thumbnail": "https://i.ytimg.com/vi/aqz-KE-bpKQ/hqdefault.jpg",
+ "title": "Big Buck Bunny",
+ "url": "https://www.youtube.com/watch?v=aqz-KE-bpKQ",
+ "view_count": 123456
+}
+[daum.net] Extracting URL: http://tvpot.daum.net/v/vab4dyeDBysyBssyukBUjBz
+=== daum ===
+{
+ "_type": "url",
+ "id": "vab4dyeDBysyBssyukBUjBz@my",
+ "ie_key": "Kakao",
+ "url": "http://tv.kakao.com/embed/player/cliplink/vab4dyeDBysyBssyukBUjBz@my"
+}
+[daum.net:clip] Extracting URL: http://tvpot.daum.net/clip/ClipView.do?clipid=52554690
+=== daum_clip ===
+{
+ "_type": "url",
+ "id": "52554690",
+ "ie_key": "Kakao",
+ "url": "http://tv.kakao.com/embed/player/cliplink/52554690"
+}
+[daum.net:playlist] Extracting URL: http://tvpot.daum.net/mypot/View.do?playlistid=6213966&clipid=73806844
+[daum.net:playlist] Downloading playlist 6213966 - add --no-playlist to download just the video 73806844
+=== daum_playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "http://tvpot.daum.net/v/clipvid1"
+  },
+  {
+   "_type": "url",
+   "url": "http://tvpot.daum.net/v/clipvid2"
+  }
+ ],
+ "id": "6213966",
+ "title": "Woorissica Official"
+}
+[daum.net:user] Extracting URL: http://tvpot.daum.net/mypot/View.do?ownerid=o2scDLIVbHc0
+=== daum_user ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "http://tvpot.daum.net/v/clipvid3"
+  }
+ ],
+ "id": "o2scDLIVbHc0",
+ "title": "My Little Television"
+}
+[daum.net:user] Extracting URL: http://tvpot.daum.net/mypot/View.do?ownerid=o2scDLIVbHc0&playlistid=6196631
+=== daum_user_playlist ===
+{
+ "_type": "url",
+ "ie_key": "DaumPlaylist",
+ "url": "http://tvpot.daum.net/mypot/View.do?playlistid=6196631"
+}
+[DrTuber] Extracting URL: http://www.drtuber.com/video/1740434/hot-perky-blonde-naked-golf
+=== drtuber ===
+{
+ "age_limit": 18,
+ "categories": [
+  "Babe",
+  "Blonde"
+ ],
+ "comment_count": 78,
+ "dislike_count": 56,
+ "display_id": "hot-perky-blonde-naked-golf",
+ "duration": 600,
+ "formats": [
+  {
+   "format_id": "hq",
+   "quality": 2,
+   "url": "https://cdn.example.com/drtuber/hq.mp4"
+  },
+  {
+   "format_id": "lq",
+   "quality": 1,
+   "url": "https://cdn.example.com/drtuber/lq.mp4"
+  }
+ ],
+ "id": "1740434",
+ "like_count": 1234,
+ "thumbnail": "https://cdn.example.com/drtuber/thumb.jpg",
+ "title": "hot perky blonde naked golf"
+}
+[Dropbox] Extracting URL: https://www.dropbox.com/s/nelirfsxnmcfbfh/youtube-dl%20test%20video%20%27%C3%A4%22BaW_jenozKc.mp4?dl=0
+=== dropbox ===
+{
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dropbox/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dropbox/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dropbox/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dropbox/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "original",
+   "format_note": "Original",
+   "quality": 1,
+   "url": "https://www.dropbox.com/s/nelirfsxnmcfbfh/youtube-dl%20test%20video%20%27%C3%A4%22BaW_jenozKc.mp4?dl=1"
+  }
+ ],
+ "id": "nelirfsxnmcfbfh",
+ "subtitles": {},
+ "thumbnail": "https://www.dropbox.com/temp_thumb_from_token/abc123?x=1",
+ "title": "youtube-dl test video 'ä\"BaW_jenozKc"
+}
+[Dumpert] Extracting URL: https://www.dumpert.nl/item/6646981_951bc60f
+=== dumpert ===
+{
+ "description": "Niet schrikken hoor",
+ "duration": 9,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "720p-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dumpert/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": 3,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dumpert/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "720p-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dumpert/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": 3,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dumpert/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "mobile",
+   "quality": 1,
+   "url": "https://cdn.example.com/dumpert/mobile.mp4"
+  }
+ ],
+ "id": "6646981/951bc60f",
+ "like_count": 42,
+ "thumbnails": [
+  {
+   "id": "thumb",
+   "url": "https://cdn.example.com/dumpert/thumb.jpg"
+  },
+  {
+   "id": "thumb-medium",
+   "url": "https://cdn.example.com/dumpert/thumb-m.jpg"
+  },
+  {
+   "id": "still",
+   "url": "https://cdn.example.com/dumpert/still.jpg"
+  }
+ ],
+ "title": "Ik heb nieuws voor je",
+ "view_count": 1000
+}
+[drtv] Extracting URL: https://www.dr.dk/drtv/se/frank-and-kastaniegaarden_71769
+=== drtv ===
+{
+ "alt_title": "Frank & Kastaniegaarden",
+ "description": "DRTV desc",
+ "duration": 2577,
+ "episode": "Frank & Kastaniegaarden",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "HLS-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/drtv/index.m3u8",
+   "preference": 1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/drtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "HLS-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/drtv/index.m3u8",
+   "preference": 1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/drtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "00951930010",
+ "release_year": 2019,
+ "season": "Frank & Kastaniegaarden",
+ "season_id": "9008",
+ "season_number": 2019,
+ "series": "Frank & Kastaniegaarden",
+ "subtitles": {
+  "da": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/drtv/da.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/drtv/thumb.jpg",
+ "timestamp": 1546509600,
+ "title": "Frank & Kastaniegaarden"
+}
+[drtv] Extracting URL: https://www.dr.dk/drtv/se/nodata_71769
+=== drtv_backup ===
+{
+ "alt_title": "Frank & Kastaniegaarden",
+ "description": "DRTV desc",
+ "duration": 2577,
+ "episode": "Frank & Kastaniegaarden",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "HLS-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/drtv/index.m3u8",
+   "preference": 1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/drtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "HLS-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/drtv/index.m3u8",
+   "preference": 1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/drtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "00951930010",
+ "release_year": 2019,
+ "season": "Frank & Kastaniegaarden",
+ "season_id": "9008",
+ "season_number": 2019,
+ "series": "Frank & Kastaniegaarden",
+ "subtitles": {
+  "da": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/drtv/da.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/drtv/thumb.jpg",
+ "timestamp": 1546509600,
+ "title": "Frank & Kastaniegaarden"
+}
+[drtv:live] Extracting URL: https://www.dr.dk/tv/live/dr1
+=== drtv_live ===
+{
+ "__x_forwarded_for_ip": "87.57.210.31",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "HLS",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/drtv/live/dr1.m3u8?b="
+  }
+ ],
+ "id": "dr1",
+ "is_live": true,
+ "thumbnail": "https://cdn.example.com/drtv/dr1.jpg",
+ "title": "DR1"
+}
+[drtv:season] Extracting URL: https://www.dr.dk/drtv/saeson/frank-and-kastaniegaarden_9008
+=== drtv_season ===
+{
+ "__x_forwarded_for_ip": "87.62.32.1",
+ "_type": "playlist",
+ "alt_title": "Season 2008",
+ "display_id": "frank-and-kastaniegaarden",
+ "entries": [
+  {
+   "_type": "url",
+   "alt_title": "Ep 1",
+   "description": "Ep desc",
+   "episode": "Episode 1",
+   "episode_number": 1,
+   "ie_key": "DRTV",
+   "season_number": 2008,
+   "series": "Frank & Kastaniegaarden",
+   "title": "Episode 1",
+   "url": "https://www.dr.dk/drtv/se/ep1_1"
+  },
+  {
+   "_type": "url",
+   "alt_title": "Ep 2",
+   "description": "Ep 2 desc",
+   "episode": "Episode 2",
+   "episode_number": 2,
+   "ie_key": "DRTV",
+   "season_number": 2008,
+   "series": "Frank & Kastaniegaarden",
+   "title": "Episode 2",
+   "url": "https://www.dr.dk/drtv/se/ep2_2"
+  }
+ ],
+ "id": "9008",
+ "season_number": 2008,
+ "series": "Frank & Kastaniegaarden",
+ "title": "Frank & Kastaniegaarden"
+}
+[drtv:series] Extracting URL: https://www.dr.dk/drtv/serie/frank-and-kastaniegaarden_6954
+=== drtv_series ===
+{
+ "__x_forwarded_for_ip": "87.55.20.22",
+ "_type": "playlist",
+ "alt_title": "",
+ "display_id": "frank-and-kastaniegaarden",
+ "entries": [
+  {
+   "_type": "url",
+   "alt_title": "Season 2008",
+   "ie_key": "DRTVSeason",
+   "season_number": null,
+   "series": "Frank & Kastaniegaarden",
+   "title": "Season 2008",
+   "url": "https://www.dr.dk/drtv/saeson/frank-and-kastaniegaarden_9008"
+  },
+  {
+   "_type": "url",
+   "alt_title": "Season 2009",
+   "ie_key": "DRTVSeason",
+   "season_number": null,
+   "series": "Frank & Kastaniegaarden",
+   "title": "Season 2009",
+   "url": "https://www.dr.dk/drtv/saeson/frank-and-kastaniegaarden_8761"
+  }
+ ],
+ "id": "6954",
+ "series": "Frank & Kastaniegaarden",
+ "title": "Frank & Kastaniegaarden"
+}
+[dlf] Extracting URL: https://www.deutschlandfunk.de/russische-athleten-kehren-zurueck-auf-die-sportbuehne-ein-gefaehrlicher-tueroeffner-dlf-d9cc1856-100.html
+=== dlf ===
+{
+ "channel": "deutschlandfunk",
+ "duration": 291,
+ "extractor": "dlf",
+ "extractor_key": "DLF",
+ "formats": [
+  {
+   "ext": "mp3",
+   "url": "https://cdn.example.com/dlf/audio.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "d9cc1856",
+ "series": "Kommentare und Themen der Woche",
+ "thumbnail": "https://assets.deutschlandfunk.de/thumb.jpg",
+ "title": "Russische Athleten kehren zurueck",
+ "uploader": "Deutschlandfunk",
+ "webpage_url": "https://www.deutschlandfunk.de/russische-athleten-100.html"
+}
+[dlf] Extracting URL: https://www.deutschlandfunk.de/tanz-der-saiteninstrumente-das-wild-strings-trio-aus-slowenien-dlf-03a3eb19-100.html
+=== dlf_hls ===
+{
+ "channel": "deutschlandfunk",
+ "duration": 3298,
+ "extractor": "dlf",
+ "extractor_key": "DLF",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dlf/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dlf/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dlf/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dlf/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "03a3eb19",
+ "series": "On Stage",
+ "thumbnail": "https://assets.deutschlandfunk.de/thumb2.jpg",
+ "title": "Tanz der Saiteninstrumente",
+ "uploader": "Deutschlandfunk",
+ "webpage_url": "https://www.deutschlandfunk.de/tanz-100.html"
+}
+[dlf:corpus] Extracting URL: https://www.deutschlandfunk.de/kommentare-und-themen-der-woche-100.html
+=== dlf_corpus ===
+{
+ "_type": "playlist",
+ "description": "Corpus desc",
+ "entries": "<map object at 0x713323e76530>",
+ "id": "kommentare-und-themen-der-woche-100",
+ "title": "Meinung - Kommentare und Themen der Woche"
+}
+[Disney] Extracting URL: http://video.disney.com/watch/moana-trailer-545ed1857afee5a0ec239977
+=== disney_embed ===
+{
+ "description": "A fun adventure for the entire Family!",
+ "duration": 120,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "mp4-2500",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/disney/video.mp4",
+   "vcodec": null,
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "applehttp-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/disney/index.m3u8?ks=",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/disney/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "applehttp-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/disney/index.m3u8?ks=",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/disney/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "545ed1857afee5a0ec239977",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/disney/en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/disney/thumb.jpg",
+ "title": "Moana - Trailer",
+ "upload_date": "20170112"
+}
+[Disney] Extracting URL: http://www.starwars.com/video/rogue-one-a-star-wars-story-intro-featurette
+=== disney_grill ===
+{
+ "description": "A fun adventure for the entire Family!",
+ "duration": 120,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "mp4-2500",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/disney/video.mp4",
+   "vcodec": null,
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "applehttp-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/disney/index.m3u8?ks=",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/disney/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "applehttp-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/disney/index.m3u8?ks=",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/disney/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "545ed1857afee5a0ec239977",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/disney/en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/disney/thumb.jpg",
+ "title": "Moana -  Trailer",
+ "upload_date": "20170112"
+}
