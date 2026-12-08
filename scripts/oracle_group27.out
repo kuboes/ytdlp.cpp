@@ -1,0 +1,2491 @@
+[Ebay] Extracting URL: https://www.ebay.com/itm/123456789012
+=== ebay ===
+{
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/ebay/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ebay/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/ebay/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ebay/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/ebay/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/ebay/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ebay/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/ebay/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/ebay/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ebay/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "123456789012",
+ "title": "Test Item Title"
+}
+[ebay:live] Extracting URL: https://www.ebay.com/ebaylive/events/EV123
+=== ebaylive-recorded ===
+{
+ "description": "Live description.",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/ebaylive/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ebaylive/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/ebaylive/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ebaylive/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "EV123",
+ "live_status": "was_live",
+ "release_timestamp": 1767225600,
+ "tags": [
+  "TagName"
+ ],
+ "thumbnail": "https://cdn.example.com/ebaylive/thumb.jpg",
+ "title": "Live Show",
+ "uploader": "Host Name",
+ "uploader_id": "host1",
+ "view_count": 1234
+}
+[ebay:live] Extracting URL: https://www.ebay.com/ebaylive/events/EV124
+=== ebaylive-upcoming: ERROR ExtractorError: [ebay:live] EV124: This livestream is scheduled to start at 2026-06-01 12:00:00 UTC
+[ebay:live] Extracting URL: https://www.ebay.com/ebaylive/events/EV125
+=== ebaylive-live ===
+{
+ "description": "On air.",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/ebaylive/live-master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ebaylive/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/ebaylive/live-master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ebaylive/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "EV125",
+ "live_status": "is_live",
+ "release_timestamp": 1767225600,
+ "thumbnail": "https://cdn.example.com/ebaylive/thumb.jpg",
+ "title": "Live Now Show",
+ "uploader": "Host Name",
+ "uploader_id": "host1",
+ "view_count": 55
+}
+[WSJ] Extracting URL: https://video-api.wsj.com/api-video/player/iframe.html?guid=11111111-2222-3333-4444-555555555555
+=== wsj ===
+{
+ "categories": [
+  "markets",
+  "stocks"
+ ],
+ "creator": "Jane Doe",
+ "duration": 120,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/wsj/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/wsj/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/wsj/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/wsj/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "http-2500",
+   "fps": 30.0,
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/wsj/720.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/wsj/thumb.jpg",
+   "width": 640
+  }
+ ],
+ "title": "WSJ Video Title",
+ "upload_date": "20260102",
+ "uploader_id": "ed123"
+}
+[WSJArticle] Extracting URL: https://www.wsj.com/articles/test-article
+=== wsj-article ===
+{
+ "_type": "url",
+ "id": "11111111-2222-3333-4444-555555555555",
+ "ie_key": "WSJ",
+ "url": "wsj:11111111-2222-3333-4444-555555555555"
+}
+[S4C] Extracting URL: https://www.s4c.cymru/clic/programme/12345
+=== s4c ===
+{
+ "description": "Programme description.",
+ "duration": 900,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/s4c/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/s4c/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/s4c/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/s4c/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "12345",
+ "release_date": "20260104",
+ "series": "S4C Series",
+ "series_id": "99",
+ "subtitles": {
+  "cy": [
+   {
+    "name": "Cymraeg",
+    "url": "https://cdn.example.com/s4c/cy.vtt"
+   }
+  ],
+  "en": [
+   {
+    "name": "English",
+    "url": "https://cdn.example.com/s4c/en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/s4c/poster.jpg",
+ "title": "S4C Programme",
+ "upload_date": "20260103"
+}
+[S4CSeries] Extracting URL: https://www.s4c.cymru/clic/series/777
+=== s4c-series ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": 111,
+   "ie_key": "S4C",
+   "url": "https://www.s4c.cymru/clic/programme/111"
+  },
+  {
+   "_type": "url",
+   "id": "222",
+   "ie_key": "S4C",
+   "url": "https://www.s4c.cymru/clic/programme/222"
+  }
+ ],
+ "id": "777",
+ "title": "S4C Series"
+}
+[Ruv] Extracting URL: https://www.ruv.is/node/test123
+=== ruv ===
+{
+ "description": "Ruv description",
+ "display_id": "test123",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/ruv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ruv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/ruv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ruv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "12345",
+ "thumbnail": "https://cdn.example.com/ruv/thumb.jpg",
+ "timestamp": 1767614400,
+ "title": "Ruv Video Title"
+}
+[ruv.is:spila] Extracting URL: https://www.ruv.is/sjonvarp/spila/ithrottir/30657/9jcnd4
+=== ruv-spila ===
+{
+ "age_limit": 0,
+ "chapters": [
+  {
+   "start_time": 60,
+   "title": "Chapter 1"
+  },
+  {
+   "start_time": 330,
+   "title": "Chapter 2"
+  }
+ ],
+ "description": "Episode desc",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/ruv/spila/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/ruv/spila/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/ruv/spila/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/ruv/spila/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "9jcnd4",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/ruv/spila/en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/ruv/1960/poster.jpg",
+ "timestamp": 1643709900,
+ "title": "01.02.2022"
+}
+[LastFM] Extracting URL: https://www.last.fm/music/Artist/Album/TrackName
+=== lastfm ===
+{
+ "_type": "url",
+ "ie_key": "Youtube",
+ "url": "https://www.youtube.com/watch?v=abc123xyz"
+}
+[LastFMPlaylist] Extracting URL: https://www.last.fm/tag/rock
+=== lastfm-playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "url": "https://www.youtube.com/watch?v=aaa111"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "url": "https://www.youtube.com/watch?v=bbb222"
+  }
+ ],
+ "id": "rock"
+}
+[LastFMUser] Extracting URL: https://www.last.fm/user/someuser/playlists/abc123
+=== lastfm-user ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "url": "https://www.youtube.com/watch?v=ccc333"
+  }
+ ],
+ "id": "abc123"
+}
+[CNN] Extracting URL: https://edition.cnn.com/2024/06/11/politics/video/test-video-digvid
+=== cnn ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "description": "Video desc from API",
+   "display_id": "slug-1",
+   "duration": 125,
+   "formats": [
+    {
+     "format_id": "direct",
+     "quality": 1,
+     "tbr": null,
+     "url": "https://cdn.example.com/cnn/640x360_1000k.mp4"
+    },
+    {
+     "format_id": "direct",
+     "quality": 1,
+     "tbr": null,
+     "url": "https://cdn.example.com/cnn/1280x720_2500k.mp4"
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/cnn/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/cnn/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/cnn/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/cnn/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "me111",
+   "modified_timestamp": 1767763200,
+   "subtitles": {
+    "en": [
+     {
+      "name": "English",
+      "url": "https://cdn.example.com/cnn/en.vtt"
+     }
+    ]
+   },
+   "thumbnail": "https://cdn.example.com/cnn/poster.jpg?c=original",
+   "timestamp": 1767676800,
+   "title": "API Headline"
+  },
+  {
+   "description": "CNN desc 2",
+   "display_id": "slug-2",
+   "duration": 45,
+   "formats": [],
+   "id": "me222",
+   "subtitles": {},
+   "timestamp": 1767690000,
+   "title": "CNN Headline 2"
+  }
+ ],
+ "id": "2024/06/11/politics/video/test-video-digvid"
+}
+[CNN] Extracting URL: https://edition.cnn.com/2026/01/06/media/single-video-digvid
+=== cnn-single ===
+{
+ "description": "Single desc",
+ "display_id": "2026/01/06/media/single-video-digvid",
+ "duration": 60,
+ "formats": [],
+ "id": "me333",
+ "subtitles": {},
+ "timestamp": 1767693600,
+ "title": "Single Headline"
+}
+[CNNIndonesia] Extracting URL: https://www.cnnindonesia.com/ekonomi/20220909212635-89-845885/alasan-harga-bbm
+=== cnn-indonesia ===
+{
+ "_type": "url_transparent",
+ "description": "CNN ID desc",
+ "duration": 120,
+ "id": "845885",
+ "tags": [
+  "ekopedia",
+  "subsidi bbm",
+  "subsidi"
+ ],
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/cnnid/thumb.jpg"
+  }
+ ],
+ "timestamp": 1662733595,
+ "title": "CNN Indonesia Title",
+ "upload_date": "20220909",
+ "uploader": "Asfahan Yahsyi",
+ "url": "https://www.youtube.com/embed/xyz123"
+}
+[Europa] Extracting URL: http://ec.europa.eu/avservices/video/player.cfm?sitelang=fr&ref=I107758
+=== europa ===
+{
+ "description": "NEW LIVE EC Midday press briefing",
+ "duration": 34,
+ "formats": [
+  {
+   "format_id": "en",
+   "format_note": "English",
+   "language_preference": 1,
+   "url": "https://cdn.example.com/europa/en.mp4"
+  },
+  {
+   "format_id": "fr",
+   "format_note": "French",
+   "language_preference": 2,
+   "url": "https://cdn.example.com/europa/fr.mp4"
+  },
+  {
+   "format_id": "int",
+   "format_note": "International",
+   "language_preference": 0,
+   "url": "https://cdn.example.com/europa/int.mp4"
+  }
+ ],
+ "id": "I107758",
+ "thumbnail": "https://cdn.example.com/europa/thumb.jpg",
+ "title": "Titre FR",
+ "upload_date": "20150811",
+ "view_count": 12345
+}
+[EuroParlWebstream] Extracting URL: https://multimedia.europarl.europa.eu/en/webstreaming/plenary-session_20220914-0900-PLENARY
+=== europarl ===
+{
+ "display_id": "20220914-0900-PLENARY",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/europarl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/europarl/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/europarl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/europarl/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "62388b15-d85b-4add-99aa-ba12ccf64f0d",
+ "is_live": false,
+ "release_timestamp": 1663139069,
+ "subtitles": {},
+ "title": "Plenary session"
+}
+[RumbleEmbed] Extracting URL: https://rumble.com/embed/v5pv5f
+=== rumble-embed ===
+{
+ "channel": "WMAR",
+ "channel_url": "https://rumble.com/c/WMAR",
+ "duration": 234,
+ "formats": [
+  {
+   "acodec": null,
+   "filesize": 123456,
+   "format_id": "mp4-720p",
+   "format_note": null,
+   "fps": 30,
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/rumble/720.mp4",
+   "vcodec": null,
+   "width": 1280
+  },
+  {
+   "acodec": null,
+   "format_id": "mp4-360p",
+   "format_note": null,
+   "fps": 30,
+   "height": 360,
+   "url": "https://cdn.example.com/rumble/360.mp4",
+   "vcodec": null,
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/rumble/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/rumble/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/rumble/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/rumble/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "format_id": "timeline-360p",
+   "format_note": "Timeline",
+   "fps": null,
+   "height": 360,
+   "url": "https://cdn.example.com/rumble/timeline.mp4",
+   "vcodec": null
+  }
+ ],
+ "id": "v5pv5f",
+ "live_status": "not_live",
+ "subtitles": {
+  "en": [
+   {
+    "name": "English",
+    "url": "https://cdn.example.com/rumble/en.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/rumble/t1.jpg",
+   "width": 640
+  }
+ ],
+ "timestamp": 1571594400,
+ "title": "Rumble Test Video",
+ "uploader": "WMAR"
+}
+[RumbleEmbed] Extracting URL: https://rumble.com/embed/v1essrt
+=== rumble-embed-live ===
+{
+ "channel": "Lofi Girl",
+ "channel_url": "https://rumble.com/c/LofiGirl",
+ "duration": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/rumble/live-master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/rumble/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/rumble/live-master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/rumble/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "v1essrt",
+ "live_status": "is_live",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/rumble/live-thumb.jpg"
+  }
+ ],
+ "timestamp": 1661508000,
+ "title": "Rumble Live Video",
+ "uploader": "Lofi Girl"
+}
+[Rumble] Extracting URL: https://www.rumble.com/vdmum1-moose-the-dog.html
+=== rumble ===
+{
+ "_type": "url_transparent",
+ "description": "Moose description here",
+ "dislike_count": 56,
+ "ie_key": "RumbleEmbed",
+ "like_count": 1234,
+ "release_timestamp": 1612692000,
+ "url": "https://rumble.com/embed/vb0ofn",
+ "view_count": 98765
+}
+[RumbleChannel] Extracting URL: https://rumble.com/c/Styxhexenhammer666
+=== rumble-channel ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Rumble",
+   "url": "https://rumble.com/vabc123-test-video.html"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Rumble",
+   "url": "https://rumble.com/vdef456-other.html"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Rumble",
+   "url": "https://rumble.com/vghi789-third.html"
+  }
+ ],
+ "id": "Styxhexenhammer666"
+}
+[TwitCasting] Extracting URL: https://twitcasting.tv/ivetesangalo/movie/2357609
+=== twitcasting ===
+{
+ "description": "Singer description.",
+ "duration": 32.0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/twitcasting/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/twitcasting/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/twitcasting/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/twitcasting/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "http_headers": {
+  "Origin": "https://twitcasting.tv",
+  "Referer": "https://twitcasting.tv/"
+ },
+ "id": "2357609",
+ "is_live": false,
+ "thumbnail": "https://cdn.example.com/twitcasting/thumb.jpg",
+ "timestamp": 1314007224,
+ "title": "Live #2357609",
+ "uploader_id": "ivetesangalo",
+ "view_count": 1234
+}
+[TwitCasting] Extracting URL: https://twitcasting.tv/ivetesangalo/movie/2357610
+=== twitcasting-multi ===
+{
+ "_type": "multi_video",
+ "description": "Multi description.",
+ "duration": 50.0,
+ "entries": [
+  {
+   "description": "Multi description.",
+   "duration": 50.0,
+   "ext": "mp4",
+   "http_headers": {
+    "Origin": "https://twitcasting.tv",
+    "Referer": "https://twitcasting.tv/"
+   },
+   "id": "2357610-0",
+   "is_live": false,
+   "protocol": "m3u8",
+   "thumbnail": "https://cdn.example.com/twitcasting/t1.jpg",
+   "timestamp": 1314007224,
+   "title": "Live #2357610",
+   "uploader_id": "ivetesangalo",
+   "url": "https://cdn.example.com/twitcasting/m1.m3u8",
+   "view_count": 999
+  },
+  {
+   "description": "Multi description.",
+   "duration": 50.0,
+   "ext": "mp4",
+   "http_headers": {
+    "Origin": "https://twitcasting.tv",
+    "Referer": "https://twitcasting.tv/"
+   },
+   "id": "2357610-1",
+   "is_live": false,
+   "protocol": "m3u8",
+   "thumbnail": "https://cdn.example.com/twitcasting/t1.jpg",
+   "timestamp": 1314007224,
+   "title": "Live #2357610",
+   "uploader_id": "ivetesangalo",
+   "url": "https://cdn.example.com/twitcasting/m2.m3u8",
+   "view_count": 999
+  }
+ ],
+ "id": "2357610",
+ "is_live": false,
+ "thumbnail": "https://cdn.example.com/twitcasting/t1.jpg",
+ "timestamp": 1314007224,
+ "title": "Live #2357610",
+ "uploader_id": "ivetesangalo",
+ "view_count": 999
+}
+[TwitCasting] Extracting URL: https://twitcasting.tv/mttbernardini/movie/3689740
+=== twitcasting-b64 ===
+{
+ "description": "B64 description.",
+ "duration": 60.0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/twitcasting/master2.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/twitcasting/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/twitcasting/master2.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/twitcasting/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "http_headers": {
+  "Origin": "https://twitcasting.tv",
+  "Referer": "https://twitcasting.tv/"
+ },
+ "id": "3689740",
+ "is_live": false,
+ "thumbnail": "https://cdn.example.com/twitcasting/thumb2.jpg",
+ "timestamp": 1328954424,
+ "title": "Live #3689740",
+ "uploader_id": "mttbernardini",
+ "view_count": 5678
+}
+[TwitCasting] Extracting URL: https://twitcasting.tv/someone/movie/1
+=== twitcasting-password: ERROR ExtractorError: [TwitCasting] 1: This video is protected by a password, use the --video-password option
+[TwitCastingLive] Extracting URL: https://twitcasting.tv/ivetesangalo
+[TwitCastingLive] Downloading live video of user ivetesangalo. Pass "https://twitcasting.tv/ivetesangalo/show" to download the history
+=== twitcasting-live ===
+{
+ "_type": "url",
+ "ie_key": "TwitCasting",
+ "url": "https://twitcasting.tv/ivetesangalo/movie/9999999"
+}
+[TwitCastingLive] Extracting URL: https://twitcasting.tv/c:unusedlive
+[TwitCastingLive] Downloading live video of user c:unusedlive. Pass "https://twitcasting.tv/c:unusedlive/show" to download the history
+=== twitcasting-live-offline: ERROR UserNotLive: [TwitCastingLive] c:unusedlive: The channel is not currently live
+[TwitCastingUser] Extracting URL: https://twitcasting.tv/natsuiromatsuri/show
+=== twitcasting-user ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://twitcasting.tv/natsuiromatsuri/movie/1111111"
+  },
+  {
+   "_type": "url",
+   "url": "https://twitcasting.tv/natsuiromatsuri/movie/2222222"
+  },
+  {
+   "_type": "url",
+   "url": "https://twitcasting.tv/natsuiromatsuri/movie/3333333"
+  }
+ ],
+ "id": "natsuiromatsuri",
+ "title": "natsuiromatsuri - Live History"
+}
+[Mixlr] Extracting URL: https://suncity-104-9fm.mixlr.com/events/4387115
+=== mixlr ===
+{
+ "concurrent_view_count": 42,
+ "description": "Live desc",
+ "formats": [
+  {
+   "ext": null,
+   "url": "https://cdn.example.com/mixlr/stream.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "4387115",
+ "is_live": true,
+ "like_count": 100,
+ "release_timestamp": 1751968800,
+ "thumbnail": "https://cdn.example.com/mixlr/thumb.png",
+ "timestamp": 1751968809,
+ "title": "SUNCITY Live",
+ "uploader": "suncity-104-9fm",
+ "uploader_id": "12345"
+}
+[Mixlr] Extracting URL: https://brcountdown.mixlr.com/events/4395480
+=== mixlr-upcoming: ERROR ExtractorError: [Mixlr] 4395480: This event will start at 2025-07-09T10:00:00Z
+[MixlrRecoring] Extracting URL: https://biblewayng.mixlr.com/recordings/2375193
+=== mixlr-recording ===
+{
+ "description": "Rec desc",
+ "duration": 10968,
+ "ext": "mp3",
+ "id": "2375193",
+ "thumbnail": "https://cdn.example.com/mixlr/rec.jpg",
+ "timestamp": 1708538400,
+ "title": "Recording Title",
+ "uploader_id": "8659190",
+ "url": "https://cdn.example.com/mixlr/rec.mp3"
+}
+[9c9media] Extracting URL: 9c9media:ctv:2328005
+=== ninecnine ===
+{
+ "__x_forwarded_for_ip": "99.250.162.236",
+ "categories": [
+  "News"
+ ],
+ "description": "Desc here",
+ "duration": 26.86,
+ "episode_number": 5,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/manifest.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/manifest.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": null,
+   "format_id": "hds-800",
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/9c9//low.mp4",
+   "preference": null,
+   "protocol": "f4m",
+   "quality": null,
+   "tbr": 800,
+   "url": "https://cdn.example.com/9c9//low.mp4",
+   "vcodec": null,
+   "width": 640
+  },
+  {
+   "ext": null,
+   "format_id": "hds-2500",
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/9c9//high.mp4",
+   "preference": null,
+   "protocol": "f4m",
+   "quality": null,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/9c9//high.mp4",
+   "vcodec": null,
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "2328005",
+ "season": "Season 0",
+ "season_id": "57974",
+ "season_number": 0,
+ "series": "CTV News Toronto",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/manifest.vtt"
+   },
+   {
+    "ext": "srt",
+    "url": "http://capi.9c9media.com/destinations/ctv/platforms/desktop/contents/2328005/contentpackages/999/manifest.srt"
+   }
+  ]
+ },
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnails": [
+  {
+   "height": 1125,
+   "url": "https://cdn.example.com/9c9/thumb.jpg",
+   "width": 2000
+  }
+ ],
+ "timestamp": 1637575200,
+ "title": "WATCH: Truck rips ATM"
+}
+[cp24] Extracting URL: https://www.cp24.com/news/video-shows-atm-being-ripped-out-of-business-by-pickup-truck-driver-in-mississauga-1.5676877
+=== cp24 ===
+{
+ "__x_forwarded_for_ip": "99.225.236.110",
+ "_type": "url",
+ "id": "2328005",
+ "ie_key": "NineCNineMedia",
+ "url": "9c9media:ctv:2328005"
+}
+[techtv.mit.edu] Extracting URL: http://techtv.mit.edu/videos/25418-mit-dna-learning-center-set
+=== mit-techtv ===
+{
+ "description": "MIT DNA description.",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format": "720p",
+   "format_id": "720p",
+   "url": "https://d123.cloudfront.net/video/720.mp4",
+   "vbr": 2500,
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format": "360p",
+   "format_id": "360p",
+   "url": "https://d123.cloudfront.net/video/360.mp4",
+   "vbr": 800,
+   "width": 640
+  }
+ ],
+ "id": "25418",
+ "thumbnail": "https://cdn.example.com/mit/thumb.jpg",
+ "title": "MIT DNA and Protein Sets"
+}
+[ocw.mit.edu] Extracting URL: http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-041-probabilistic-systems-analysis-and-applied-probability-fall-2010/video-lectures/lecture-7-multiple-variables-expectations-independence/
+=== mit-ocw ===
+{
+ "_type": "url_transparent",
+ "description": "In this lecture, the professor discussed multiple random variables.",
+ "id": "EObHWIEKGjA",
+ "ie_key": "Youtube",
+ "title": "Lecture 7: Multiple Variables",
+ "url": "https://www.youtube.com/watch?v=EObHWIEKGjA"
+}
+[RayWenderlich] Extracting URL: https://www.raywenderlich.com/3530-testing-in-ios/lessons/1
+=== raywenderlich ===
+{
+ "_type": "url",
+ "id": "248377018",
+ "ie_key": "Vimeo",
+ "thumbnail": "https://cdn.example.com/rw/thumb.jpg",
+ "url": "https://player.vimeo.com/video/248377018#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Fwww.raywenderlich.com%2F3530-testing-in-ios%2Flessons%2F1%22%7D"
+}
+[RayWenderlich] Extracting URL: https://www.raywenderlich.com/3530-testing-in-ios/lessons/2
+=== raywenderlich-api ===
+{
+ "_type": "url_transparent",
+ "description": "API lesson description",
+ "duration": 133,
+ "id": 248377019,
+ "ie_key": "Vimeo",
+ "thumbnail": "https://cdn.example.com/rw/videos/777/thumb.jpg",
+ "timestamp": 1513936800,
+ "title": "API Lesson Title",
+ "url": "https://player.vimeo.com/video/248377019#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Fwww.raywenderlich.com%2F3530-testing-in-ios%2Flessons%2F2%22%7D"
+}
+[RayWenderlichCourse] Extracting URL: https://www.raywenderlich.com/3530-testing-in-ios
+=== raywenderlich-course ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "RayWenderlich",
+   "url": "https://www.raywenderlich.com/3530-testing-in-ios/lessons/1"
+  },
+  {
+   "_type": "url",
+   "ie_key": "RayWenderlich",
+   "url": "https://www.raywenderlich.com/3530-testing-in-ios/lessons/2"
+  }
+ ],
+ "id": "3530-testing-in-ios",
+ "title": "Testing in iOS"
+}
+[RbgTum] Extracting URL: https://live.rbg.tum.de/w/cpp/22128
+=== rbg ===
+{
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/rbg/master.m3u8?token=abc",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/rbg/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/rbg/master.m3u8?token=abc",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/rbg/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "cpp/22128",
+ "series": "Concepts of C++ programming (IN2377)",
+ "title": "Lecture: October 18. 2022"
+}
+[RbgTumCourse] Extracting URL: https://live.rbg.tum.de/old/course/2022/S/fpv
+=== rbg-course ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "RbgTum",
+   "url": "https://live.rbg.tum.de/w/fpv/111"
+  },
+  {
+   "_type": "url",
+   "ie_key": "RbgTum",
+   "url": "https://live.rbg.tum.de/w/fpv/222"
+  }
+ ],
+ "id": "2022/S/fpv",
+ "title": "Funktionale Programmierung und Verifikation (IN0003)"
+}
+[RbgTumNewCourse] Extracting URL: https://live.rbg.tum.de/?year=2022&term=S&slug=fpv&view=3
+=== rbg-newcourse ===
+{
+ "_type": "url",
+ "ie_key": "RbgTumCourse",
+ "url": "https://live.rbg.tum.de/old/course/2022/S/fpv"
+}
+[foxnews] Extracting URL: https://video.foxnews.com/v/6320653836112
+=== foxnews ===
+{
+ "description": "Fox desc here.",
+ "duration": 404,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/fox/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/fox/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/fox/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/fox/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "filesize": 123456,
+   "format_id": null,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/fox/720.mp4"
+  }
+ ],
+ "id": "6320653836112",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/fox/en.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/fox/thumb.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1676628000,
+ "title": "Tucker Carlson joins Gutfeld!"
+}
+[FoxNewsVideo] Extracting URL: https://www.foxnews.com/video/6328632286112
+=== foxnews-video ===
+{
+ "_type": "url",
+ "id": "6328632286112",
+ "ie_key": "FoxNews",
+ "url": "https://video.foxnews.com/v/6328632286112"
+}
+[foxnews:article] Extracting URL: https://www.foxnews.com/politics/2016/09/08/buzz-about-bud
+=== foxnews-article ===
+{
+ "_type": "url",
+ "ie_key": "FoxNews",
+ "url": "http://video.foxnews.com/v/5116295019001"
+}
+[foxnews:article] Extracting URL: https://www.foxnews.com/us/2018/03/09/parkland-survivor
+=== foxnews-article-embed ===
+{
+ "_type": "url",
+ "ie_key": "FoxNews",
+ "url": "https://video.foxnews.com/v/video-embed.html?video_id=5748266721001"
+}
+[PrankCast] Extracting URL: https://prankcast.com/Devonanustart/showreel/1561-beverly-is-back-like-a-heart-attack
+=== prankcast ===
+{
+ "cast": [
+  "Devonanustart",
+  "Phonelosers"
+ ],
+ "categories": [
+  "prank"
+ ],
+ "channel_id": "4",
+ "description": "",
+ "display_id": "beverly-is-back-like-a-heart-attack",
+ "duration": 7918,
+ "id": "1561",
+ "tags": [
+  "prank call",
+  "prank",
+  "live show"
+ ],
+ "timestamp": 1661421600,
+ "title": "Beverly is back like a heart attack!",
+ "uploader": "Devonanustart",
+ "url": "https://cdn.example.com/prankcast/audio/abc123.mp3"
+}
+[PrankCastPost] Extracting URL: https://prankcast.com/devonanustart/posts/6214-happy-national-rachel-day
+=== prankcast-post ===
+{
+ "cast": [
+  "Devonanustart"
+ ],
+ "categories": [
+  "prank call"
+ ],
+ "channel_id": "4",
+ "description": "",
+ "display_id": "happy-national-rachel-day",
+ "duration": 13175.0,
+ "id": "6214",
+ "tags": [
+  "prank",
+  "fun"
+ ],
+ "timestamp": 1704362400,
+ "title": "Happy National Rachel Day!",
+ "uploader": "Devonanustart",
+ "url": "https://cdn.example.com/prankcast/post.mp3"
+}
+[SeznamZpravy] Extracting URL: https://www.seznamzpravy.cz/iframe/player?duration=241&serviceSlug=zpravy&src=https%3A%2F%2Fv39-a.sdn.szn.cz%2Fv_39%2Fvmd%2F5999c902ea707c67d8e267a9%3Ffl%3Dmdk%2C432f65a0%257C&itemType=video&autoPlay=false&title=Sv%C4%9Bt+bez+obalu%3A+%C4%8Ce%C5%A1t%C3%AD+voj%C3%A1ci+na+mis%C3%ADch+%28kr%C3%A1tk%C3%A1+verze%29&series=Sv%C4%9Bt+bez+obalu&serviceName=Seznam+Zpr%C3%A1vy&poster=%2F%2Fd39-a.sdn.szn.cz%2Fd_39%2Fc_img_F_I%2FR5puJ.jpeg%3Ffl%3Dcro%2C0%2C0%2C1920%2C1080%257Cres%2C1200%2C%2C1%257Cjpg%2C80%2C%2C1&contentId=170889&splVersion=VOD
+=== seznamzpravy ===
+{
+ "duration": 241,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "format_id": "http-720p",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://v39-a.sdn.szn.cz/v_39/vmd/video/720.mp4",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "format_id": "http-360p",
+   "height": 360,
+   "tbr": 800,
+   "url": "https://v39-a.sdn.szn.cz/v_39/vmd/video/360.mp4",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://v39-a.sdn.szn.cz/v_39/vmd/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://v39-a.sdn.szn.cz/v_39/vmd/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://v39-a.sdn.szn.cz/v_39/vmd/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://v39-a.sdn.szn.cz/v_39/vmd/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://v39-a.sdn.szn.cz/v_39/vmd/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://v39-a.sdn.szn.cz/v_39/vmd/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://v39-a.sdn.szn.cz/v_39/vmd/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://v39-a.sdn.szn.cz/v_39/vmd/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://v39-a.sdn.szn.cz/v_39/vmd/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://v39-a.sdn.szn.cz/v_39/vmd/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "170889",
+ "series": "Svět bez obalu",
+ "thumbnail": "//d39-a.sdn.szn.cz/d_39/c_img_F_I/R5puJ.jpeg?fl=cro,0,0,1920,1080%7Cres,1200,,1%7Cjpg,80,,1",
+ "title": "Svět bez obalu: Čeští vojáci na misích (krátká verze)"
+}
+[SeznamZpravy] Extracting URL: https://www.seznamzpravy.cz/iframe/player?duration=null&serviceSlug=zpravy&src=https%3A%2F%2Fv39-a.sdn.szn.cz%2Fv_39%2Fvmd%2F5999c902ea707c67d8e267b%3Ffl%3Dmdk%2C432f65a0%257C&itemType=video&autoPlay=false&title=Live+Title&series=Live+Series&poster=%2F%2Fd39-a.sdn.szn.cz%2Fd_39%2Fc_img_F_I%2FR5puJ.jpeg%3Ffl%3Dcro%2C0%2C0%2C1920%2C1080%257Cres%2C1200%2C%2C1%257Cjpg%2C80%2C%2C1&contentId=185688&splVersion=VOD
+=== seznamzpravy-loc ===
+{
+ "duration": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "format_id": "http-720p",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://live-a.sdn.szn.cz/v_39/video/720.mp4",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "format_id": "http-360p",
+   "height": 360,
+   "tbr": 800,
+   "url": "https://live-a.sdn.szn.cz/v_39/video/360.mp4",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://live-a.sdn.szn.cz/v_39/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://live-a.sdn.szn.cz/v_39/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://live-a.sdn.szn.cz/v_39/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://live-a.sdn.szn.cz/v_39/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://live-a.sdn.szn.cz/v_39/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://live-a.sdn.szn.cz/v_39/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://live-a.sdn.szn.cz/v_39/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://live-a.sdn.szn.cz/v_39/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://live-a.sdn.szn.cz/v_39/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://live-a.sdn.szn.cz/v_39/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "185688",
+ "series": "Live Series",
+ "thumbnail": "//d39-a.sdn.szn.cz/d_39/c_img_F_I/R5puJ.jpeg?fl=cro,0,0,1920,1080%7Cres,1200,,1%7Cjpg,80,,1",
+ "title": "Live Title"
+}
+[SeznamZpravyArticle] Extracting URL: https://www.seznamzpravy.cz/clanek/jejich-svet-na-nas-utoci-je-lepsi-branit-se-na-jejich-pisecku-rika-reziser-a-major-v-zaloze-marhoul-35990
+=== seznamzpravy-article ===
+{
+ "_type": "playlist",
+ "description": "Article description.",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "SeznamZpravy",
+   "url": "https://www.seznamzpravy.cz/iframe/player?duration=241&src=https%3A%2F%2Fexample.com%2Fx"
+  },
+  {
+   "_type": "url",
+   "ie_key": "SeznamZpravy",
+   "url": "https://www.seznamzpravy.cz/iframe/player?duration=100&src=https%3A%2F%2Fexample.com%2Fy"
+  }
+ ],
+ "id": "35990",
+ "title": "Article Title"
+}
+[senate.gov:isvp] Extracting URL: http://www.senate.gov/isvp/?comm=judiciary&type=live&stt=&filename=judiciary031715&auto_play=false&wmode=transparent&poster=http%3A%2F%2Fwww.judiciary.senate.gov%2Fthemes%2Fjudiciary%2Fimages%2Fvideo-poster-flash-fit.png
+=== senate-isvp ===
+{
+ "_old_archive_ids": [
+  "senategov judiciary031715"
+ ],
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://www-senate-gov-msl3archive.akamaized.net/judiciary/judiciary031715_1/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://www-senate-gov-msl3archive.akamaized.net/judiciary/judiciary031715_1/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://www-senate-gov-msl3archive.akamaized.net/judiciary/judiciary031715_1/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://www-senate-gov-msl3archive.akamaized.net/judiciary/judiciary031715_1/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "judiciary031715",
+ "subtitles": {},
+ "thumbnail": "http://www.judiciary.senate.gov/themes/judiciary/images/video-poster-flash-fit.png",
+ "title": "ISVP"
+}
+[senate.gov] Extracting URL: https://www.help.senate.gov/hearings/vaccines-saving-lives-ensuring-confidence-and-protecting-public-health
+=== senate-gov ===
+{
+ "_type": "url_transparent",
+ "age_limit": null,
+ "description": "Full Committee Hearing on September 9, 2020 at 6:00 AM",
+ "display_id": "vaccines-saving-lives-ensuring-confidence-and-protecting-public-health",
+ "extractor": "senate.gov:isvp",
+ "extractor_key": "SenateISVP",
+ "ie_key": "SenateISVP",
+ "thumbnail": "https://www.help.senate.gov/assets/images/video-poster.png",
+ "title": "Vaccines: Saving Lives, Ensuring Confidence, and Protecting Public Health",
+ "url": "https://www.senate.gov/isvp/?auto_play=false&comm=help&filename=help090920&poster=https://www.help.senate.gov/assets/images/video-poster.png&stt=950"
+}
+[nfb] Extracting URL: https://www.nfb.ca/film/trafficopter/
+=== nfb ===
+{
+ "__x_forwarded_for_ip": "99.247.195.155",
+ "description": "Film description.",
+ "duration": 600,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nfb/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nfb/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nfb/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nfb/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "dv-800",
+   "format_index": null,
+   "format_note": "described video",
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nfb/dv.m3u8",
+   "preference": -2,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nfb/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "dv-2500",
+   "format_index": null,
+   "format_note": "described video",
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nfb/dv.m3u8",
+   "preference": -2,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nfb/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "trafficopter",
+ "release_year": 1972,
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/nfb/thumb.jpg",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/nfb/thumb.jpg"
+  }
+ ],
+ "timestamp": 63072000,
+ "title": "Trafficopter",
+ "uploader": "Barrie Howells"
+}
+[nfb] Extracting URL: https://www.nfb.ca/series/true-north-inside-the-rise-of-toronto-basketball/season1/episode9/
+=== nfb-episode ===
+{
+ "__x_forwarded_for_ip": "99.255.120.96",
+ "description": "We catch up with each player in the midst of their journey.",
+ "episode": "Finale: Making It",
+ "episode_number": 9,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nfb/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nfb/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nfb/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nfb/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "true-north-episode9-true-north-finale-making-it",
+ "release_year": 2018,
+ "season": "Season 1",
+ "season_number": 1,
+ "series": "True North: Inside the Rise of Toronto Basketball",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/nfb/ep9.jpg",
+ "title": "True North: Inside the Rise of Toronto Basketball - Finale: Making It",
+ "uploader": "Ryan Sidhoo"
+}
+[nfb] Extracting URL: https://www.nfb.ca/film/north-star-episode-1-observation/
+=== nfb-episode-redirect ===
+{
+ "__x_forwarded_for_ip": "99.249.32.38",
+ "description": "North Star episode description.",
+ "episode": "Observation",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nfb/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nfb/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nfb/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nfb/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "north-star-episode-1-observation",
+ "release_year": 2023,
+ "season": "Season 1",
+ "season_number": 1,
+ "series": "North Star",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/nfb/north1.jpg",
+ "title": "North Star - Observation",
+ "uploader": "Patrick Bossé"
+}
+[nfb:series] Extracting URL: https://www.nfb.ca/series/true-north-inside-the-rise-of-toronto-basketball/
+=== nfb-series ===
+{
+ "__x_forwarded_for_ip": "99.249.127.37",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "description": "We catch up with each player in the midst of their journey.",
+   "episode": "Finale: Making It",
+   "episode_number": 9,
+   "id": "true-north-episode9-true-north-finale-making-it",
+   "ie_key": "NFB",
+   "release_year": 2018,
+   "season": "Season 1",
+   "season_number": 1,
+   "series": "True North: Inside the Rise of Toronto Basketball",
+   "thumbnail": "https://cdn.example.com/nfb/ep9.jpg",
+   "title": "True North: Inside the Rise of Toronto Basketball - Finale: Making It",
+   "uploader": "Ryan Sidhoo",
+   "url": "https://www.nfb.ca/film/true-north-episode9-true-north-finale-making-it"
+  },
+  {
+   "_type": "url",
+   "description": "Episode 1 description.",
+   "episode": "Beginnings",
+   "episode_number": 1,
+   "id": "true-north-episode1-true-north-beginnings",
+   "ie_key": "NFB",
+   "release_year": 2018,
+   "season": "Season 1",
+   "season_number": 1,
+   "series": "True North: Inside the Rise of Toronto Basketball",
+   "thumbnail": "https://cdn.example.com/nfb/ep1.jpg",
+   "title": "True North: Inside the Rise of Toronto Basketball - Beginnings",
+   "uploader": "Ryan Sidhoo",
+   "url": "https://www.nfb.ca/film/true-north-episode1-true-north-beginnings"
+  }
+ ],
+ "id": "true-north-inside-the-rise-of-toronto-basketball"
+}
