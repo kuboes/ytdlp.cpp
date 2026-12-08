@@ -1,0 +1,1858 @@
+[Nexx] Extracting URL: https://api.nexx.cloud/v3/748/videos/byid/1701834
+=== nexx_azure ===
+{
+ "alt_title": "Mein Leben mit 'nem TikTok E-Boy",
+ "cast": [
+  "Person One",
+  "Person Two"
+ ],
+ "creator": "funk",
+ "description": "Nexx desc",
+ "duration": 770,
+ "episode_number": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "azure-hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest(format=m3u8-aapl)",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "azure-hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest(format=m3u8-aapl)",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "azure-dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest(format=mpd-time-csf)",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest(format=mpd-time-csf)",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "azure-dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest(format=mpd-time-csf)",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest(format=mpd-time-csf)",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "_download_params": {
+    "bits_per_sample": 16,
+    "channels": 2,
+    "codec_private_data": "000000016764001eacd9405005bb01100000300010000030014601831a80101000468ee3c80",
+    "duration": 7700000000,
+    "fourcc": "H264",
+    "height": 360,
+    "language": "und",
+    "nal_unit_length_field": 4,
+    "sampling_rate": null,
+    "stream_type": "video",
+    "timescale": 10000000,
+    "width": 640
+   },
+   "acodec": "none",
+   "asr": null,
+   "audio_channels": null,
+   "ext": "ismv",
+   "format_id": "azure-mss-800",
+   "fragments": [
+    {
+     "duration": 2.0,
+     "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/QualityLevels(800000)/Fragments(video=0)"
+    },
+    {
+     "duration": 2.0,
+     "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/QualityLevels(800000)/Fragments(video=20000000)"
+    }
+   ],
+   "has_drm": false,
+   "height": 360,
+   "language": "und",
+   "manifest_url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest",
+   "protocol": "ism",
+   "tbr": 800,
+   "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest",
+   "vcodec": "H264",
+   "width": 640
+  },
+  {
+   "_download_params": {
+    "bits_per_sample": 16,
+    "channels": 2,
+    "codec_private_data": "000000016764001fadd9405005bb01100000300010000030014601831a80101000468ee3c80",
+    "duration": 7700000000,
+    "fourcc": "H264",
+    "height": 720,
+    "language": "und",
+    "nal_unit_length_field": 4,
+    "sampling_rate": null,
+    "stream_type": "video",
+    "timescale": 10000000,
+    "width": 1280
+   },
+   "acodec": "none",
+   "asr": null,
+   "audio_channels": null,
+   "ext": "ismv",
+   "format_id": "azure-mss-2500",
+   "fragments": [
+    {
+     "duration": 2.0,
+     "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/QualityLevels(2500000)/Fragments(video=0)"
+    },
+    {
+     "duration": 2.0,
+     "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/QualityLevels(2500000)/Fragments(video=20000000)"
+    }
+   ],
+   "has_drm": false,
+   "height": 720,
+   "language": "und",
+   "manifest_url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest",
+   "protocol": "ism",
+   "tbr": 2500,
+   "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest",
+   "vcodec": "H264",
+   "width": 1280
+  },
+  {
+   "_download_params": {
+    "bits_per_sample": 16,
+    "channels": 2,
+    "codec_private_data": "1210",
+    "duration": 7700000000,
+    "fourcc": "AACL",
+    "height": 0,
+    "language": "und",
+    "nal_unit_length_field": 4,
+    "sampling_rate": null,
+    "stream_type": "audio",
+    "timescale": 10000000,
+    "width": 0
+   },
+   "acodec": "AACL",
+   "asr": null,
+   "audio_channels": null,
+   "ext": "isma",
+   "format_id": "azure-mss-128",
+   "fragments": [
+    {
+     "duration": 2.0,
+     "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/QualityLevels(128000)/Fragments(audio=0)"
+    },
+    {
+     "duration": 2.0,
+     "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/QualityLevels(128000)/Fragments(audio=20000000)"
+    }
+   ],
+   "has_drm": false,
+   "height": null,
+   "language": "und",
+   "manifest_url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest",
+   "protocol": "ism",
+   "tbr": 128,
+   "url": "http://nx-p01.akamaized.net/loc123/1701834_src.ism/Manifest",
+   "vcodec": "none",
+   "width": null
+  },
+  {
+   "format_id": "azure-http-1000",
+   "height": 360,
+   "tbr": 1000,
+   "url": "http://nx-d01.akamaized.net/loc123/1701834_src_640x360_1000.mp4",
+   "width": 640
+  },
+  {
+   "format_id": "azure-http-2000",
+   "height": 720,
+   "tbr": 2000,
+   "url": "http://nx-d01.akamaized.net/loc123/1701834_src_1280x720_2000.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "1701834",
+ "release_year": 2020,
+ "season_number": null,
+ "subtitles": {
+  "de": [
+   {
+    "data": "1\n00:00:00,000 --> 00:00:02,000\nHello\n\n2\n00:00:02,000 --> 00:00:04,000\nWorld",
+    "ext": "srt",
+    "name": "Deutsch"
+   }
+  ],
+  "en": [
+   {
+    "ext": "vtt",
+    "name": null,
+    "url": "https://cdn.example.com/nexx/caps-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/nexx/thumb.jpg",
+ "timestamp": 1595600027,
+ "title": "Mein Leben mit 'nem TikTok E-Boy"
+}
+[Nexx] Extracting URL: https://api.nexx.cloud/v3/748/videos/byid/1701835
+=== nexx_free ===
+{
+ "alt_title": "Mein Leben mit 'nem TikTok E-Boy",
+ "cast": [
+  "Person One",
+  "Person Two"
+ ],
+ "creator": "funk",
+ "description": "Nexx desc",
+ "duration": 770,
+ "episode_number": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "free-hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "http://hls.example.comcdn.example.com/53/81/1701835/abc123hash_,640x360,1280x720,.mp4.csmil/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "http://hls.example.comcdn.example.com/53/81/1701835/abc123hash_,640x360,1280x720,.mp4.csmil/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "free-hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "http://hls.example.comcdn.example.com/53/81/1701835/abc123hash_,640x360,1280x720,.mp4.csmil/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "http://hls.example.comcdn.example.com/53/81/1701835/abc123hash_,640x360,1280x720,.mp4.csmil/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "1701835",
+ "release_year": 2020,
+ "season_number": null,
+ "subtitles": {
+  "de": [
+   {
+    "data": "1\n00:00:00,000 --> 00:00:02,000\nHello\n\n2\n00:00:02,000 --> 00:00:04,000\nWorld",
+    "ext": "srt",
+    "name": "Deutsch"
+   }
+  ],
+  "en": [
+   {
+    "ext": "vtt",
+    "name": null,
+    "url": "https://cdn.example.com/nexx/caps-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/nexx/thumb.jpg",
+ "timestamp": 1595600027,
+ "title": "Mein Leben mit 'nem TikTok E-Boy"
+}
+[Nexx] Extracting URL: https://api.nexx.cloud/v3/748/videos/byid/1701836
+=== nexx_3q ===
+{
+ "alt_title": "Mein Leben mit 'nem TikTok E-Boy",
+ "cast": [
+  "Person One",
+  "Person Two"
+ ],
+ "creator": "funk",
+ "description": "Nexx desc",
+ "duration": 770,
+ "episode_number": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "3q-hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/manifest.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "3q-hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/manifest.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "3q-dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/manifest.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "3q-dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/manifest.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "http://sdn-global-streaming-cache.3qsdn.com/s/protkey/qa1/files/qp/ql/qa1-qh1.ism/manifest.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "format_id": "3q-720p-2",
+   "tbr": 2,
+   "url": "http://sdn-global-prog-cache.3qsdn.com/s/protkey/qa1/uploads/qa1-ref720.webm"
+  },
+  {
+   "format_id": "3q-360p",
+   "tbr": 0,
+   "url": "http://sdn-global-prog-cache.3qsdn.com/s/protkey/qa1/uploads/qa1-ref360.webm"
+  }
+ ],
+ "id": "1701836",
+ "release_year": 2020,
+ "season_number": null,
+ "subtitles": {
+  "de": [
+   {
+    "data": "1\n00:00:00,000 --> 00:00:02,000\nHello\n\n2\n00:00:02,000 --> 00:00:04,000\nWorld",
+    "ext": "srt",
+    "name": "Deutsch"
+   }
+  ],
+  "en": [
+   {
+    "ext": "vtt",
+    "name": null,
+    "url": "https://cdn.example.com/nexx/caps-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/nexx/thumb.jpg",
+ "timestamp": 1595600027,
+ "title": "Mein Leben mit 'nem TikTok E-Boy"
+}
+[Nexx] Extracting URL: nexx:741:1269984
+=== nexx_session ===
+{
+ "alt_title": "Mein Leben mit 'nem TikTok E-Boy",
+ "cast": [
+  "Person One",
+  "Person Two"
+ ],
+ "creator": "funk",
+ "description": "Nexx desc",
+ "duration": 770,
+ "episode_number": null,
+ "formats": [
+  {
+   "format_id": "free-http-1000",
+   "height": 360,
+   "tbr": 1000,
+   "url": "http://http.example.comcdn.example.com/1269984/abc123hash_640x360_1000.mp4",
+   "width": 640
+  },
+  {
+   "format_id": "free-http-2000",
+   "height": 720,
+   "tbr": 2000,
+   "url": "http://http.example.comcdn.example.com/1269984/abc123hash_1280x720_2000.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "free-dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "http://dash.example.comcdn.example.com/1269984/asset.ism/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "http://dash.example.comcdn.example.com/1269984/asset.ism/manifest.mpd?dcp_ver=aos4&videostream=abc123hash_640x360_1000.mp4:1000000,abc123hash_1280x720_2000.mp4:2000000&audiostream=abc123hash_1280x720_2000.mp4",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "http://dash.example.comcdn.example.com/1269984/asset.ism/manifest.mpd?dcp_ver=aos4&videostream=abc123hash_640x360_1000.mp4:1000000,abc123hash_1280x720_2000.mp4:2000000&audiostream=abc123hash_1280x720_2000.mp4",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "free-dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "http://dash.example.comcdn.example.com/1269984/asset.ism/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "http://dash.example.comcdn.example.com/1269984/asset.ism/manifest.mpd?dcp_ver=aos4&videostream=abc123hash_640x360_1000.mp4:1000000,abc123hash_1280x720_2000.mp4:2000000&audiostream=abc123hash_1280x720_2000.mp4",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "http://dash.example.comcdn.example.com/1269984/asset.ism/manifest.mpd?dcp_ver=aos4&videostream=abc123hash_640x360_1000.mp4:1000000,abc123hash_1280x720_2000.mp4:2000000&audiostream=abc123hash_1280x720_2000.mp4",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "1269984",
+ "release_year": 2020,
+ "season_number": null,
+ "subtitles": {
+  "de": [
+   {
+    "data": "1\n00:00:00,000 --> 00:00:02,000\nHello\n\n2\n00:00:02,000 --> 00:00:04,000\nWorld",
+    "ext": "srt",
+    "name": "Deutsch"
+   }
+  ],
+  "en": [
+   {
+    "ext": "vtt",
+    "name": null,
+    "url": "https://cdn.example.com/nexx/caps-en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/nexx/thumb.jpg",
+ "timestamp": 1595600027,
+ "title": "Mein Leben mit 'nem TikTok E-Boy"
+}
+[NexxEmbed] Extracting URL: http://embed.nexx.cloud/748/KC1614647Z27Y7T?autoplay=1
+=== nexx_embed ===
+{
+ "_type": "url",
+ "ie_key": "Nexx",
+ "url": "https://api.nexx.cloud/v3/741/videos/byid/1701834"
+}
+[Cellebrite] Extracting URL: https://cellebrite.com/en/how-to-lawfully-collect-the-maximum-amount-of-data-from-android-devices/
+=== cellebrite ===
+{
+ "_old_archive_ids": [
+  "cellebrite 29018255"
+ ],
+ "chapters": [
+  {
+   "start_time": 0.0,
+   "title": "Intro"
+  },
+  {
+   "start_time": 5.0,
+   "title": "Main"
+  }
+ ],
+ "description": "Vidyard desc",
+ "display_id": "29018255",
+ "duration": 134.315,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vd/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vd/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vd/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vd/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "http-mp4-720p",
+   "height": 720,
+   "url": "https://cdn.example.com/vd/720.mp4"
+  }
+ ],
+ "http_headers": {
+  "Referer": "https://play.vidyard.com/"
+ },
+ "id": "QV1U8a2yzcxigw7VFnqKyg",
+ "subtitles": {
+  "en": [
+   {
+    "name": "English",
+    "url": "https://cdn.example.com/vd/caps-en.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnails": [
+  {
+   "url": "https://cdn.vidyard.com/thumbnails/29018255/small.jpg"
+  },
+  {
+   "url": "https://cdn.vidyard.com/thumbnails/29018255/normal.jpg"
+  },
+  {
+   "url": "https://cellebrite.com/wp-content/uploads/2022/07/thumb.png"
+  }
+ ],
+ "title": "How to Lawfully Collect the Maximum Amount of Data From Android Devices"
+}
+[RideHome] Extracting URL: https://www.ridehome.info/show/techmeme-ride-home/thu-1228-will-2024-be-the-year-apple-gets-serious-about-gaming-on-macs/
+=== ridehome ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Art19",
+   "url": "https://rss.art19.com/episodes/540e5493-9fe6-4c14-a488-dc508d8794b2.mp3"
+  }
+ ],
+ "id": "thu-1228-will-2024-be-the-year-apple-gets-serious-about-gaming-on-macs"
+}
+[1News] Extracting URL: https://www.1news.co.nz/2022/09/29/cows-painted-green-on-parliament-lawn-in-climate-protest/
+=== onenewsnz ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "BrightcoveNew",
+   "url": "http://players.brightcove.net/963482464001/0xpHIR6IB_default/index.html?videoId=6312993358112"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "url": "https://www.youtube.com/watch?v=s4wEB9neTfU"
+  }
+ ],
+ "id": "cows-painted-green-on-parliament-lawn-in-climate-protest",
+ "title": "Cows painted green on Parliament lawn in climate protest"
+}
+[SampleFocus] Extracting URL: https://samplefocus.com/samples/lil-peep-sad-emo-guitar
+=== samplefocus ===
+{
+ "categories": [
+  "Samples",
+  "Guitar",
+  "Electric guitar"
+ ],
+ "comment_count": 45,
+ "comments": [
+  {
+   "author": "Alice",
+   "author_id": "alice",
+   "text": "Great sample"
+  },
+  {
+   "author": "Bob",
+   "author_id": "bob",
+   "text": "Nice one"
+  }
+ ],
+ "display_id": "lil-peep-sad-emo-guitar",
+ "formats": [
+  {
+   "acodec": "mp3",
+   "ext": "mp3",
+   "http_headers": {
+    "Referer": "https://samplefocus.com/samples/lil-peep-sad-emo-guitar"
+   },
+   "url": "https://cdn.example.com/sf/song.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "40316",
+ "license": "Standard License",
+ "like_count": 123,
+ "thumbnail": "https://cdn.example.com/sf/wave.png",
+ "title": "Lil Peep Sad Emo Guitar",
+ "uploader": "CapsCtrl",
+ "uploader_id": "capsctrl"
+}
+[radiokapital] Extracting URL: https://radiokapital.pl/shows/tutaj-sa-smoki/5-its-okay-to-be-immaterial
+=== radiokapital ===
+{
+ "_type": "url_transparent",
+ "description": "Episode desc",
+ "ie_key": "Mixcloud",
+ "release_date": "202105.20.",
+ "series": "Tutaj są smoki",
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "title": "#5: It’s okay to be immaterial",
+ "url": "https://www.mixcloud.com/radiokapital/ep5/"
+}
+[radiokapital:show] Extracting URL: https://radiokapital.pl/shows/wesz
+=== radiokapital_show ===
+{
+ "_type": "playlist",
+ "description": "Show desc",
+ "entries": [
+  {
+   "_type": "url_transparent",
+   "description": "Episode desc",
+   "ie_key": "Mixcloud",
+   "release_date": "202105.20.",
+   "series": "Tutaj są smoki",
+   "tags": [
+    "tag1",
+    "tag2"
+   ],
+   "title": "#5: It’s okay to be immaterial",
+   "url": "https://www.mixcloud.com/radiokapital/ep5/"
+  },
+  {
+   "_type": "url_transparent",
+   "description": "Episode desc",
+   "ie_key": "Mixcloud",
+   "release_date": "202105.20.",
+   "series": "Tutaj są smoki",
+   "tags": [
+    "tag1",
+    "tag2"
+   ],
+   "title": "Episode two",
+   "url": "https://www.mixcloud.com/radiokapital/ep6/"
+  },
+  {
+   "_type": "url_transparent",
+   "description": "Episode desc",
+   "ie_key": "Mixcloud",
+   "release_date": "202105.20.",
+   "series": "Tutaj są smoki",
+   "tags": [
+    "tag1",
+    "tag2"
+   ],
+   "title": "Episode three",
+   "url": "https://www.mixcloud.com/radiokapital/ep7/"
+  }
+ ],
+ "id": "100",
+ "title": "WĘSZ"
+}
+[HSEShow] Extracting URL: https://www.hse.de/dpl/c/tv-shows/505350
+=== hse_show ===
+{
+ "__x_forwarded_for_ip": "53.136.210.239",
+ "channel": "HSE24",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/hse/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/hse/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/hse/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/hse/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "505350",
+ "subtitles": {},
+ "thumbnail": null,
+ "timestamp": 1638784800,
+ "title": "Pfeffinger Mode & Accessoires",
+ "uploader": "Arina Pirayesh"
+}
+[HSEProduct] Extracting URL: https://www.hse.de/dpl/p/product/408630
+=== hse_product ===
+{
+ "__x_forwarded_for_ip": "53.46.29.25",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/hse/p-index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/hse/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/hse/p-index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/hse/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "408630",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/hse/p-poster.jpg",
+ "title": "Hose im Ponte-Mix",
+ "uploader": "Judith Williams"
+}
+[iheartradio] Extracting URL: https://www.iheart.com/podcast/105-behind-the-bastards-29236323/episode/part-one-alexander-lukashenko-the-dictator-70346499/?embed=true
+=== iheart ===
+{
+ "description": "IHeart desc",
+ "duration": 3600,
+ "id": "70346499",
+ "thumbnail": "https://cdn.example.com/ih/thumb.jpg",
+ "timestamp": 1597741200,
+ "title": "Part One: Alexander Lukashenko: The Dictator of Belarus",
+ "url": "https://cdn.example.com/ih/ep.mp3?x=1"
+}
+[iheartradio:podcast] Extracting URL: https://www.iheart.com/podcast/1119-it-could-happen-here-30717896/
+=== iheart_podcast ===
+{
+ "_type": "playlist",
+ "description": "Podcast desc",
+ "entries": [
+  {
+   "_type": "url",
+   "description": "E1 desc",
+   "duration": 100,
+   "id": "111",
+   "ie_key": "IHeartRadio",
+   "thumbnail": "https://cdn.example.com/ih/e1.jpg",
+   "timestamp": 1597741200,
+   "title": "Ep one",
+   "url": "iheartradio:111"
+  },
+  {
+   "_type": "url",
+   "description": "E2 desc",
+   "duration": 200,
+   "id": "222",
+   "ie_key": "IHeartRadio",
+   "thumbnail": "https://cdn.example.com/ih/e2.jpg",
+   "timestamp": 1597827600,
+   "title": "Ep two",
+   "url": "iheartradio:222"
+  }
+ ],
+ "id": "30717896",
+ "title": "It Could Happen Here"
+}
+[Audiodraft:custom] Extracting URL: http://nokiatune.audiodraft.com/entry/5874
+=== audiodraft_custom ===
+{
+ "average_rating": 5,
+ "ext": "mp3",
+ "id": "9485",
+ "like_count": 42,
+ "title": "Hula Hula Calls",
+ "uploader": "unclemaki",
+ "uploader_id": "13512",
+ "url": "https://cdn.example.com/ad/song.mp3",
+ "vcodec": "none",
+ "webpage_url": "http://nokiatune.audiodraft.com/entry/5874"
+}
+[Audiodraft:generic] Extracting URL: https://www.audiodraft.com/contests/570-Score-A-Video-Surprise-Us#entries&eid=30138
+=== audiodraft_generic ===
+{
+ "average_rating": 4,
+ "ext": "mp3",
+ "id": "30138",
+ "like_count": 7,
+ "title": "DROP in sound_V2",
+ "uploader": "TiagoSilva",
+ "uploader_id": "19452",
+ "url": "https://cdn.example.com/ad/song2.mp3",
+ "vcodec": "none",
+ "webpage_url": "https://www.audiodraft.com/contests/570#entries&eid=30138"
+}
+[RinseFM] Extracting URL: https://rinse.fm/episodes/club-glow-15-12-2023-2000/
+=== rinsefm ===
+{
+ "extractor": "RinseFM",
+ "extractor_key": "RinseFM",
+ "release_timestamp": 1702670400,
+ "thumbnail": "https://rinse.imgix.net/media/img.jpg",
+ "title": "Club Glow - 15/12/2023 - 20:00",
+ "url": "https://cdn.example.com/rinse/ep.mp3",
+ "vcodec": "none",
+ "webpage_url": "https://rinse.fm/episodes/club-glow-15-12-2023-2000"
+}
+[RinseFMArtistPlaylist] Extracting URL: https://rinse.fm/shows/resources/
+=== rinsefm_show ===
+{
+ "_type": "playlist",
+ "description": "Show desc",
+ "entries": [
+  {
+   "extractor": "RinseFM",
+   "extractor_key": "RinseFM",
+   "release_timestamp": 1702670400,
+   "thumbnail": "https://rinse.imgix.net/media/img.jpg",
+   "title": "Club Glow - 15/12/2023 - 20:00",
+   "url": "https://cdn.example.com/rinse/ep.mp3",
+   "vcodec": "none",
+   "webpage_url": "https://rinse.fm/episodes/club-glow-15-12-2023-2000"
+  },
+  {
+   "extractor": "RinseFM",
+   "extractor_key": "RinseFM",
+   "release_timestamp": 1702670400,
+   "thumbnail": "https://rinse.imgix.net/media/img.jpg",
+   "title": "Second ep",
+   "url": "https://cdn.example.com/rinse/ep2.mp3",
+   "vcodec": "none",
+   "webpage_url": "https://rinse.fm/episodes/second-ep"
+  }
+ ],
+ "id": "resources",
+ "title": "[re]sources"
+}
+[Gronkh] Extracting URL: https://gronkh.tv/streams/657
+=== gronkh ===
+{
+ "chapters": [
+  {
+   "start_time": 0.0,
+   "title": "Ch1"
+  },
+  {
+   "start_time": 100.5,
+   "title": "Ch2"
+  }
+ ],
+ "duration": 31463.0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/gr/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/gr/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/gr/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/gr/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "657",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/gr/caps.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://01.cdn.vod.farm/preview/9e2555d3a23bf4e5c5b7c6b3b70a9d84.jpg",
+ "title": "H.O.R.D.E. - DAS ZWEiTE ZEiTALTER Session 1",
+ "upload_date": "20221111",
+ "view_count": 1234
+}
+[gronkh:feed] Extracting URL: https://gronkh.tv/feed
+=== gronkh_feed ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "T1",
+   "ie_key": "Gronkh",
+   "url": "https://gronkh.tv/watch/stream/657"
+  },
+  {
+   "_type": "url",
+   "id": "T2",
+   "ie_key": "Gronkh",
+   "url": "https://gronkh.tv/watch/stream/536"
+  },
+  {
+   "_type": "url",
+   "id": "T3",
+   "ie_key": "Gronkh",
+   "url": "https://gronkh.tv/watch/stream/546"
+  }
+ ],
+ "id": "feed"
+}
+[gronkh:vods] Extracting URL: https://gronkh.tv/vods/streams
+=== gronkh_vods ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": 657,
+   "ie_key": "Gronkh",
+   "title": "V1",
+   "url": "https://gronkh.tv/watch/stream/657"
+  },
+  {
+   "_type": "url",
+   "id": 536,
+   "ie_key": "Gronkh",
+   "title": "V2",
+   "url": "https://gronkh.tv/watch/stream/536"
+  }
+ ],
+ "id": "vods"
+}
+[Markiza] Extracting URL: http://videoarchiv.markiza.sk/video/oteckovia/84723_oteckovia-109
+=== markiza ===
+{
+ "age_limit": null,
+ "alt_title": null,
+ "channel": null,
+ "description": "Markiza desc",
+ "duration": 2760,
+ "episode_number": null,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "720p",
+   "height": 720,
+   "tbr": null,
+   "url": "https://cdn.example.com/mk/720.mp4",
+   "width": null
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mk/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mk/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mk/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mk/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "genre": null,
+ "id": "139078",
+ "release_year": null,
+ "season_number": null,
+ "subtitles": {
+  "Slovak": [
+   {
+    "url": "https://cdn.example.com/mk/caps.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/mk/thumb.jpg",
+ "timestamp": null,
+ "title": "Oteckovia 109"
+}
+[MarkizaPage] Extracting URL: http://www.markiza.sk/soubiz/zahranicny/1923705_oteckovia-maju-svoj-den-ti-slavni-nie-su-o-nic-menej-rozkosni
+=== markiza_page ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "http://videoarchiv.markiza.sk/video/139355"
+  },
+  {
+   "_type": "url",
+   "url": "http://videoarchiv.markiza.sk/video/139356"
+  },
+  {
+   "_type": "url",
+   "url": "http://videoarchiv.markiza.sk/video/139357"
+  }
+ ],
+ "id": "1923705"
+}
+[Nate] Extracting URL: https://tv.nate.com/clip/1848976
+=== nate ===
+{
+ "age_limit": 15,
+ "channel": "2018 LCK",
+ "channel_id": "3606",
+ "description": "Nate desc",
+ "duration": 73,
+ "formats": [
+  {
+   "format_id": "31",
+   "height": 270,
+   "quality": 31,
+   "url": "https://cdn.example.com/nate/v_31"
+  },
+  {
+   "format_id": "34",
+   "height": 720,
+   "quality": 34,
+   "url": "https://cdn.example.com/nate/v_34"
+  }
+ ],
+ "id": "1848976",
+ "tags": [
+  "a",
+  "b",
+  "c"
+ ],
+ "thumbnail": "https://cdn.example.com/nate/thumb.jpg",
+ "title": "LCK final opening",
+ "upload_date": "20180908",
+ "uploader": "2018 LCK",
+ "uploader_id": "3606"
+}
+[NateProgram] Extracting URL: https://tv.nate.com/program/clips/27987
+=== nate_program ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "27987",
+   "ie_key": "Nate",
+   "url": "https://tv.nate.com/clip/111"
+  },
+  {
+   "_type": "url",
+   "id": "27987",
+   "ie_key": "Nate",
+   "url": "https://tv.nate.com/clip/222"
+  },
+  {
+   "_type": "url",
+   "id": "27987",
+   "ie_key": "Nate",
+   "url": "https://tv.nate.com/clip/333"
+  }
+ ],
+ "id": "27987"
+}
+[PalcoMP3:song] Extracting URL: https://www.palcomp3.com/maiaraemaraisaoficial/nossas-composicoes-cuida-bem-dela/
+=== palcomp3 ===
+{
+ "duration": 210,
+ "formats": [
+  {
+   "ext": "mp4",
+   "protocol": "m3u8_native",
+   "url": "https://cdn.example.com/palco/hls.m3u8"
+  },
+  {
+   "url": "https://cdn.example.com/palco/song.mp3"
+  }
+ ],
+ "id": "3162927",
+ "title": "Nossas Composicoes - CUIDA BEM DELA",
+ "view_count": 123
+}
+[PalcoMP3:artist] Extracting URL: https://www.palcomp3.com.br/condedoforro/
+=== palcomp3_artist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "duration": 100,
+   "formats": [
+    {
+     "url": "https://cdn.example.com/palco/s1.mp3"
+    }
+   ],
+   "id": "1",
+   "title": "Song one",
+   "view_count": 10
+  },
+  {
+   "duration": 200,
+   "formats": [
+    {
+     "ext": "mp4",
+     "protocol": "m3u8_native",
+     "url": "https://cdn.example.com/palco/s2.m3u8"
+    }
+   ],
+   "id": "2",
+   "title": "Song two",
+   "view_count": 20
+  }
+ ],
+ "id": "358396",
+ "title": "Conde do Forro"
+}
+[PalcoMP3:video] Extracting URL: https://www.palcomp3.com/maiaraemaraisaoficial/maiara-e-maraisa-voce-faz-falta-aqui-ao-vivo-em-vicosa-mg/#clipe
+=== palcomp3_video ===
+{
+ "_type": "url",
+ "id": "_pD1nR2qqPg",
+ "ie_key": "Youtube",
+ "url": "_pD1nR2qqPg"
+}
+[parti:video] Extracting URL: https://parti.com/video/66284
+=== parti_video ===
+{
+ "categories": [
+  "Gaming"
+ ],
+ "channel": "ItZTMGG",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://media.parti.com/rec/66284.mp4",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://media.parti.com/rec/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://media.parti.com/rec/66284.mp4",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://media.parti.com/rec/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "66284",
+ "thumbnail": "https://media.parti.com/thumb.png",
+ "timestamp": 1743044379,
+ "title": "NOW LIVE "
+}
+[parti:livestream] Extracting URL: https://parti.com/247CryptoTracker
+=== parti_live ===
+{
+ "description": "Live desc",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/parti/live.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/parti/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/parti/live.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/parti/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "247CryptoTracker",
+ "is_live": true,
+ "thumbnail": "https://cdn.example.com/parti/preview.png",
+ "timestamp": 1743069600,
+ "title": "Live event",
+ "view_count": 42
+}
+[WWE] Extracting URL: https://www.wwe.com/videos/daniel-bryan-vs-andrade-cien-almas-smackdown-live-sept-4-2018
+=== wwe ===
+{
+ "description": "WWE desc",
+ "display_id": "daniel-bryan-vs-andrade-cien-almas-smackdown-live-sept-4-2018",
+ "episode": "Ep1",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/wwe/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/wwe/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/wwe/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/wwe/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "40048199",
+ "series": "SmackDown",
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/wwe/caps.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://www.wwe.com/images/thumb.jpg",
+ "title": "Daniel Bryan vs. Andrade"
+}
+[WWEPlaylist] Extracting URL: https://www.wwe.com/shows/raw/2018-11-12
+=== wwe_playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "description": "d1",
+   "episode": null,
+   "extractor_key": "WWE",
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/wwe/a.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/wwe/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/wwe/a.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/wwe/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "111",
+   "series": null,
+   "subtitles": {},
+   "thumbnail": "https://www.wwe.com/i1.jpg",
+   "title": "T1"
+  },
+  {
+   "description": "d2",
+   "episode": "Ep2",
+   "extractor_key": "WWE",
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/wwe/b.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/wwe/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/wwe/b.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/wwe/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "222",
+   "series": "Raw",
+   "subtitles": {
+    "en": [
+     {
+      "url": "https://cdn.example.com/wwe/c2.vtt"
+     }
+    ]
+   },
+   "thumbnail": "https://www.wwe.com/i2.jpg",
+   "title": "T2"
+  }
+ ],
+ "id": "2018-11-12"
+}
