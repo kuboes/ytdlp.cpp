@@ -1,0 +1,2895 @@
+[ComedyCentral] Extracting URL: https://www.cc.com/video-clips/abc123
+=== comedycentral ===
+{
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "abc123",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[ComedyCentral] Extracting URL: https://www.cc.com/video-clips/auth99
+=== comedycentral_auth ===
+{
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "auth99",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[vh1.com] Extracting URL: https://www.vh1.com/video-clips/def456
+=== vh1 ===
+{
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "def456",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[nick.com] Extracting URL: https://www.nick.com/episodes/ghi789
+=== nick ===
+{
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "ghi789",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[southpark.cc.com] Extracting URL: https://southpark.cc.com/video-clips/d7wr06/south-park-you-all-agreed-to-counseling
+=== southpark ===
+{
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "d7wr06/south-park-you-all-agreed-to-counseling",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[southpark.cc.com:español] Extracting URL: https://southpark.cc.com/es/episodios/er4a32/south-park-aumento-de-peso-4000-temporada-1-ep-2
+=== southpark_es ===
+{
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "er4a32/south-park-aumento-de-peso-4000-temporada-1-ep-2",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[southpark.de] Extracting URL: https://www.southpark.de/en/video-clips/ct46op/south-park-tooth-fairy-cartman
+=== southpark_de ===
+{
+ "__x_forwarded_for_ip": "53.24.174.74",
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "ct46op/south-park-tooth-fairy-cartman",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[southpark.lat] Extracting URL: https://www.southpark.lat/en/video-clips/ct46op/south-park-tooth-fairy-cartman
+=== southpark_lat ===
+{
+ "__x_forwarded_for_ip": "187.199.245.234",
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "ct46op/south-park-tooth-fairy-cartman",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[southparkstudios.nu] Extracting URL: https://www.southparkstudios.nu/episodes/y3uvvc/south-park-grounded-vindaloop-season-18-ep-7
+=== southpark_dk ===
+{
+ "__x_forwarded_for_ip": "87.49.235.47",
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "y3uvvc/south-park-grounded-vindaloop-season-18-ep-7",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[southparkstudios.com.br] Extracting URL: https://www.southparkstudios.com.br/video-clips/3vifo0/south-park-welcome-to-mar-a-lago7
+=== southpark_br ===
+{
+ "__x_forwarded_for_ip": "191.130.236.117",
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "3vifo0/south-park-welcome-to-mar-a-lago7",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[southparkstudios.co.uk] Extracting URL: https://www.southparkstudios.co.uk/video-clips/8kabfr/south-park-respectclydesauthority
+=== southpark_uk ===
+{
+ "channel": "Comedy Central",
+ "description": "Full desc here",
+ "display_id": "8kabfr/south-park-respectclydesauthority",
+ "duration": 134.552,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mtv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mtv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mtv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "11111111-2222-3333-4444-555555555555",
+ "release_timestamp": 1615352400,
+ "season_number": 24,
+ "series": "South Park",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://images.paramount.tech/uri/mgid:arc:imageassetref:cc.com:abc123?width=640"
+  }
+ ],
+ "timestamp": 1615334400,
+ "title": "Test Clip Title"
+}
+[OnDemandChinaEpisode] Extracting URL: https://www.ondemandchina.com/en/watch/together-against-covid-19/ep-1
+=== odc ===
+{
+ "alt_title": "第1集 令出如山",
+ "description": "English synopsis",
+ "duration": 3256.88,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/odc/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/odc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/odc/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/odc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "264394",
+ "subtitles": {},
+ "tags": [
+  "Social Humanities",
+  "Documentary",
+  "Medical",
+  "Social"
+ ],
+ "thumbnail": "https://d2y2efdi5wgkcl.cloudfront.net/fit-in/256x256/media-io/2020/9/11/image.d9816e81.jpg",
+ "title": "EP 1 The Calling"
+}
+[PokerGo] Extracting URL: https://www.pokergo.com/videos/2a70ec4e-4a80-414b-97ec-725d9b72a7dc
+=== pokergo ===
+{
+ "_type": "url_transparent",
+ "description": "PokerGo desc",
+ "display_id": "2a70ec4e-4a80-414b-97ec-725d9b72a7dc",
+ "duration": 2700.12,
+ "episode_number": 2,
+ "season_number": 12,
+ "series": "poker after dark",
+ "thumbnails": [
+  {
+   "height": 405,
+   "id": "poster",
+   "url": "https://cdn.jwplayer.com/v2/media/aVLOxDzY/poster.jpg?width=720",
+   "width": 720
+  }
+ ],
+ "title": "Poker After Dark | Season 12 (2020) | Cry Me a River | Episode 2",
+ "url": "https://cdn.jwplayer.com/v2/media/aVLOxDzY"
+}
+[PokerGoCollection] Extracting URL: https://www.pokergo.com/collections/19ffe481-5dae-481a-8869-75cc0e3c4700
+=== pokergo_collection ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "2a70ec4e-4a80-414b-97ec-725d9b72a7dc",
+   "ie_key": "PokerGo",
+   "url": "https://www.pokergo.com/videos/2a70ec4e-4a80-414b-97ec-725d9b72a7dc"
+  },
+  {
+   "_type": "url",
+   "id": "3b80ec4e-4a80-414b-97ec-725d9b72a7dd",
+   "ie_key": "PokerGo",
+   "url": "https://www.pokergo.com/videos/3b80ec4e-4a80-414b-97ec-725d9b72a7dd"
+  }
+ ],
+ "id": "19ffe481-5dae-481a-8869-75cc0e3c4700"
+}
+[cbssports:embed] Extracting URL: https://www.cbssports.com/player/embed/?args=player_id%3Db56c03a6-231a-4bbe-9c55-af3c8a8e9636%26ids%3Db56c03a6-231a-4bbe-9c55-af3c8a8e9636%26resizable%3D1%26autoplay%3Dtrue%26domain%3Dcbssports.com%26comp_ads_enabled%3Dfalse%26watchAndRead%3D0%26startTime%3D0%26env%3Dprod
+=== cbssports_embed ===
+{
+ "description": "The Cover 3 crew break down everything you need to know about the Stanford Cardinal this spring.",
+ "duration": 502,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/cbs/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cbs/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/cbs/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cbs/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "b56c03a6-231a-4bbe-9c55-af3c8a8e9636",
+ "thumbnails": [
+  {
+   "filesize": 12345,
+   "height": 360,
+   "url": "https://cdn.example.com/cbs/thumb.jpg",
+   "width": 640
+  }
+ ],
+ "timestamp": 1617218398,
+ "title": "Cover 3: Stanford Spring Gleaning"
+}
+[cbssports] Extracting URL: https://www.cbssports.com/college-football/video/cover-3-stanford-spring-gleaning/
+=== cbssports ===
+{
+ "_type": "url",
+ "ie_key": "CBSSportsEmbed",
+ "url": "https://www.cbssports.com/player/embed/?args=player_id%3Db56c03a6-231a-4bbe-9c55-af3c8a8e9636%26ids%3Db56c03a6-231a-4bbe-9c55-af3c8a8e9636%26resizable%3D1"
+}
+[247sports] Extracting URL: https://247sports.com/Video/2021-QB-Jake-Garcia-senior-highlights-through-five-games-10084854/
+=== 247sports ===
+{
+ "_type": "url",
+ "ie_key": "CBSSportsEmbed",
+ "url": "https://www.cbssports.com/player/embed/?args=player_id%3D4f1265cb-c3b5-44a8-bb1d-1914119a0ccc%26ids%3D4f1265cb-c3b5-44a8-bb1d-1914119a0ccc%26resizable%3D1"
+}
+[R7] Extracting URL: http://videos.r7.com/policiais-humilham-suspeito-a-beira-da-morte-morre-com-dignidade-/idmedia/54e7050b0cf2ff57e0279389.html
+=== r7 ===
+{
+ "description": "R7 desc",
+ "duration": 98,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/r7/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/r7/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/r7/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/r7/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "http",
+   "url": "https://cdn.example.com/r7/video.mp4"
+  }
+ ],
+ "id": "54e7050b0cf2ff57e0279389",
+ "like_count": 12,
+ "thumbnail": "https://cdn.example.com/r7/thumb.jpg",
+ "title": "Policiais humilham suspeito à beira da morte: \"Morre com dignidade\"",
+ "view_count": 3456
+}
+[R7] Extracting URL: http://videos.r7.com/policiais-humilham-suspeito-a-beira-da-morte-morre-com-dignidade-/idmedia/54e7050b0cf2ff57e027938a.html
+=== r7_media ===
+{
+ "description": "R7 desc",
+ "duration": 98,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "url": "https://cdn.example.com/r7/media.m3u8"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "http",
+   "format_index": null,
+   "has_drm": false,
+   "preference": null,
+   "protocol": "http",
+   "quality": null,
+   "url": "https://cdn.example.com/r7/video.mp4"
+  }
+ ],
+ "id": "54e7050b0cf2ff57e027938a",
+ "like_count": 12,
+ "thumbnail": "https://cdn.example.com/r7/thumb.jpg",
+ "title": "Policiais humilham suspeito à beira da morte: \"Morre com dignidade\"",
+ "view_count": 3456
+}
+[R7Article] Extracting URL: http://tv.r7.com/record-play/balanco-geral/videos/policiais-humilham-suspeito-a-beira-da-morte-morre-com-dignidade-16102015
+=== r7_article ===
+{
+ "_type": "url",
+ "ie_key": "R7",
+ "url": "http://player.r7.com/video/i/54e7050b0cf2ff57e0279389"
+}
+[laracasts] Extracting URL: https://laracasts.com/series/30-days-to-learn-laravel-11/episodes/1
+=== laracasts ===
+{
+ "_type": "url_transparent",
+ "description": "Lesson desc",
+ "duration": 519,
+ "episode_number": 1,
+ "id": "456",
+ "ie_key": "Vimeo",
+ "season_number": 1,
+ "thumbnail": "https://laracasts.s3.amazonaws.com/videos/thumbnails/youtube/30-days-to-learn-laravel-11-1.png",
+ "title": "Hello, Laravel",
+ "upload_date": "20240312",
+ "url": "https://player.vimeo.com/video/922040563#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Flaracasts.com%2F%22%7D",
+ "webpage_url": "https://laracasts.com/series/30-days-to-learn-laravel-11/episodes/1"
+}
+[laracasts:series] Extracting URL: https://laracasts.com/series/30-days-to-learn-laravel-11
+=== laracasts_playlist ===
+{
+ "_type": "playlist",
+ "categories": [
+  "Frameworks"
+ ],
+ "description": "Series desc",
+ "display_id": "30-days-to-learn-laravel-11",
+ "duration": 30600,
+ "entries": [
+  {
+   "_type": "url_transparent",
+   "description": "Lesson desc",
+   "duration": 519,
+   "episode_number": 1,
+   "id": "456",
+   "ie_key": "Vimeo",
+   "season_number": 1,
+   "thumbnail": "https://laracasts.s3.amazonaws.com/videos/thumbnails/youtube/30-days-to-learn-laravel-11-1.png",
+   "title": "Hello, Laravel",
+   "upload_date": "20240312",
+   "url": "https://player.vimeo.com/video/922040563#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Flaracasts.com%2F%22%7D",
+   "webpage_url": "https://laracasts.com/series/30-days-to-learn-laravel-11/episodes/1"
+  }
+ ],
+ "id": "210",
+ "modified_date": "20240511",
+ "tags": [
+  "Laravel"
+ ],
+ "thumbnail": "https://laracasts.s3.amazonaws.com/series/thumbnails/social-cards/30-days-to-learn-laravel-11.png?v=2",
+ "title": "30 Days to Learn Laravel"
+}
+[Joj] Extracting URL: https://media.joj.sk/embed/a388ec4c-6019-4a4a-9312-b1bee194e932
+=== joj ===
+{
+ "duration": 3118,
+ "formats": [
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/joj/720p.mp4"
+  },
+  {
+   "format_id": "480p",
+   "height": 480,
+   "url": "https://cdn.example.com/joj/480p.mp4"
+  },
+  {
+   "format_id": "576p",
+   "height": 576,
+   "url": "https://cdn.example.com/joj/pal.video.mp4"
+  }
+ ],
+ "id": "a388ec4c-6019-4a4a-9312-b1bee194e932",
+ "thumbnail": "https://img.joj.sk/thumb.jpg",
+ "title": "NOVÉ BÝVANIE"
+}
+[Joj] Extracting URL: https://media.joj.sk/embed/b388ec4c-6019-4a4a-9312-b1bee194e933
+=== joj_xml ===
+{
+ "duration": 100,
+ "formats": [
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "http://n16.joj.sk/storage/abc123.mp4"
+  },
+  {
+   "format_id": "480p",
+   "height": 480,
+   "url": "http://n16.joj.sk/storage/def456.mp4"
+  }
+ ],
+ "id": "b388ec4c-6019-4a4a-9312-b1bee194e933",
+ "thumbnail": "https://img.joj.sk/thumb2.jpg",
+ "title": "Second Title"
+}
+[NOSNLArticle] Extracting URL: https://nos.nl/artikel/2440409-vannacht-sliepen-weer-enkele-honderden-asielzoekers-in-ter-apel-buiten
+=== nosnl_2 ===
+{
+ "_type": "playlist",
+ "categories": [
+  "Regionaal nieuws",
+  "Binnenland"
+ ],
+ "description": "NOSNL desc 2",
+ "entries": [
+  {
+   "description": "NOSNL desc",
+   "duration": 95,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/nosnl/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/nosnl/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/nosnl/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/nosnl/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "2440340",
+   "subtitles": {},
+   "thumbnails": [
+    {
+     "height": 2160,
+     "url": null,
+     "width": 3840
+    }
+   ],
+   "title": "'We hebben een huis vol met scheuren'"
+  },
+  {
+   "description": "NOSNL desc",
+   "duration": 95,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/nosnl/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/nosnl/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/nosnl/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/nosnl/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "2440341",
+   "subtitles": {},
+   "thumbnails": [
+    {
+     "height": 2160,
+     "url": null,
+     "width": 3840
+    }
+   ],
+   "title": "Second video"
+  }
+ ],
+ "id": "2440409",
+ "modified_timestamp": 1660471200,
+ "tags": [
+  "aanmeldcentrum",
+  "COA"
+ ],
+ "thumbnail": "https://cdn.nos.nl/image/2022/07/18/880346/1024x576a.jpg",
+ "timestamp": 1660384800,
+ "title": "Vannacht sliepen weer enkele honderden asielzoekers in Ter Apel buiten"
+}
+[NOSNLArticle] Extracting URL: https://nos.nl/video/2452718-xi-en-trudeau-botsen-voor-de-camera-op-g20-top-je-hebt-gelekt
+=== nosnl_video ===
+{
+ "_type": "playlist",
+ "categories": [
+  "Buitenland"
+ ],
+ "description": "NOSNL desc 3",
+ "entries": [
+  {
+   "description": "NOSNL desc",
+   "duration": 95,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/nosnl/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/nosnl/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/nosnl/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/nosnl/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "2440340",
+   "subtitles": {},
+   "thumbnails": [
+    {
+     "height": 2160,
+     "url": null,
+     "width": 3840
+    }
+   ],
+   "title": "'We hebben een huis vol met scheuren'"
+  }
+ ],
+ "id": "2452718",
+ "modified_timestamp": 1668679200,
+ "tags": [
+  "Xi",
+  "Trudeau"
+ ],
+ "thumbnail": "https://cdn.nos.nl/image/2022/11/17/916155/1024x576a.jpg",
+ "timestamp": 1668679200,
+ "title": "Xi en Trudeau botsen voor de camera op G20-top: 'Je hebt gelekt'"
+}
+[NOSNLArticle] Extracting URL: https://nos.nl/artikel/2440789-wekdienst-16-8-groningse-acties-tien-jaar-na-zware-aardbeving-femke-bol-in-actie-op-ek-atletiek
+=== nosnl_audio ===
+{
+ "_type": "playlist",
+ "categories": [
+  "Binnenland",
+  "Buitenland"
+ ],
+ "description": "NOSNL desc 4",
+ "entries": [
+  {
+   "description": "NOSNL desc",
+   "duration": 95,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/nosnl/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/nosnl/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/nosnl/master.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/nosnl/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "2440340",
+   "subtitles": {},
+   "thumbnails": [
+    {
+     "height": 2160,
+     "url": null,
+     "width": 3840
+    }
+   ],
+   "title": "'We hebben een huis vol met scheuren'"
+  },
+  {
+   "ext": "mp3",
+   "id": "2440789",
+   "title": "Wekdienst audio",
+   "url": "https://cdn.example.com/nosnl/audio.mp3"
+  }
+ ],
+ "id": "2440789",
+ "modified_timestamp": 1660644000,
+ "tags": [
+  "wekdienst"
+ ],
+ "thumbnail": "https://cdn.nos.nl/image/2022/08/16/888178/1024x576a.jpg",
+ "timestamp": 1660644000,
+ "title": "Wekdienst 16/8: Groningse acties"
+}
+[skynewsarabia:video] Extracting URL: http://www.skynewsarabia.com/web/video/794902/xxx
+=== skynewsarabia ===
+{
+ "_type": "url_transparent",
+ "categories": [
+  "Topic"
+ ],
+ "description": "SNA desc",
+ "duration": 2119,
+ "id": "794902",
+ "ie_key": "LimelightMedia",
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnail": "http://www.skynewsarabia.com/web/images/1600x1200/img.jpg",
+ "timestamp": 1448712000,
+ "title": "نصف مليون مصباح على شجرة كريسماس",
+ "url": "limelight:media:0123456789abcdef0123456789abcdef",
+ "webpage_url": "http://www.skynewsarabia.com/web/video/794902"
+}
+[skynewsarabia:article] Extracting URL: http://www.skynewsarabia.com/web/article/794549/xxx
+=== skynewsarabia_article ===
+{
+ "_type": "url_transparent",
+ "categories": [
+  "Topic 2"
+ ],
+ "description": "SNA article desc",
+ "id": "794549",
+ "ie_key": "LimelightMedia",
+ "tags": [
+  "tag3"
+ ],
+ "thumbnail": "http://www.skynewsarabia.com/web/images/1600x1200/img2.jpg",
+ "timestamp": 1448539200,
+ "title": "بالفيديو.. ألعاب ذكية تحاكي واقع المنطقة",
+ "url": "limelight:media:fedcba9876543210fedcba9876543210",
+ "webpage_url": "http://www.skynewsarabia.com/web/article/794549/xxx"
+}
+[skynewsarabia:article] Extracting URL: http://www.skynewsarabia.com/web/article/794844/xxx
+=== skynewsarabia_article_playlist ===
+{
+ "_type": "playlist",
+ "description": "SNA list desc",
+ "entries": [
+  {
+   "_type": "url_transparent",
+   "categories": [
+    "Topic"
+   ],
+   "description": "SNA desc",
+   "duration": 2119,
+   "id": "794902",
+   "ie_key": "LimelightMedia",
+   "tags": [
+    "tag1",
+    "tag2"
+   ],
+   "thumbnail": "http://www.skynewsarabia.com/web/images/1600x1200/img.jpg",
+   "timestamp": 1448712000,
+   "title": "نصف مليون مصباح على شجرة كريسماس",
+   "url": "limelight:media:0123456789abcdef0123456789abcdef",
+   "webpage_url": "http://www.skynewsarabia.com/web/video/794902"
+  },
+  {
+   "_type": "url_transparent",
+   "categories": [
+    "Topic"
+   ],
+   "description": "SNA desc",
+   "duration": 2119,
+   "id": "794903",
+   "ie_key": "LimelightMedia",
+   "tags": [
+    "tag1",
+    "tag2"
+   ],
+   "thumbnail": "http://www.skynewsarabia.com/web/images/1600x1200/img.jpg",
+   "timestamp": 1448712000,
+   "title": "نصف مليون مصباح على شجرة كريسماس",
+   "url": "limelight:media:0123456789abcdef0123456789abcdef",
+   "webpage_url": "http://www.skynewsarabia.com/web/video/794903"
+  }
+ ],
+ "id": "794844",
+ "title": "إحباط تهريب أسلحة لميليشيات الحوثي وصالح بجنوب اليمن"
+}
+[Epicon] Extracting URL: https://www.epicon.in/documentaries/air-battle-of-srinagar
+=== epicon ===
+{
+ "description": "Epicon desc",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/epicon/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/epicon/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/epicon/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/epicon/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "air-battle-of-srinagar",
+ "subtitles": {
+  "English": [
+   {
+    "url": "https://cdn.example.com/epicon/en.vtt"
+   }
+  ],
+  "Hindi": [
+   {
+    "url": "https://cdn.example.com/epicon/hi.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/epicon/thumb.jpg",
+ "title": "Air Battle of Srinagar"
+}
+[EpiconSeries] Extracting URL: https://www.epicon.in/tv-shows/1-of-something
+=== epicon_series ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Epicon",
+   "url": "https://www.epicon.in/tv-shows/1-of-something/season-1/ep-1"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Epicon",
+   "url": "https://www.epicon.in/tv-shows/1-of-something/season-1/ep-2"
+  }
+ ],
+ "id": "1-of-something"
+}
+[NoicePodcast] Extracting URL: https://open.noice.id/content/7694bb04-ff0f-40fa-a60b-5b39f29584b2
+=== noice ===
+{
+ "categories": [
+  "Bisnis dan Keuangan"
+ ],
+ "channel": "Noice Space Talks",
+ "channel_follower_count": 1000,
+ "channel_id": "9dab1024-5b92-4265-ae1c-63da87359832",
+ "comment_count": 5,
+ "description": "Noice desc",
+ "dislike_count": 2,
+ "duration": 3567,
+ "formats": [
+  {
+   "acodec": "mp3",
+   "ext": "mp3",
+   "url": "https://cdn.example.com/noice/audio.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "7694bb04-ff0f-40fa-a60b-5b39f29584b2",
+ "like_count": 100,
+ "modified_timestamp": 1669024800,
+ "release_timestamp": 1668506400,
+ "season": "Season 1",
+ "season_number": 1,
+ "subtitles": {},
+ "thumbnail": "https://images.noiceid.cc/catalog/content-1668496302560",
+ "timestamp": 1668506400,
+ "title": "Eps 1. Belajar dari Wishnutama: Kreatif Bukan Followers! (bersama Wishnutama)"
+}
+[NoicePodcast] Extracting URL: https://open.noice.id/content/8694bb04-ff0f-40fa-a60b-5b39f29584b2
+=== noice_m3u8 ===
+{
+ "categories": [
+  "Bisnis dan Keuangan"
+ ],
+ "channel": "Noice Space Talks",
+ "channel_follower_count": 1000,
+ "channel_id": "9dab1024-5b92-4265-ae1c-63da87359832",
+ "comment_count": 5,
+ "description": "Noice desc",
+ "dislike_count": 2,
+ "duration": 3567,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/noice/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/noice/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/noice/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/noice/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "7694bb04-ff0f-40fa-a60b-5b39f29584b2",
+ "like_count": 100,
+ "modified_timestamp": 1669024800,
+ "release_timestamp": 1668506400,
+ "season": "Season 1",
+ "season_number": 1,
+ "subtitles": {},
+ "thumbnail": "https://images.noiceid.cc/catalog/content-1668496302560",
+ "timestamp": 1668506400,
+ "title": "Eps 1. Belajar dari Wishnutama: Kreatif Bukan Followers! (bersama Wishnutama)"
+}
+[NoicePodcast] Extracting URL: https://open.noice.id/content/9694bb04-ff0f-40fa-a60b-5b39f29584b2
+=== noice_url ===
+{
+ "categories": [
+  "Bisnis dan Keuangan"
+ ],
+ "channel": "Noice Space Talks",
+ "channel_follower_count": 1000,
+ "channel_id": "9dab1024-5b92-4265-ae1c-63da87359832",
+ "comment_count": 5,
+ "description": "Noice desc",
+ "dislike_count": 2,
+ "duration": 3567,
+ "formats": [
+  {
+   "acodec": "mp3",
+   "ext": "mp3",
+   "url": "https://cdn.example.com/noice/audio2.mp3",
+   "vcodec": "none"
+  }
+ ],
+ "id": "7694bb04-ff0f-40fa-a60b-5b39f29584b2",
+ "like_count": 100,
+ "modified_timestamp": 1669024800,
+ "release_timestamp": 1668506400,
+ "season": "Season 1",
+ "season_number": 1,
+ "subtitles": {},
+ "thumbnail": "https://images.noiceid.cc/catalog/content-1668496302560",
+ "timestamp": 1668506400,
+ "title": "Eps 1. Belajar dari Wishnutama: Kreatif Bukan Followers! (bersama Wishnutama)"
+}
+[fptplay] Extracting URL: https://fptplay.vn/xem-video/nhan-duyen-dai-nhan-xin-dung-buoc-621a123016f369ebbde55945
+=== fptplay ===
+{
+ "__x_forwarded_for_ip": "14.160.103.81",
+ "description": "FPT desc",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/fpt/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/fpt/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/fpt/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/fpt/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "621a123016f369ebbde55945",
+ "subtitles": {},
+ "title": "Nhân Duyên Đại Nhân Xin Dừng Bước - Tập 1A"
+}
+[fptplay] Extracting URL: https://fptplay.vn/xem-video/ma-toi-la-dai-gia-61f3aa8a6b3b1d2e73c60eb5/tap-3
+=== fptplay_tap3 ===
+{
+ "__x_forwarded_for_ip": "14.181.2.20",
+ "description": "FPT desc 3",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/fpt/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/fpt/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/fpt/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/fpt/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "61f3aa8a6b3b1d2e73c60eb5",
+ "subtitles": {},
+ "title": "Má Tôi Là Đại Gia - Tập 3"
+}
+[fptplay] Extracting URL: https://fptplay.vn/xem-video/no-title-61f3aa8a6b3b1d2e73c60ec/tap-4
+=== fptplay_notitle ===
+{
+ "__x_forwarded_for_ip": "14.191.186.36",
+ "description": "FPT desc 2",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/fpt/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/fpt/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/fpt/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/fpt/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "61f3aa8a6b3b1d2e73c60ec",
+ "subtitles": {},
+ "title": "OG FPT title 2 - 4"
+}
+[LiTV] Extracting URL: https://www.litv.tv/drama/watch/VOD00041610
+=== litv ===
+{
+ "__x_forwarded_for_ip": "120.120.110.71",
+ "categories": [
+  "奇幻",
+  "愛情"
+ ],
+ "description": "LiTV desc",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "http_headers": {
+    "Accept-Encoding": "identity"
+   },
+   "manifest_url": "https://cdn.example.com/litv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/litv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "http_headers": {
+    "Accept-Encoding": "identity"
+   },
+   "manifest_url": "https://cdn.example.com/litv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/litv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "VOD00041610",
+ "thumbnail": "https://p-cdnstatic.svc.litv.tv/litv/thumb.jpg",
+ "title": "花千骨第1集"
+}
+[LiTV] Extracting URL: https://www.litv.tv/drama/watch/VOD00041606
+[LiTV] Downloading playlist S1 - add --no-playlist to download just the video VOD00041606
+=== litv_playlist ===
+{
+ "__x_forwarded_for_ip": "120.113.178.88",
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "url": "https://www.litv.tv/drama/watch/VOD00041610#__youtubedl_smuggle=%7B%22force_noplaylist%22%3A+true%7D"
+  },
+  {
+   "_type": "url",
+   "url": "https://www.litv.tv/drama/watch/VOD00041611#__youtubedl_smuggle=%7B%22force_noplaylist%22%3A+true%7D"
+  }
+ ],
+ "id": "VOD00041606",
+ "title": "花千骨"
+}
+[LiTV] Extracting URL: https://www.litv.tv/live/watch/LIVE001
+=== litv_live ===
+{
+ "__x_forwarded_for_ip": "120.113.10.0",
+ "description": "Live desc",
+ "episode_number": 0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "http_headers": {
+    "Accept-Encoding": "identity"
+   },
+   "manifest_url": "https://cdn.example.com/litv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/litv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "http_headers": {
+    "Accept-Encoding": "identity"
+   },
+   "manifest_url": "https://cdn.example.com/litv/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/litv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "LIVE001",
+ "thumbnail": "https://p-cdnstatic.svc.litv.tv/litv/live.jpg",
+ "title": "Live Channel"
+}
+[Nest] Extracting URL: https://video.nest.com/embedded/live/4fvYdSo8AX?autoplay=0
+=== nest ===
+{
+ "alt_title": "Outside",
+ "availability": null,
+ "description": "Nest desc",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://stream.example.com/nexus_aac/uuid-123/playlist.m3u8?public=4fvYdSo8AX",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://stream.example.com/nexus_aac/uuid-123/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://stream.example.com/nexus_aac/uuid-123/playlist.m3u8?public=4fvYdSo8AX",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://stream.example.com/nexus_aac/uuid-123/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "4fvYdSo8AX",
+ "is_live": true,
+ "location": "Los Angeles",
+ "thumbnail": "https://thumb.example.com/get_image?uuid=uuid-123&public=4fvYdSo8AX",
+ "title": "Outside Front"
+}
+[NestClip] Extracting URL: https://video.nest.com/clip/34e0432adc3c46a98529443d8ad5aa76
+=== nest_clip ===
+{
+ "id": "34e0432adc3c46a98529443d8ad5aa76",
+ "thumbnail": "https://clips.dropcam.com/34e0432adc3c46a98529443d8ad5aa76.jpg",
+ "timestamp": 1692262897.191,
+ "title": "Shootout at Veterans Boulevard at Fleur De Lis Drive",
+ "url": "https://clips.dropcam.com/34e0432adc3c46a98529443d8ad5aa76.mp4"
+}
+[mirrativ] Extracting URL: https://mirrativ.com/live/UQomuS7EMgHoxRHjEhNiHw
+=== mirrativ ===
+{
+ "description": "Mirrativ desc",
+ "duration": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mirrativ/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mirrativ/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mirrativ/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mirrativ/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "UQomuS7EMgHoxRHjEhNiHw",
+ "is_live": true,
+ "release_timestamp": 1646229192,
+ "thumbnail": "https://cdn.example.com/mirrativ/thumb.jpg",
+ "timestamp": 1646229167,
+ "title": "Mirrativ live title",
+ "uploader": "Test User",
+ "uploader_id": "118572165",
+ "view_count": 1241,
+ "was_live": false
+}
+[mirrativ] Extracting URL: https://mirrativ.com/live/POxyuG1KmW2982lqlDTuPw
+=== mirrativ_archive ===
+{
+ "description": "Mirrativ desc",
+ "duration": 3600,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mirrativ/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mirrativ/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mirrativ/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mirrativ/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "POxyuG1KmW2982lqlDTuPw",
+ "is_live": false,
+ "release_timestamp": 1646229000,
+ "thumbnail": "https://cdn.example.com/mirrativ/thumb.jpg",
+ "timestamp": 1646229167,
+ "title": "Archive title",
+ "uploader": "Test User",
+ "uploader_id": "118572165",
+ "view_count": 1241,
+ "was_live": true
+}
+[mirrativ:user] Extracting URL: https://www.mirrativ.com/user/110943130
+=== mirrativ_user ===
+{
+ "_type": "playlist",
+ "description": "User desc",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "LIVEARCH1",
+   "title": "Archive 1",
+   "url": "https://www.mirrativ.com/live/LIVEARCH1"
+  },
+  {
+   "_type": "url",
+   "id": "LIVELIVE1",
+   "title": "Live 1",
+   "url": "https://www.mirrativ.com/live/LIVELIVE1"
+  },
+  {
+   "_type": "url",
+   "id": "LIVEARCH2",
+   "title": "Archive 2",
+   "url": "https://www.mirrativ.com/live/LIVEARCH2"
+  }
+ ],
+ "id": "110943130",
+ "title": "Test User"
+}
+[mirrativ] Extracting URL: https://mirrativ.com/live/ERRLIVE123
+=== mirrativ_error: ERROR ExtractorError: [mirrativ] ERRLIVE123: Mirrativ says: Live not found
+[HiDive] Extracting URL: https://www.hidive.com/stream/the-comic-artist-and-his-assistants/s01e001
+=== hidive ===
+{
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "en_1080p_HD-800",
+   "format_index": null,
+   "format_note": "1080p, HD",
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "en",
+   "manifest_url": "https://cdn.example.com/hidive/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/hidive/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "en_1080p_HD-2500",
+   "format_index": null,
+   "format_note": "1080p, HD",
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "en",
+   "manifest_url": "https://cdn.example.com/hidive/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/hidive/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "ja_1080p_HD-800",
+   "format_index": null,
+   "format_note": "1080p, HD",
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "ja",
+   "manifest_url": "https://cdn.example.com/hidive/master2.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/hidive/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "ja_1080p_HD-2500",
+   "format_index": null,
+   "format_note": "1080p, HD",
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "ja",
+   "manifest_url": "https://cdn.example.com/hidive/master2.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/hidive/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "http_headers": {
+  "Referer": "https://www.hidive.com/stream/the-comic-artist-and-his-assistants/s01e001"
+ },
+ "id": "the-comic-artist-and-his-assistants/s01e001",
+ "season_number": 1,
+ "series": "the-comic-artist-and-his-assistants",
+ "subtitles": {
+  "english": [
+   {
+    "url": "https://cdn.example.com/hidive/en.vtt"
+   }
+  ],
+  "english-sdh": [
+   {
+    "url": "https://cdn.example.com/hidive/en-sdh.vtt"
+   }
+  ]
+ },
+ "title": "the-comic-artist-and-his-assistants/s01e001"
+}
+[HiDive] Extracting URL: https://www.hidive.com/stream/geo-show/s02e003
+=== hidive_geo: ERROR GeoRestrictedError: [HiDive] geo-show/s02e003: This video is not available from your location due to geo restriction
+[HiDive] Extracting URL: https://www.hidive.com/stream/err-show/s01e001
+=== hidive_error: ERROR ExtractorError: [HiDive] err-show/s01e001: HiDive said: SomeReason
+[nzherald] Extracting URL: https://www.nzherald.co.nz/travel/pencarrow-coastal-trail/HDVTPJEPP46HJ2UEMK4EGD2DFI/
+=== nzherald_embed ===
+{
+ "_type": "url",
+ "ie_key": "BrightcoveNew",
+ "url": "http://players.brightcove.net/1308227299001/S1BXZn8t_default/index.html?videoId=6261791733001"
+}
+[nzherald] Extracting URL: https://www.nzherald.co.nz/travel/other-trail/HDVTPJEPP46HJ2UEMK4EGD2DFJ/
+=== nzherald_embedurl ===
+{
+ "_type": "url",
+ "ie_key": "BrightcoveNew",
+ "url": "http://players.brightcove.net/1308227299001/S1BXZn8t_default/index.html?videoId=6261791733002"
+}
+[nzherald] Extracting URL: https://www.nzherald.co.nz/nz/queen-elizabeth-death-nz-public-holiday-announced-for-september-26/CEOPBSXO2JDCLNK3H7E3BIE2FA/
+=== nzherald_fusion ===
+{
+ "_type": "url",
+ "ie_key": "BrightcoveNew",
+ "url": "http://players.brightcove.net/1308227299001/S1BXZn8t_default/index.html?videoId=6312191736112"
+}
+[nzherald] Extracting URL: https://www.nzherald.co.nz/nz/politics/reserve-bank-rejects-political-criticisms-stands-by-review/2JO5Q4WLZRCBBNWTLACZMOP4RA/
+=== nzherald_custom ===
+{
+ "_type": "url",
+ "ie_key": "BrightcoveNew",
+ "url": "http://players.brightcove.net/1308227299001/S1BXZn8t_default/index.html?videoId=6315123873112"
+}
+[nzherald] Extracting URL: https://www.nzherald.co.nz/nz/no-video-here/AAAAAAAAAAAAAAAAAAAAAAAA/
+=== nzherald_novideo: ERROR ExtractorError: [nzherald] AAAAAAAAAAAAAAAAAAAAAAAA: This article does not have a video.
+[Gaia] Extracting URL: https://www.gaia.com/video/connecting-universal-consciousness?fullplayer=feature
+=== gaia_feature ===
+{
+ "comment_count": 7,
+ "description": "Gaia desc",
+ "dislike_count": 3,
+ "display_id": "connecting-universal-consciousness",
+ "duration": 936,
+ "episode_number": 5,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/gaia/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/gaia/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/gaia/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/gaia/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "89356",
+ "like_count": 10,
+ "season_id": "777",
+ "season_number": 2,
+ "series": "Gaia Series",
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/gaia/en.vtt"
+   }
+  ],
+  "es": [
+   {
+    "url": "https://cdn.example.com/gaia/es.vtt"
+   }
+  ]
+ },
+ "timestamp": 1447707266,
+ "title": "Connecting with Universal Consciousness"
+}
+[Gaia] Extracting URL: https://www.gaia.com/video/connecting-universal-consciousness?fullplayer=preview
+=== gaia_preview ===
+{
+ "comment_count": 7,
+ "description": "Gaia desc",
+ "dislike_count": 3,
+ "display_id": "connecting-universal-consciousness",
+ "duration": 53,
+ "episode_number": 5,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/gaia/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/gaia/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/gaia/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/gaia/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "89351",
+ "like_count": 10,
+ "season_id": "777",
+ "season_number": 2,
+ "series": "Gaia Series",
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/gaia/en.vtt"
+   }
+  ],
+  "es": [
+   {
+    "url": "https://cdn.example.com/gaia/es.vtt"
+   }
+  ]
+ },
+ "timestamp": 1447707266,
+ "title": "Connecting with Universal Consciousness"
+}
+[Gaia] Extracting URL: https://www.gaia.com/video/teaser-video?fullplayer=feature
+=== gaia_teaser ===
+{
+ "comment_count": 0,
+ "description": "Teaser only desc",
+ "dislike_count": null,
+ "display_id": "teaser-video",
+ "duration": 120,
+ "episode_number": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/gaia/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/gaia/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/gaia/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/gaia/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "89360",
+ "like_count": null,
+ "season_id": null,
+ "season_number": null,
+ "series": null,
+ "subtitles": {},
+ "timestamp": 1447707300,
+ "title": "Teaser Video"
+}
+[Mojevideo] Extracting URL: https://www.mojevideo.sk/video/3d17c/chlapci_dobetonovali_sme_mame_hotovo.html
+=== mojevideo ===
+{
+ "comment_count": 9,
+ "description": "Moje desc",
+ "dislike_count": 4,
+ "display_id": "chlapci_dobetonovali_sme_mame_hotovo",
+ "duration": 21,
+ "formats": [
+  {
+   "format_id": "mp4-1",
+   "format_note": "normálna kvalita",
+   "quality": 1,
+   "url": "https://cache01.mojevideo.sk/securevideos69/123456.mp4?md5=hash1&expires=1699999999"
+  },
+  {
+   "format_id": "mp4-0",
+   "format_note": "nízka kvalita",
+   "quality": 0,
+   "url": "https://cache01.mojevideo.sk/securevideos69/123456_lq.mp4?md5=hash2&expires=1699999999"
+  },
+  {
+   "format_id": "mp4-2",
+   "format_note": "HD-720p",
+   "quality": 2,
+   "url": "https://cache01.mojevideo.sk/securevideos69/123456_hd.mp4?md5=hash3&expires=1699999999"
+  },
+  {
+   "format_id": "mp4-3",
+   "format_note": "FULL HD-1080p",
+   "quality": 3,
+   "url": "https://cache01.mojevideo.sk/securevideos69/123456_fhd.mp4?md5=hash4&expires=1699999999"
+  },
+  {
+   "format_id": "mp4-4",
+   "format_note": "2K-1440p",
+   "quality": 4,
+   "url": "https://cache01.mojevideo.sk/securevideos69/123456_2k.mp4?md5=hash5&expires=1699999999"
+  }
+ ],
+ "id": "3d17c",
+ "like_count": 123,
+ "thumbnails": [
+  {
+   "url": "https://fs5.mojevideo.sk/imgfb/250236.jpg"
+  }
+ ],
+ "timestamp": 1695124800,
+ "title": "Chlapci dobetónovali sme, máme hotovo!",
+ "uploader": "Moje User",
+ "view_count": 5678
+}
+[Mojevideo] Extracting URL: https://www.mojevideo.sk/video/2feb2/band_maid_onset_(instrumental)_live_zepp_tokyo_(full_hd).html
+=== mojevideo_hex ===
+{
+ "description": "Band desc",
+ "display_id": "band_maid_onset_(instrumental)_live_zepp_tokyo_(full_hd)",
+ "formats": [
+  {
+   "format_id": "mp4-1",
+   "format_note": "normálna kvalita",
+   "quality": 1,
+   "url": "https://cache01.mojevideo.sk/securevideos69/196274.mp4?md5=h1&expires=1699999999"
+  },
+  {
+   "format_id": "mp4-0",
+   "format_note": "nízka kvalita",
+   "quality": 0,
+   "url": "https://cache01.mojevideo.sk/securevideos69/196274_lq.mp4?md5=h2&expires=1699999999"
+  }
+ ],
+ "id": "2feb2",
+ "title": "BAND-MAID - onset (Instrumental) Live - Zepp Tokyo (Full HD)"
+}
+[EroProfile] Extracting URL: http://www.eroprofile.com/m/videos/view/sexy-babe-softcore
+=== eroprofile ===
+{
+ "age_limit": 18,
+ "display_id": "sexy-babe-softcore",
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": null,
+   "height": null,
+   "http_headers": {
+    "Referer": "http://www.eroprofile.com/m/videos/view/sexy-babe-softcore"
+   },
+   "tbr": null,
+   "url": "https://cdn.example.com/ero/video.m4v",
+   "vcodec": null,
+   "width": null
+  }
+ ],
+ "id": "3733775",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/ero/thumb.jpg",
+ "title": "sexy babe softcore"
+}
+[EroProfile] Extracting URL: http://www.eroprofile.com/m/videos/view/login-required-video
+=== eroprofile_login: ERROR ExtractorError: [EroProfile] login-required-video: This video requires login. Use --cookies, --cookies-from-browser, --username and --password, --netrc-cmd, or --netrc (eroprofile) to provide account credentials. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies
+[EroProfile:album] Extracting URL: https://www.eroprofile.com/m/videos/album/BBW-2-893
+=== eroprofile_album ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "EroProfile",
+   "url": "https://www.eroprofile.com/m/videos/view/video-one"
+  },
+  {
+   "_type": "url",
+   "ie_key": "EroProfile",
+   "url": "https://www.eroprofile.com/m/videos/view/video-two"
+  },
+  {
+   "_type": "url",
+   "ie_key": "EroProfile",
+   "url": "https://www.eroprofile.com/m/videos/view/video-three"
+  },
+  {
+   "_type": "url",
+   "ie_key": "EroProfile",
+   "url": "https://www.eroprofile.com/m/videos/view/video-four"
+  }
+ ],
+ "id": "BBW-2-893",
+ "title": "BBW 2"
+}
+[StreamCZ] Extracting URL: https://www.televizeseznam.cz/video/lajna/buh-57953890
+=== streamcz ===
+{
+ "description": "Stream desc",
+ "display_id": "buh",
+ "duration": 1369.6,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "duration": 1369.6,
+   "dynamic_range": null,
+   "ext": "ts",
+   "format_id": "360p-ts",
+   "height": 360,
+   "source_preference": -1,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/stream/360p.ts",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "duration": 1369.6,
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "720p-mp4",
+   "height": 720,
+   "source_preference": 1,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/stream/abc/videos/720p.mp4",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "57953890",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "srt",
+    "url": "https://cdn.example.com/stream/abc/subtitles/en.srt"
+   }
+  ]
+ },
+ "title": "Bůh",
+ "view_count": 12345
+}
+[StreamCZ] Extracting URL: https://www.stream.cz/kdo-to-mluvi/kdo-to-mluvi-velke-odhaleni-prinasi-novy-porad-uz-od-25-srpna-64087937
+=== streamcz_redirect ===
+{
+ "description": "Stream desc 2",
+ "display_id": "kdo-to-mluvi-velke-odhaleni-prinasi-novy-porad-uz-od-25-srpna",
+ "duration": 50.2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "duration": 1369.6,
+   "dynamic_range": null,
+   "ext": "ts",
+   "format_id": "360p-ts",
+   "height": 360,
+   "source_preference": -1,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/stream/360p.ts",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "duration": 1369.6,
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "720p-mp4",
+   "height": 720,
+   "source_preference": 1,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/stream/def/videos/720p.mp4",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "64087937",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "srt",
+    "url": "https://cdn.example.com/stream/def/subtitles/en.srt"
+   }
+  ]
+ },
+ "title": "Kdo to mluví?",
+ "view_count": 999
+}
+[nhl.com] Extracting URL: https://www.nhl.com/video/anisimov-cleans-up-mess/t-277752844/c-43663503
+=== nhl ===
+{
+ "description": "NHL desc",
+ "duration": 150,
+ "formats": [
+  {
+   "format_id": "http-720p",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/nhl/video_2500k.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nhl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nhl/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nhl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nhl/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "43663503",
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/nhl/thumb1.jpg",
+   "width": 640
+  },
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/nhl/thumb2.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1461288600,
+ "title": "Anisimov cleans up mess"
+}
+[nhl.com] Extracting URL: https://www.nhl.com/news/dennis-wideman-suspended/c-278258934
+=== nhl_article ===
+{
+ "description": "NHL desc",
+ "duration": 150,
+ "formats": [
+  {
+   "format_id": "http-720p",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/nhl/video_2500k.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nhl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nhl/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nhl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nhl/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "40784403",
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/nhl/thumb1.jpg",
+   "width": 640
+  },
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/nhl/thumb2.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1461288600,
+ "title": "Wideman suspended by NHL"
+}
+[nhl.com] Extracting URL: https://www.nhl.com/news/some-news/c-278258935
+=== nhl_videos ===
+{
+ "description": "NHL desc",
+ "duration": 150,
+ "formats": [
+  {
+   "format_id": "http-720p",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/nhl/video_2500k.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nhl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nhl/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nhl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nhl/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "40784404",
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/nhl/thumb1.jpg",
+   "width": 640
+  },
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/nhl/thumb2.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1461288600,
+ "title": "First video"
+}
+[nhl.com] Extracting URL: https://www.wch2016.com/video/caneur-best-of-game-2-micd-up/t-281230378/c-44983703
+=== nhl_wch ===
+{
+ "description": "NHL desc",
+ "duration": 150,
+ "formats": [
+  {
+   "format_id": "http-720p",
+   "height": 720,
+   "tbr": 2500,
+   "url": "https://cdn.example.com/nhl/video_2500k.mp4",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/nhl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/nhl/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/nhl/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/nhl/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "44983703",
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/nhl/thumb1.jpg",
+   "width": 640
+  },
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/nhl/thumb2.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1461288600,
+ "title": "WCH video"
+}
+[Rule34Video] Extracting URL: https://rule34video.com/video/3065157/shot-it-mmd-hmv/
+=== rule34video ===
+{
+ "age_limit": 18,
+ "categories": [
+  "3D",
+  "MMD",
+  "iwara"
+ ],
+ "comment_count": 42,
+ "creators": [
+  "WildeerStudio"
+ ],
+ "description": "https://discord.gg/aBqPrHSHvv",
+ "duration": 347,
+ "formats": [
+  {
+   "ext": "mp4",
+   "quality": 720,
+   "url": "https://cdn.rule34video.com/videos/3065157/3065157-720p.mp4?download=true&x=1"
+  },
+  {
+   "ext": "mp4",
+   "quality": 360,
+   "url": "https://cdn.rule34video.com/videos/3065157/3065157-360p.mp4?download=true&x=1"
+  }
+ ],
+ "id": "3065157",
+ "like_count": 678,
+ "tags": [
+  "mmd",
+  "hmv"
+ ],
+ "thumbnail": "https://rule34video.com/contents/videos_screenshots/3065000/3065157/preview.jpg",
+ "timestamp": 1639872000,
+ "title": "Shot It-(mmd hmv)",
+ "uploader": "Sweet HMV",
+ "uploader_url": "https://rule34video.com/members/22119/",
+ "view_count": 12345
+}

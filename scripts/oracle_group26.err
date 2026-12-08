@@ -1,0 +1,15 @@
+[debug] Loading mtvservices.res1 from cache
+[debug] Using fake IP 53.24.174.74 (DE) as X-Forwarded-For
+[debug] Using fake IP 187.199.245.234 (MX) as X-Forwarded-For
+[debug] Using fake IP 87.49.235.47 (DK) as X-Forwarded-For
+[debug] Using fake IP 191.130.236.117 (BR) as X-Forwarded-For
+[debug] Using fake IP None (UK) as X-Forwarded-For
+WARNING: [OnDemandChinaEpisode] ep-1: Unsupported format dash
+[debug] Using fake IP 14.160.103.81 (VN) as X-Forwarded-For
+[debug] Using fake IP 14.181.2.20 (VN) as X-Forwarded-For
+[debug] Using fake IP 14.191.186.36 (VN) as X-Forwarded-For
+WARNING: [fptplay] unable to extract title; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
+[debug] Using fake IP 120.120.110.71 (TW) as X-Forwarded-For
+[debug] Using fake IP 120.113.178.88 (TW) as X-Forwarded-For
+[debug] Using fake IP 120.113.10.0 (TW) as X-Forwarded-For
+WARNING: [Mojevideo] unable to extract video id; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U
