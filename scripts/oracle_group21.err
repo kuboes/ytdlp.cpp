@@ -1,0 +1,13 @@
+[debug] Using fake IP 78.64.55.49 (SE) as X-Forwarded-For
+[debug] Using fake IP 6.52.97.48 (US) as X-Forwarded-For
+[debug] Using fake IP 6.172.188.136 (US) as X-Forwarded-For
+[debug] Using fake IP 117.217.228.210 (IN) as X-Forwarded-For
+[debug] Using fake IP 53.155.233.58 (DE) as X-Forwarded-For
+[debug] Using fake IP 79.53.180.221 (IT) as X-Forwarded-For
+[debug] Using fake IP 53.100.227.16 (DE) as X-Forwarded-For
+[debug] Saving digitalconcerthall.tokens to cache
+[debug] Saving digitalconcerthall.tokens to cache
+[debug] Saving digitalconcerthall.tokens to cache
+[debug] [dangalplay] Setting login region to "IN"
+[debug] [dangalplay:season] Setting login region to "IN"
+WARNING: [DetikEmbed] unable to extract keywords; please report this issue on  https://github.com/yt-dlp/yt-dlp/issues?q= , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U

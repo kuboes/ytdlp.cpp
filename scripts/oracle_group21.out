@@ -1,0 +1,2104 @@
+[DPlay] Extracting URL: https://www.dplay.se/videos/nugammalt-77-handelser-som-format-sverige/nugammalt-77-handelser-som-format-sverige-101
+=== dplay_se ===
+{
+ "__x_forwarded_for_ip": "78.64.55.49",
+ "creator": "Kanal 5",
+ "description": "DPlay desc",
+ "display_id": "nugammalt-77-handelser-som-format-sverige/nugammalt-77-handelser-som-format-sverige-101",
+ "duration": 2649.856,
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "http_headers": {
+  "referer": "dplay.se"
+ },
+ "id": "13628",
+ "season_number": 1,
+ "series": "Nugammalt - 77 händelser som format Sverige",
+ "subtitles": {},
+ "tags": [
+  "history",
+  "sweden"
+ ],
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/dplay/thumb.jpg",
+   "width": 640
+  }
+ ],
+ "timestamp": 1365415200,
+ "title": "Svensken lär sig njuta av livet"
+}
+[GoDiscovery] Extracting URL: https://go.discovery.com/video/in-the-eye-of-the-storm-discovery-atve-us/trapped-in-a-twister
+=== dplay_go ===
+{
+ "__x_forwarded_for_ip": "6.52.97.48",
+ "creator": "Discovery",
+ "description": "Twisters destroy Midwest towns.",
+ "display_id": "in-the-eye-of-the-storm-discovery-atve-us/trapped-in-a-twister",
+ "duration": 2490.237,
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "http_headers": {
+  "referer": ""
+ },
+ "id": "5352642",
+ "season_number": 1,
+ "series": "In The Eye Of The Storm",
+ "subtitles": {},
+ "tags": [],
+ "thumbnails": [
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/dplay/go-thumb.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1721037600,
+ "title": "Trapped in a Twister"
+}
+[DiscoveryPlus] Extracting URL: https://www.discoveryplus.com/video/property-brothers-forever-home/food-and-family
+=== dplay_plus_us ===
+{
+ "__x_forwarded_for_ip": "6.172.188.136",
+ "creator": "Discovery",
+ "description": "Twisters destroy Midwest towns.",
+ "display_id": "property-brothers-forever-home/food-and-family",
+ "duration": 2490.237,
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "http_headers": {
+  "referer": ""
+ },
+ "id": "5352642",
+ "season_number": 1,
+ "series": "In The Eye Of The Storm",
+ "subtitles": {},
+ "tags": [],
+ "thumbnails": [
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/dplay/go-thumb.jpg",
+   "width": 1280
+  }
+ ],
+ "timestamp": 1721037600,
+ "title": "Trapped in a Twister"
+}
+[DiscoveryPlusIndia] Extracting URL: https://www.discoveryplus.in/videos/how-do-they-do-it/fugu-and-more?seasonId=8&type=EPISODE
+=== dplay_plus_in ===
+{
+ "__x_forwarded_for_ip": "117.217.228.210",
+ "creator": "Discovery Channel",
+ "description": "The Japanese catch the deadliest fish.",
+ "display_id": "how-do-they-do-it/fugu-and-more",
+ "duration": 1319.32,
+ "episode_number": 2,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "http_headers": {
+  "referer": "https://www.discoveryplus.in/"
+ },
+ "id": "27104",
+ "season_number": 8,
+ "series": "How Do They Do It?",
+ "subtitles": {},
+ "tags": [],
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/dplay/in-thumb.jpg",
+   "width": 640
+  }
+ ],
+ "timestamp": 1582279200,
+ "title": "Fugu and More"
+}
+[DiscoveryNetworksDe] Extracting URL: https://dmax.de/sendungen/goldrausch-in-australien/german-gold
+=== dplay_de ===
+{
+ "__x_forwarded_for_ip": "53.155.233.58",
+ "categories": [
+  "Gold",
+  "Schatzsucher"
+ ],
+ "creator": "DMAX",
+ "description": "DMAX desc",
+ "display_id": "goldrausch-in-australien/german-gold",
+ "duration": 2648.0,
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "http_headers": {
+  "referer": ""
+ },
+ "id": "4756322",
+ "season_number": 5,
+ "series": "Goldrausch in Australien",
+ "subtitles": {},
+ "tags": [
+  "goldrausch"
+ ],
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/dplay/de-thumb.jpg",
+   "width": 640
+  }
+ ],
+ "timestamp": 1684317600,
+ "title": "German Gold"
+}
+[DiscoveryPlusItaly] Extracting URL: https://www.discoveryplus.com/it/video/i-signori-della-neve/stagione-2-episodio-1-i-preparativi
+=== dplay_it ===
+{
+ "__x_forwarded_for_ip": "79.53.180.221",
+ "creator": "DMAX",
+ "description": "DMAX desc",
+ "display_id": "i-signori-della-neve/stagione-2-episodio-1-i-preparativi",
+ "duration": 2648.0,
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dplay/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/dplay/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/dplay/index.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dplay/index.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "http_headers": {
+  "referer": ""
+ },
+ "id": "4756322",
+ "season_number": 5,
+ "series": "Goldrausch in Australien",
+ "subtitles": {},
+ "tags": [
+  "goldrausch"
+ ],
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/dplay/de-thumb.jpg",
+   "width": 640
+  }
+ ],
+ "timestamp": 1684317600,
+ "title": "German Gold"
+}
+[DiscoveryPlusItalyShow] Extracting URL: https://www.discoveryplus.it/programmi/deal-with-it-stai-al-gioco
+=== dplay_it_show ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "111",
+   "ie_key": "DPlay",
+   "url": "https://www.discoveryplus.it/videos/deal-with-it-show/episode-one"
+  },
+  {
+   "_type": "url",
+   "id": "222",
+   "ie_key": "DPlay",
+   "url": "https://www.discoveryplus.it/videos/deal-with-it-show/episode-two"
+  },
+  {
+   "_type": "url",
+   "id": "111",
+   "ie_key": "DPlay",
+   "url": "https://www.discoveryplus.it/videos/deal-with-it-show/episode-one"
+  },
+  {
+   "_type": "url",
+   "id": "222",
+   "ie_key": "DPlay",
+   "url": "https://www.discoveryplus.it/videos/deal-with-it-show/episode-two"
+  }
+ ],
+ "id": "deal-with-it-stai-al-gioco"
+}
+[DiscoveryPlusIndiaShow] Extracting URL: https://www.discoveryplus.in/show/how-do-they-do-it
+=== dplay_in_show ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "333",
+   "ie_key": "DiscoveryPlusIndia",
+   "url": "https://www.discoveryplus.in/videos/how-do-they-do-it/fugu-and-more"
+  }
+ ],
+ "id": "how-do-they-do-it"
+}
+[dailymotion] Extracting URL: https://www.dailymotion.com/video/x5kesuj_office-christmas-party-review
+=== dm_video ===
+{
+ "age_limit": 0,
+ "description": "Office Christmas Party Review",
+ "duration": 187,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dm/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dm/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dm/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dm/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "format_id": "http-480",
+   "url": "https://cdn.example.com/dm/video480.mp4"
+  }
+ ],
+ "id": "x5kesuj",
+ "is_live": null,
+ "like_count": 42,
+ "subtitles": {
+  "en": [
+   {
+    "url": "https://cdn.example.com/dm/en.vtt"
+   }
+  ]
+ },
+ "tags": [
+  "comedy",
+  "review"
+ ],
+ "thumbnails": [
+  {
+   "height": 720,
+   "id": "720",
+   "url": "https://cdn.example.com/dm/poster720.jpg"
+  },
+  {
+   "height": 360,
+   "id": "360",
+   "url": "https://cdn.example.com/dm/thumb360.jpg"
+  }
+ ],
+ "timestamp": 1493651285,
+ "title": "Office Christmas Party Review",
+ "uploader": "Deadline",
+ "uploader_id": "x1xm8ri",
+ "view_count": 1000
+}
+[dailymotion:playlist] Extracting URL: https://www.dailymotion.com/playlist/xv4bw
+=== dm_playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "xaaa111",
+   "ie_key": "Dailymotion",
+   "url": "https://www.dailymotion.com/video/xaaa111"
+  },
+  {
+   "_type": "url",
+   "id": "xbbb222",
+   "ie_key": "Dailymotion",
+   "url": "https://www.dailymotion.com/video/xbbb222"
+  }
+ ],
+ "id": "xv4bw"
+}
+[dailymotion:search] Extracting URL: https://www.dailymotion.com/search/king of turtles/videos
+=== dm_search ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "xccc333",
+   "ie_key": "Dailymotion",
+   "url": "https://www.dailymotion.com/video/xccc333"
+  },
+  {
+   "_type": "url",
+   "id": "xddd444",
+   "ie_key": "Dailymotion",
+   "url": "https://www.dailymotion.com/video/xddd444"
+  }
+ ],
+ "id": "king of turtles",
+ "title": "king of turtles"
+}
+[dailymotion:user] Extracting URL: https://www.dailymotion.com/user/nqtv
+=== dm_user ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "id": "xeee555",
+   "ie_key": "Dailymotion",
+   "url": "https://www.dailymotion.com/video/xeee555"
+  }
+ ],
+ "id": "nqtv"
+}
+[3sat] Extracting URL: https://www.3sat.de/dokumentation/reise/traumziele-suedostasiens-die-philippinen-und-vietnam-102.html
+=== dreisat ===
+{
+ "__x_forwarded_for_ip": "53.100.227.16",
+ "chapters": [
+  {
+   "start_time": 120.5,
+   "title": "Chapter 2"
+  }
+ ],
+ "description": "Dreisat desc",
+ "duration": 2625.0,
+ "episode": "Traumziele Südostasiens (1/2): Die Philippinen und Vietnam",
+ "episode_id": "POS_cc7ff51c-98cf-4d12-b99d-f7a551de1c95",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "format_note": "main",
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "deu",
+   "language_preference": 10,
+   "manifest_url": "https://cdn.example.com/3sat/index.m3u8",
+   "preference": -1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/3sat/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "format_note": "main",
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "deu",
+   "language_preference": 10,
+   "manifest_url": "https://cdn.example.com/3sat/index.m3u8",
+   "preference": -1,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/3sat/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "filesize": 123456,
+   "format_id": "http-http",
+   "format_note": "main",
+   "height": 720,
+   "language": "deu",
+   "language_preference": 10,
+   "preference": -1,
+   "tbr": 720,
+   "url": "https://cdn.example.com/3sat/video_720k_720.mp4",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "231124_traumziele_philippinen_und_vietnam_dokreise",
+ "season": "Season 1",
+ "season_id": "season-uuid-1",
+ "season_number": 1,
+ "series": "Traumziele",
+ "series_id": "series-uuid-1",
+ "subtitles": {
+  "deu": [
+   {
+    "url": "https://cdn.example.com/3sat/de.vtt"
+   }
+  ]
+ },
+ "thumbnails": [
+  {
+   "height": 432,
+   "id": "768x432",
+   "preference": 0,
+   "url": "https://cdn.example.com/3sat/thumb768.jpg",
+   "width": 768
+  },
+  {
+   "id": "original",
+   "preference": 1,
+   "url": "https://cdn.example.com/3sat/thumb-orig.jpg"
+  }
+ ],
+ "timestamp": 1747908000,
+ "title": "Traumziele Südostasiens (1/2): Die Philippinen und Vietnam"
+}
+[Duoplay] Extracting URL: https://duoplay.ee/10162/morvad-mannikulas?ep=8
+=== duoplay_episode ===
+{
+ "cast": [
+  "Alfred Molina",
+  "Rossif Sutherland"
+ ],
+ "description": "Duoplay desc",
+ "episode": "Timukas, teine osa",
+ "episode_id": "8",
+ "episode_number": 8,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/duoplay/index.m3u8?s=duoplay-session-1",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/duoplay/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/duoplay/index.m3u8?s=duoplay-session-1",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/duoplay/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "10162_8",
+ "release_year": 2022,
+ "season_number": 1,
+ "series": "Mõrvad Männikülas",
+ "series_id": "10162",
+ "thumbnail": "https://cdn.example.com/duoplay/thumb.jpg",
+ "timestamp": 1737829800,
+ "title": "Timukas, teine osa"
+}
+[Duoplay] Extracting URL: https://duoplay.ee/7573/estonia-27-aastat-vastamata-kusimusi
+=== duoplay_movie ===
+{
+ "cast": [
+  "Actor One",
+  "Actor Two"
+ ],
+ "description": "Movie desc",
+ "episode_id": "0",
+ "episode_number": 0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/duoplay/index.m3u8?s=duoplay-session-1",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/duoplay/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/duoplay/index.m3u8?s=duoplay-session-1",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/duoplay/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "7573",
+ "release_year": 2021,
+ "season_number": 0,
+ "series": "Estonia - 27 aastat vastamata küsimusi",
+ "series_id": "7573",
+ "thumbnail": "https://cdn.example.com/duoplay/mthumb.jpg",
+ "timestamp": 1759082400,
+ "title": "Estonia - 27 aastat vastamata küsimusi"
+}
+[DigitalConcertHall] Logging in
+[DigitalConcertHall] Your access token has been cached to disk. To use the cached token next time, pass  --username cache  along with any password
+[DigitalConcertHall] Extracting URL: https://www.digitalconcerthall.com/en/concert/53201
+=== dch_concert ===
+{
+ "_type": "playlist",
+ "album_artists": [
+  "Members of the Berliner Philharmoniker",
+  "Simon Rössler"
+ ],
+ "entries": [
+  {
+   "album_artists": [
+    "Members of the Berliner Philharmoniker",
+    "Simon Rössler"
+   ],
+   "chapters": [
+    {
+     "end_time": 100,
+     "start_time": 0,
+     "title": "Start"
+    },
+    {
+     "end_time": 150,
+     "start_time": 100,
+     "title": "Part 2"
+    }
+   ],
+   "composer": "Kurt Weill",
+   "description": "One desc",
+   "duration": 2798,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/dch/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/dch/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/dch/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/dch/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "53201-1",
+   "thumbnail": "https://images.digitalconcerthall.com/cms/thumbnails/t_0x0.jpg",
+   "timestamp": 1624548600,
+   "title": "[Magic Night]"
+  }
+ ],
+ "id": "53201",
+ "thumbnail": "https://images.digitalconcerthall.com/cms/thumbnails/t_0x0.jpg",
+ "title": "[Magic Night]"
+}
+[DigitalConcertHall] Logging in
+[DigitalConcertHall] Your access token has been cached to disk. To use the cached token next time, pass  --username cache  along with any password
+[DigitalConcertHall] Extracting URL: https://www.digitalconcerthall.com/en/film/388
+=== dch_film ===
+{
+ "_type": "playlist",
+ "album_artists": [
+  "Frank Peter Zimmermann"
+ ],
+ "entries": [
+  {
+   "album_artists": [
+    "Frank Peter Zimmermann"
+   ],
+   "chapters": null,
+   "composer": null,
+   "description": "Film desc",
+   "duration": 3600,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/dch/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/dch/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/dch/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/dch/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "388",
+   "thumbnail": "https://images.digitalconcerthall.com/cms/thumbnails/f_0x0.jpg",
+   "timestamp": 1657785600,
+   "title": "The Berliner Philharmoniker and Frank Peter Zimmermann"
+  }
+ ],
+ "id": "388",
+ "thumbnail": "https://images.digitalconcerthall.com/cms/thumbnails/f_0x0.jpg",
+ "title": "The Berliner Philharmoniker and Frank Peter Zimmermann"
+}
+[DigitalConcertHall] Logging in
+[DigitalConcertHall] Your access token has been cached to disk. To use the cached token next time, pass  --username cache  along with any password
+[DigitalConcertHall] Extracting URL: https://www.digitalconcerthall.com/en/work/53785-1
+=== dch_work ===
+{
+ "_type": "playlist",
+ "album_artists": [
+  "Berliner Philharmoniker",
+  "Kirill Petrenko"
+ ],
+ "entries": [
+  {
+   "album_artists": [
+    "Berliner Philharmoniker",
+    "Kirill Petrenko"
+   ],
+   "chapters": null,
+   "composer": "Mendelssohn",
+   "description": "Work 1 desc",
+   "duration": 1000,
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/dch/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/dch/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/dch/index.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/dch/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "53785-1",
+   "thumbnail": "https://images.digitalconcerthall.com/cms/thumbnails/t_0x0.jpg",
+   "timestamp": 1624548600,
+   "title": "Work 1"
+  }
+ ],
+ "id": "53785",
+ "thumbnail": "https://images.digitalconcerthall.com/cms/thumbnails/t_0x0.jpg",
+ "title": "Kirill Petrenko conducts Mendelssohn and Shostakovich"
+}
+[dangalplay] Extracting URL: https://www.dangalplay.com/shows/kitani-mohabbat-hai-season-2/kitani-mohabbat-hai-season-2-ep-number-01
+=== dangal_episode ===
+{
+ "display_id": "kitani-mohabbat-hai-season-2-ep-number-01",
+ "duration": 2325,
+ "episode": "EP 1 | KITANI MOHABBAT HAI SEASON 2",
+ "episode_number": 1,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/dangal/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/dangal/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/dangal/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/dangal/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "647c61dc1e7171310dcd49b4",
+ "release_timestamp": 1262304000,
+ "season_number": 2,
+ "series": "Season 2",
+ "series_id": "645c9ea41e717158ca574966",
+ "subtitles": {},
+ "title": "EP 1 | KITANI MOHABBAT HAI SEASON 2"
+}
+[dangalplay:season] Extracting URL: https://www.dangalplay.com/shows/kitani-mohabbat-hai-season-1
+=== dangal_season ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "display_id": "kitani-mohabbat-hai-season-2-ep-number-01",
+   "duration": 2325,
+   "episode": "EP 1",
+   "episode_number": 1,
+   "id": "647c61dc1e7171310dcd49b4",
+   "ie_key": "DangalPlay",
+   "release_timestamp": 1262304000,
+   "season_number": 1,
+   "series": "Season 2",
+   "series_id": "645c9ea41e717158ca574966",
+   "title": "EP 1 | KITANI MOHABBAT HAI SEASON 2",
+   "url": "https://www.dangalplay.com/shows/kitani-mohabbat-hai-season-1/kitani-mohabbat-hai-season-2-ep-number-01"
+  },
+  {
+   "_type": "url",
+   "display_id": "kitani-mohabbat-hai-season-2-ep-number-02",
+   "duration": 2400,
+   "episode": "EP 2",
+   "episode_number": 2,
+   "id": "647c61dc1e7171310dcd49b5",
+   "ie_key": "DangalPlay",
+   "release_timestamp": 1262390400,
+   "season_number": 1,
+   "series": "Season 2",
+   "series_id": "645c9ea41e717158ca574966",
+   "title": "EP 2 | KITANI MOHABBAT HAI SEASON 2",
+   "url": "https://www.dangalplay.com/shows/kitani-mohabbat-hai-season-1/kitani-mohabbat-hai-season-2-ep-number-02"
+  },
+  {
+   "_type": "url",
+   "display_id": "kitani-mohabbat-hai-season-2-ep-number-01",
+   "duration": 2325,
+   "episode": "EP 1",
+   "episode_number": 1,
+   "id": "647c61dc1e7171310dcd49b4",
+   "ie_key": "DangalPlay",
+   "release_timestamp": 1262304000,
+   "season_number": 1,
+   "series": "Season 2",
+   "series_id": "645c9ea41e717158ca574966",
+   "title": "EP 1 | KITANI MOHABBAT HAI SEASON 2",
+   "url": "https://www.dangalplay.com/shows/kitani-mohabbat-hai-season-1/kitani-mohabbat-hai-season-2-ep-number-01"
+  },
+  {
+   "_type": "url",
+   "display_id": "kitani-mohabbat-hai-season-2-ep-number-02",
+   "duration": 2400,
+   "episode": "EP 2",
+   "episode_number": 2,
+   "id": "647c61dc1e7171310dcd49b5",
+   "ie_key": "DangalPlay",
+   "release_timestamp": 1262390400,
+   "season_number": 1,
+   "series": "Season 2",
+   "series_id": "645c9ea41e717158ca574966",
+   "title": "EP 2 | KITANI MOHABBAT HAI SEASON 2",
+   "url": "https://www.dangalplay.com/shows/kitani-mohabbat-hai-season-1/kitani-mohabbat-hai-season-2-ep-number-02"
+  }
+ ],
+ "id": "kitani-mohabbat-hai-season-1"
+}
+[Dropout] Extracting URL: https://watch.dropout.tv/game-changer/season:2/videos/yes-or-no
+=== dropout ===
+{
+ "_type": "url_transparent",
+ "description": "Dropout desc",
+ "display_id": "yes-or-no",
+ "episode": "Yes or No",
+ "episode_number": 6,
+ "id": "738153",
+ "ie_key": "VHXEmbed",
+ "release_date": "20200508",
+ "season_number": 2,
+ "series": "Game Changer",
+ "thumbnail": "https://vhx.imgix.net/dropout/thumb.jpg",
+ "title": "Yes or No",
+ "url": "https://embed.vhx.tv/videos/738153?autoplay=1#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Fwatch.dropout.tv%22%7D"
+}
+[DropoutSeason] Extracting URL: https://watch.dropout.tv/dimension-20-fantasy-high/season:1
+=== dropout_season ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Dropout",
+   "url": "https://watch.dropout.tv/game-changer/season:2/videos/yes-or-no"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Dropout",
+   "url": "https://watch.dropout.tv/game-changer/season:2/videos/no-or-yes"
+  }
+ ],
+ "id": "dimension-20-fantasy-high-season-1",
+ "title": "Dimension 20 Fantasy High - Season 1"
+}
+=== detik_video ===
+[
+ {
+  "description": "LD desc",
+  "display_id": "846189",
+  "duration": 83,
+  "formats": [
+   {
+    "acodec": "mp4a.40.2",
+    "dynamic_range": null,
+    "ext": "mp4",
+    "format_id": "800",
+    "format_index": null,
+    "fps": null,
+    "has_drm": false,
+    "height": 360,
+    "manifest_url": "https://cdn.example.com/detik/index.m3u8",
+    "preference": null,
+    "protocol": "m3u8_native",
+    "quality": null,
+    "tbr": 800.0,
+    "url": "https://cdn.example.com/detik/low.m3u8",
+    "vcodec": "avc1.4d401e",
+    "width": 640
+   },
+   {
+    "acodec": "mp4a.40.2",
+    "dynamic_range": null,
+    "ext": "mp4",
+    "format_id": "2500",
+    "format_index": null,
+    "fps": null,
+    "has_drm": false,
+    "height": 720,
+    "manifest_url": "https://cdn.example.com/detik/index.m3u8",
+    "preference": null,
+    "protocol": "m3u8_native",
+    "quality": null,
+    "tbr": 2500.0,
+    "url": "https://cdn.example.com/detik/high.m3u8",
+    "vcodec": "avc1.64001f",
+    "width": 1280
+   }
+  ],
+  "id": "846189",
+  "release_timestamp": 1662869995,
+  "subtitles": {},
+  "tags": [
+   "raja charles",
+   " raja charles iii"
+  ],
+  "thumbnail": "https://cdn.example.com/detik/thumb2.jpg",
+  "thumbnails": [
+   {
+    "url": "https://cdn.example.com/detik/thumb.jpg"
+   }
+  ],
+  "timestamp": 1662890400,
+  "title": "LD title",
+  "uploader": "REUTERS "
+ }
+]
+=== detik_flowplayer ===
+[
+ {
+  "description": "LD desc 2",
+  "display_id": "290482",
+  "formats": [
+   {
+    "acodec": "mp4a.40.2",
+    "dynamic_range": null,
+    "ext": "mp4",
+    "format_id": "800",
+    "format_index": null,
+    "fps": null,
+    "has_drm": false,
+    "height": 360,
+    "manifest_url": "https://cdn.example.com/detik/flow.m3u8",
+    "preference": null,
+    "protocol": "m3u8_native",
+    "quality": null,
+    "tbr": 800.0,
+    "url": "https://cdn.example.com/detik/low.m3u8",
+    "vcodec": "avc1.4d401e",
+    "width": 640
+   },
+   {
+    "acodec": "mp4a.40.2",
+    "dynamic_range": null,
+    "ext": "mp4",
+    "format_id": "2500",
+    "format_index": null,
+    "fps": null,
+    "has_drm": false,
+    "height": 720,
+    "manifest_url": "https://cdn.example.com/detik/flow.m3u8",
+    "preference": null,
+    "protocol": "m3u8_native",
+    "quality": null,
+    "tbr": 2500.0,
+    "url": "https://cdn.example.com/detik/high.m3u8",
+    "vcodec": "avc1.64001f",
+    "width": 1280
+   }
+  ],
+  "id": "flow-id-99",
+  "subtitles": {},
+  "thumbnail": "https://cdn.example.com/detik/flowthumb.jpg",
+  "thumbnails": [
+   {
+    "url": "https://cdn.example.com/detik/fthumb.jpg"
+   }
+  ],
+  "timestamp": 1662890400,
+  "title": "LD title 2"
+ }
+]

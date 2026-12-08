@@ -239,6 +239,7 @@ void register_group17_extractors(std::vector<std::shared_ptr<InfoExtractor>>& ou
 void register_group18_extractors(std::vector<std::shared_ptr<InfoExtractor>>& out);
 void register_group19_extractors(std::vector<std::shared_ptr<InfoExtractor>>& out);
 void register_group20_extractors(std::vector<std::shared_ptr<InfoExtractor>>& out);
+void register_group21_extractors(std::vector<std::shared_ptr<InfoExtractor>>& out);
 
 std::vector<std::shared_ptr<InfoExtractor>> all_extractors() {
     static std::vector<std::shared_ptr<InfoExtractor>> kExtractors = [] {
@@ -263,6 +264,7 @@ std::vector<std::shared_ptr<InfoExtractor>> all_extractors() {
         register_group18_extractors(out);
         register_group19_extractors(out);
         register_group20_extractors(out);
+        register_group21_extractors(out);
         return out;
     }();
     return kExtractors;
