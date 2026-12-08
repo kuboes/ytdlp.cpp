@@ -1,0 +1,2388 @@
+[KompasVideo] Extracting URL: https://video.kompas.com/watch/164474/kim-jong-un-siap-kirim-nuklir-lawan-as-dan-korsel
+=== kompas ===
+{
+ "categories": [
+  "news"
+ ],
+ "description": "Kompas video desc",
+ "display_id": "kim-jong-un-siap-kirim-nuklir-lawan-as-dan-korsel",
+ "duration": 85.066667,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/kompas/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/kompas/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/kompas/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/kompas/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "height": 720,
+   "url": "https://cdn.example.com/kompas/video.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "164474",
+ "subtitles": {},
+ "tags": [
+  "news",
+  "politics"
+ ],
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/kompas/thumb2.jpg"
+  }
+ ],
+ "title": "Kim Jong Un Siap Kirim Nuklir Lawan AS dan Korsel",
+ "uploader_id": "9262bf2590d558736cac4fff7978fcb1"
+}
+[VTM] Extracting URL: https://vtm.be/gast-vernielt-genkse-hotelkamer~ve7534523-279f-4b4d-a5c9-a33ffdbe23e1
+=== vtm ===
+{
+ "channel": "VTM",
+ "channel_id": "867",
+ "description": "VTM desc",
+ "duration": 74,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vtm/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vtm/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vtm/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vtm/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/vtm/video_720.mp4"
+  }
+ ],
+ "genres": [
+  "Documentaries"
+ ],
+ "id": "192445",
+ "is_live": false,
+ "release_timestamp": 1611060180,
+ "series": "Op Interventie",
+ "series_id": "2658",
+ "tags": [
+  "news",
+  "hotel"
+ ],
+ "thumbnail": "https://images.mychannels.video/imgix/thumb.jpg",
+ "title": "Gast vernielt Genkse hotelkamer",
+ "uploader": "VTM",
+ "uploader_id": "74"
+}
+[Medialaan] Extracting URL: https://mychannels.video/embed/193993
+=== medialaan ===
+{
+ "channel": "BN DeStem",
+ "channel_id": "418",
+ "description": "In een nieuwe Gegenpressing video bespreken Yadran Blanco en Dennis Kas het nieuws omrent NAC.",
+ "duration": 238,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/vtm/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/vtm/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/vtm/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/vtm/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/vtm/video_720.mp4"
+  }
+ ],
+ "genres": [
+  "Sports"
+ ],
+ "id": "193993",
+ "is_live": false,
+ "release_timestamp": 1611663540,
+ "series": "Korte Reportage",
+ "series_id": "972",
+ "tags": [
+  "nac",
+  "voetbal"
+ ],
+ "thumbnail": "https://images.mychannels.video/imgix/thumb.jpg",
+ "title": "De terugkeer van Ally de Aap en wie vertrekt er nog bij NAC?",
+ "uploader": "BN De Stem",
+ "uploader_id": "26"
+}
+[radiocanada] Extracting URL: http://ici.radio-canada.ca/widgets/mediaconsole/medianet/7184272
+=== radiocanada ===
+{
+ "__x_forwarded_for_ip": "99.224.252.112",
+ "description": "Images des caméras de surveillance fournies par la GRC",
+ "duration": 120,
+ "episode_number": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/rc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/rc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/rc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/rc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "7184272",
+ "season_number": null,
+ "series": null,
+ "subtitles": {
+  "fr": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/rc/fr.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/rc/thumb.jpg",
+ "title": "Le parcours du tireur capté sur vidéo",
+ "upload_date": "20141023"
+}
+[radiocanada:audiovideo] Extracting URL: http://ici.radio-canada.ca/audio-video/media-7527184/barack-obama-au-vietnam
+=== radiocanada_audiovideo ===
+{
+ "_type": "url",
+ "url": "radiocanada:medianet:7527184"
+}
+[tou.tv] Extracting URL: http://ici.tou.tv/garfield-tout-court/S2015E17
+=== toutv ===
+{
+ "__x_forwarded_for_ip": "99.224.83.23",
+ "description": "La photo de famille 2",
+ "duration": 1500,
+ "episode": "Épisode 17",
+ "episode_number": 17,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/rc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/rc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/rc/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/rc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "122017",
+ "season": "Saison 2015",
+ "season_number": 2015,
+ "series": "Garfield tout court",
+ "subtitles": {
+  "fr": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/rc/fr.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/toutv/thumb.jpg",
+ "title": "Saison 2015 Épisode 17",
+ "upload_date": "20141023"
+}
+[Popcorntimes] Extracting URL: https://popcorntimes.tv/de/m/A1XCFvz/haensel-und-gretel-opera-fantasy
+=== popcorntimes ===
+{
+ "creator": "John Paul",
+ "description": "A fairy tale opera film.",
+ "display_id": "haensel-und-gretel-opera-fantasy",
+ "duration": 4260,
+ "height": 540,
+ "http_headers": {
+  "Referer": "https://popcorntimes.tv/de/m/A1XCFvz/haensel-und-gretel-opera-fantasy"
+ },
+ "id": "A1XCFvz",
+ "release_date": "19541009",
+ "tbr": 5380,
+ "thumbnail": "https://cdn.example.com/popcorn/preview.jpg",
+ "title": "Hänsel und Gretel",
+ "url": "https://cdn.example.com/popcorn/haensel.mp4",
+ "width": 720
+}
+[NZOnScreen] Extracting URL: https://www.nzonscreen.com/title/shoop-shoop-diddy-wop-cumma-cumma-wang-dang-1982
+=== nzonscreen ===
+{
+ "alt_title": "Shoop Shoop Diddy Wop Cumma Cumma Wang Dang | Music Video",
+ "description": "Monte Video desc",
+ "display_id": "shoop-shoop-diddy-wop-cumma-cumma-wang-dang-1982",
+ "duration": 158.0,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize_approx": 10485760.0,
+   "format_id": "lo",
+   "height": null,
+   "quality": 0,
+   "url": "https://cdn.example.com/nz/lo.mp4",
+   "width": null
+  },
+  {
+   "ext": "mp4",
+   "filesize_approx": 157286400.0,
+   "format_id": "hi",
+   "height": null,
+   "quality": 1,
+   "url": "https://cdn.example.com/nz/hi.mp4",
+   "width": null
+  }
+ ],
+ "http_headers": {
+  "Origin": "https://www.nzonscreen.com/",
+  "Referer": "https://www.nzonscreen.com/"
+ },
+ "id": "726ed6585c6bfb30",
+ "thumbnail": "https://www.nzonscreen.com/content/images/thumb.jpg",
+ "title": "Monte Video - \"Shoop Shoop, Diddy Wop\""
+}
+[Pinkbike] Extracting URL: http://www.pinkbike.com/video/402811/
+=== pinkbike ===
+{
+ "comment_count": 56,
+ "description": "Official release: www.redbull.ca/rupertwalker",
+ "duration": 100,
+ "formats": [
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/pinkbike/720.mp4"
+  },
+  {
+   "format_id": "480p",
+   "height": 480,
+   "url": "https://cdn.example.com/pinkbike/480.mp4"
+  }
+ ],
+ "id": "402811",
+ "location": "Victoria, British Columbia, Canada",
+ "thumbnail": "https://cdn.example.com/pinkbike/thumb.jpg",
+ "title": "Brandon Semenuk - RAW 100",
+ "upload_date": "20150406",
+ "uploader": "revelco",
+ "view_count": 1234
+}
+[on24] Extracting URL: https://event.on24.com/wcc/r/2197467/5DF57BE53237F36A43B478DD36277A84
+=== on24 ===
+{
+ "formats": [
+  {
+   "acodec": "wav",
+   "ext": "wav",
+   "format_id": "audio",
+   "language": "en",
+   "url": "https://event.on24.com/media/news/corporatevideo/events/audio.wav",
+   "vcodec": "none"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "ext": "mp4",
+   "format_id": "video",
+   "language": "en",
+   "url": "https://event.on24.com/media/news/corporatevideo/events/video.mp4",
+   "vcodec": "avc1.640020"
+  }
+ ],
+ "id": "2197467",
+ "timestamp": 1582149600,
+ "title": "Pearson Test of English General Teacher Training Guide",
+ "view_count": 42,
+ "webpage_url": "https://event.on24.com/wcc/r/2197467/5DF57BE53237F36A43B478DD36277A84"
+}
+[Mzaalo] Extracting URL: https://www.mzaalo.com/play/movie/c0958d9f-f90e-4503-a755-44358758921d/Jamun
+=== mzaalo ===
+{
+ "age_limit": 13,
+ "categories": [
+  "Drama"
+ ],
+ "description": "Jamun desc",
+ "duration": 5527,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "language": "hin",
+   "manifest_url": "https://cdn.example.com/mzaalo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mzaalo/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "language": "hin",
+   "manifest_url": "https://cdn.example.com/mzaalo/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mzaalo/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "c0958d9f-f90e-4503-a755-44358758921d",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "vtt",
+    "url": "https://cdn.example.com/mzaalo/en.vtt"
+   }
+  ]
+ },
+ "title": "Jamun"
+}
+[Expressen] Extracting URL: https://www.expressen.se/tv/ledare/ledarsnack/ledarsnack-om-arbetslosheten-bland-kvinnor-i-speciellt-utsatta-omraden/
+=== expressen ===
+{
+ "description": "Expressen desc",
+ "display_id": "ledarsnack-om-arbetslosheten-bland-kvinnor-i-speciellt-utsatta-omraden",
+ "duration": 788,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/exp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/exp/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/exp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/exp/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "ba90f5a9-78d1-4511-aa02-c177b9c99136",
+ "thumbnail": "https://cdn.example.com/exp/thumb.jpg",
+ "timestamp": 1526637600,
+ "title": "Ledarsnack: Om arbetslösheten"
+}
+[Monstercat] Extracting URL: https://www.monstercat.com/release/742779548009
+=== monstercat ===
+{
+ "_type": "playlist",
+ "album": "The Secret Language of Trees",
+ "album_artists": [
+  "BT"
+ ],
+ "entries": [
+  {
+   "album": "The Secret Language of Trees",
+   "album_artists": [
+    "BT"
+   ],
+   "artists": [
+    "BT"
+   ],
+   "ext": "mp3",
+   "id": "track-1",
+   "release_date": "20230711",
+   "thumbnail": "https://www.monstercat.com/release/742779548009/cover",
+   "title": "Track One",
+   "track": "Track One",
+   "track_number": 1,
+   "url": "https://www.monstercat.com/api/release/742779548009/track-stream/track-1"
+  },
+  {
+   "album": "The Secret Language of Trees",
+   "album_artists": [
+    "BT"
+   ],
+   "artists": [
+    "BT, Guest"
+   ],
+   "ext": "mp3",
+   "id": "track-2",
+   "release_date": "20230711",
+   "thumbnail": "https://www.monstercat.com/release/742779548009/cover",
+   "title": "Track Two",
+   "track": "Track Two",
+   "track_number": 2,
+   "url": "https://www.monstercat.com/api/release/742779548009/track-stream/track-2"
+  }
+ ],
+ "id": "742779548009",
+ "release_date": "20230711",
+ "thumbnail": "https://www.monstercat.com/release/742779548009/cover",
+ "title": "The Secret Language of Trees"
+}
+[PhilharmonieDeParis] Extracting URL: https://philharmoniedeparis.fr/fr/live/concert/1129666-danses-symphoniques
+=== pdp ===
+{
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/pdp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/pdp/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/pdp/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/pdp/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "1129666",
+ "thumbnail": "https://cdn.example.com/pdp/thumb.jpg",
+ "title": "Danses symphoniques"
+}
+[PhilharmonieDeParis] Extracting URL: https://philharmoniedeparis.fr/fr/live/concert/1032066-akademie-fur-alte-musik-berlin
+=== pdp_chapters ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/pdp/ch1.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/pdp/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/pdp/ch1.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/pdp/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "1032066-1",
+   "thumbnail": "https://cdn.example.com/pdp/ch1.jpg",
+   "title": "Chapter One"
+  },
+  {
+   "formats": [
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-800",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 360,
+     "manifest_url": "https://cdn.example.com/pdp/ch2.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 800.0,
+     "url": "https://cdn.example.com/pdp/low.m3u8",
+     "vcodec": "avc1.4d401e",
+     "width": 640
+    },
+    {
+     "acodec": "mp4a.40.2",
+     "dynamic_range": null,
+     "ext": "mp4",
+     "format_id": "hls-2500",
+     "format_index": null,
+     "fps": null,
+     "has_drm": false,
+     "height": 720,
+     "manifest_url": "https://cdn.example.com/pdp/ch2.m3u8",
+     "preference": null,
+     "protocol": "m3u8_native",
+     "quality": null,
+     "tbr": 2500.0,
+     "url": "https://cdn.example.com/pdp/high.m3u8",
+     "vcodec": "avc1.64001f",
+     "width": 1280
+    }
+   ],
+   "id": "1032066-2",
+   "thumbnail": "https://cdn.example.com/pdp/ch2.jpg",
+   "title": "Chapter Two"
+  }
+ ],
+ "id": "1032066",
+ "title": "Concert Chapters"
+}
+[rtl2] Extracting URL: http://www.rtl2.de/sendung/grip-das-motormagazin/folge/folge-203-0
+=== rtl2 ===
+{
+ "description": "RTL2 desc",
+ "duration": 1234,
+ "formats": [
+  {
+   "flash_version": "LNX 11,2,202,429",
+   "format_id": "rtmp",
+   "no_resume": true,
+   "page_url": "http://www.rtl2.de/sendung/grip-das-motormagazin/folge/folge-203-0",
+   "play_path": "mp4:mp4:grip/video.mp4",
+   "player_url": "https://www.rtl2.de/sites/default/modules/rtl2/jwplayer/jwplayer-7.6.0/jwplayer.flash.swf",
+   "quality": 1,
+   "rtmp_conn": [
+    "S:connect",
+    "O:1",
+    "NS:pageUrl:http://www.rtl2.de/sendung/grip-das-motormagazin/folge/folge-203-0",
+    "NB:fpad:0",
+    "NN:videoFunction:1",
+    "O:0"
+   ],
+   "url": "rtmp://cdn.example.com/ondemand/mp4:grip/video.mp4"
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/rtl2/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/rtl2/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/rtl2/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/rtl2/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "folge-203-0",
+ "thumbnail": "https://cdn.example.com/rtl2/thumb.jpg",
+ "title": "GRIP sucht den Sommerkönig"
+}
+[CNBCVideo] Extracting URL: https://www.cnbc.com/video/2023/12/07/mcdonalds-just-unveiled-cosmcsits-new-spinoff-brand.html
+=== cnbc ===
+{
+ "channel": "News Videos",
+ "creators": [
+  "Sean Conlon"
+ ],
+ "description": "CNBC desc",
+ "display_id": "mcdonalds-just-unveiled-cosmcsits-new-spinoff-brand",
+ "duration": 65,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/cnbc/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/cnbc/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/cnbc/master.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/cnbc/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "107344774",
+ "modified_timestamp": 1702029600,
+ "release_timestamp": 1701939600,
+ "thumbnail": "https://cdn.example.com/cnbc/thumb.jpg",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/cnbc/ld-thumb.jpg"
+  }
+ ],
+ "timestamp": 1701943200,
+ "title": "Here is a first look at McDonald's new spinoff brand, CosMc's"
+}
+[Gaskrank] Extracting URL: http://www.gaskrank.tv/tv/motorrad-fun/strike-einparken-durch-anfaenger-crash-mit-groesserem-flurschaden.htm
+=== gaskrank ===
+{
+ "average_rating": 4.5,
+ "categories": [
+  "motorrad-fun"
+ ],
+ "display_id": "strike-einparken-durch-anfaenger-crash-mit-groesserem-flurschaden",
+ "formats": [
+  {
+   "ext": "mp4",
+   "http_headers": {
+    "Referer": "http://www.gaskrank.tv/tv/motorrad-fun/strike-einparken-durch-anfaenger-crash-mit-groesserem-flurschaden.htm"
+   },
+   "url": "https://movies.gaskrank.tv/201601/26955-strike.mp4",
+   "vcodec": null
+  }
+ ],
+ "id": "201601/26955",
+ "subtitles": {},
+ "tags": [
+  "motorrad-fun"
+ ],
+ "thumbnail": "https://cdn.example.com/gaskrank/thumb.jpg",
+ "title": "Strike! Einparken können nur Männer",
+ "upload_date": "20170110",
+ "uploader_id": "Bikefun",
+ "uploader_url": "www.iomtt.com",
+ "view_count": 1234
+}
+[moviepilot] Extracting URL: https://www.moviepilot.de/movies/some-movie
+=== moviepilot ===
+{
+ "_type": "url_transparent",
+ "description": "Moviepilot desc",
+ "display_id": "some-movie",
+ "ie_key": "Dailymotion",
+ "title": "Moviepilot Trailer",
+ "url": "https://www.dailymotion.com/video/x5kesuj"
+}
+[startv] Extracting URL: https://www.startv.com.tr/dizi/cocuk/bolumler/3-bolum
+=== startv ===
+{
+ "description": "StarTV desc",
+ "display_id": "3-bolum",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/startv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/startv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/startv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/startv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "12345",
+ "thumbnail": "https://cdn.example.com/startv/thumb.jpg",
+ "timestamp": 1700000000,
+ "title": "StarTV title"
+}
+[StreetVoice] Extracting URL: https://streetvoice.com/skippylu/songs/123688/
+=== streetvoice ===
+{
+ "album": "Album One",
+ "comment_count": 5,
+ "description": "StreetVoice desc",
+ "duration": 270,
+ "formats": [
+  {
+   "abr": 128,
+   "ext": "mp3",
+   "format_id": "hls",
+   "protocol": "m3u8_native",
+   "tbr": 128,
+   "url": "https://cdn.example.com/sv/hls_file_.mp3.128k",
+   "vcodec": "none"
+  },
+  {
+   "abr": 128,
+   "ext": "mp3",
+   "format_id": "http",
+   "tbr": 128,
+   "url": "https://cdn.example.com/sv/file_.mp3.128k",
+   "vcodec": "none"
+  },
+  {
+   "abr": 128,
+   "ext": "mp3",
+   "format_id": "original",
+   "tbr": 128,
+   "url": "https://cdn.example.com/sv/file_original_.mp3.128k",
+   "vcodec": "none"
+  }
+ ],
+ "id": "123688",
+ "like_count": 50,
+ "repost_count": 3,
+ "thumbnail": "https://cdn.example.com/sv/thumb.jpg",
+ "timestamp": 1285236000,
+ "title": "流浪",
+ "track": "流浪",
+ "track_id": "123688",
+ "uploader": "Crispy脆樂團",
+ "uploader_id": "999",
+ "uploader_url": "https://streetvoice.com/skippylu/",
+ "view_count": 1000
+}
+[MirrorCoUK] Extracting URL: https://www.mirror.co.uk/tv/tv-news/love-island-fans-baffled-after-27163139
+=== mirrorcouk ===
+{
+ "_type": "url_transparent",
+ "display_id": "27163139",
+ "ie_key": "JWPlatform",
+ "url": "jwplatform:abc123"
+}
+[JWPlatform] Extracting URL: http://content.jwplatform.com/players/nPripu9l-ALJ3XQCI.js
+=== jwplatform ===
+{
+ "age_limit": null,
+ "alt_title": null,
+ "channel": null,
+ "description": "JW desc",
+ "duration": 60.0,
+ "episode_number": null,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/jw/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/jw/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/jw/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/jw/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "720p",
+   "height": 720,
+   "tbr": null,
+   "url": "https://cdn.example.com/jw/video.mp4",
+   "width": 1280
+  }
+ ],
+ "genre": null,
+ "id": "nPripu9l",
+ "release_year": null,
+ "season_number": null,
+ "subtitles": {
+  "English": [
+   {
+    "url": "https://cdn.example.com/jw/en.vtt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/jw/thumb.jpg",
+ "timestamp": null,
+ "title": "JW Title"
+}
+[NubilesPorn] Extracting URL: https://members.nubiles-porn.com/video/watch/165320/trying-to-focus-my-one-track-mind-s3e1
+=== nubilesporn ===
+{
+ "age_limit": 18,
+ "availability": "needs_auth",
+ "average_rating": 4.5,
+ "cast": [
+  "Performer One",
+  "Performer Two"
+ ],
+ "categories": [
+  "Category One",
+  "Category Two"
+ ],
+ "channel": "Younger Mommy",
+ "channel_id": "64",
+ "channel_url": "https://members.nubiles-porn.com/video/website/64",
+ "description": "Nubiles desc text",
+ "display_id": "trying-to-focus-my-one-track-mind-s3e1",
+ "episode_number": 1,
+ "formats": [
+  {
+   "ext": "mp4",
+   "http_headers": {
+    "Referer": "https://members.nubiles-porn.com/video/watch/165320/trying-to-focus-my-one-track-mind-s3e1"
+   },
+   "url": "https://cdn.example.com/nubiles/video.mp4",
+   "vcodec": null
+  }
+ ],
+ "id": "165320",
+ "like_count": 42,
+ "season_number": 3,
+ "series": "YoungerMommy",
+ "series_id": "64",
+ "tags": [],
+ "thumbnail": "https://images.nubiles-porn.com/videos/trying_to_focus_my_one_track_mind/samples/cover1280.jpg",
+ "timestamp": 1676160000,
+ "title": "Trying To Focus My One Track Mind - S3:E1"
+}
+[SportBox] Extracting URL: http://news.sportbox.ru/vdl/player/ci/211355
+=== sportbox ===
+{
+ "description": "LD desc",
+ "duration": 90,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/sportbox/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/sportbox/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/sportbox/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/sportbox/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "url": "https://cdn.example.com/sportbox/video.mp4"
+  }
+ ],
+ "id": "sb-123",
+ "thumbnail": "https://cdn.example.com/sportbox/poster.jpg",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/sportbox/ld.jpg"
+  }
+ ],
+ "timestamp": 1672567200,
+ "title": "LD title",
+ "view_count": 12345
+}
+[Meipai] Extracting URL: http://www.meipai.com/media/531697625
+=== meipai ===
+{
+ "creator": "Meipai Creator",
+ "description": "Meipai desc",
+ "duration": 90,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/meipai/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/meipai/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/meipai/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/meipai/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "531697625",
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnail": "https://cdn.example.com/meipai/thumb.jpg",
+ "timestamp": 1577872800,
+ "title": "Meipai title",
+ "view_count": 999
+}
+[Nuvid] Extracting URL: https://www.nuvid.com/video/12345
+=== nuvid ===
+{
+ "age_limit": 18,
+ "duration": 83,
+ "formats": [
+  {
+   "format_id": "360p",
+   "height": 360,
+   "url": "https://cdn.example.com/nuvid/360.mp4"
+  },
+  {
+   "format_id": "720p",
+   "height": 720,
+   "url": "https://cdn.example.com/nuvid/720.mp4"
+  }
+ ],
+ "id": "12345",
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/nuvid/t1.jpg"
+  },
+  {
+   "url": "https://cdn.example.com/nuvid/t2.jpg"
+  },
+  {
+   "preference": 1,
+   "url": "https://cdn.example.com/nuvid/poster.jpg"
+  }
+ ],
+ "title": "Nuvid title"
+}
+[ShemarooMe] Extracting URL: https://www.shemaroome.com/movies/dil-hai-tumhaara
+=== shemaroome ===
+{
+ "description": "Shemaroo desc text",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "http_headers": {
+    "stream_key": "shem-stream-key"
+   },
+   "manifest_url": "https://cdn.example.com/shem/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/shem/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "http_headers": {
+    "stream_key": "shem-stream-key"
+   },
+   "manifest_url": "https://cdn.example.com/shem/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/shem/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "dil-hai-tumhaara",
+ "release_date": "20200501",
+ "subtitles": {
+  "EN": [
+   {
+    "url": "https://cdn.example.com/shem/en.srt"
+   }
+  ]
+ },
+ "thumbnail": "https://cdn.example.com/shem/thumb.jpg",
+ "title": "Shemaroo title"
+}
+[Holodex] Extracting URL: https://holodex.net/watch/9kQ2GtvDV3s
+=== holodex_single ===
+{
+ "_type": "url",
+ "ie_key": "Youtube",
+ "url": "https://www.youtube.com/watch?v=9kQ2GtvDV3s"
+}
+[Holodex] Extracting URL: https://holodex.net/api/v2/playlist/123
+=== holodex_playlist ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "url": "9kQ2GtvDV3s"
+  },
+  {
+   "_type": "url",
+   "ie_key": "Youtube",
+   "url": "dQw4w9WgXcQ"
+  }
+ ],
+ "id": "123",
+ "title": "Holodex PL"
+}
+[Scrolller] Extracting URL: https://scrolller.com/a-helping-hand-1k9pxikxkw
+=== scrolller ===
+{
+ "age_limit": 0,
+ "formats": [
+  {
+   "height": 720,
+   "url": "https://cdn.example.com/scrolller/video.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "a-helping-hand-1k9pxikxkw",
+ "thumbnails": [
+  {
+   "height": 360,
+   "url": "https://cdn.example.com/scrolller/thumb.jpg",
+   "width": 640
+  }
+ ],
+ "title": "Scrolller title"
+}
+[MediaWorksNZVOD] Extracting URL: https://vodupload-api.mediaworks.nz/library/asset/published/VID00359
+=== mediaworksnz ===
+{
+ "channel": "Newshub",
+ "description": "MediaWorks desc",
+ "duration": 120.0,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mwnz/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mwnz/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mwnz/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mwnz/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "VID00359",
+ "subtitles": {},
+ "thumbnails": [
+  {
+   "url": "https://cdn.example.com/mwnz/t1.jpg"
+  },
+  {
+   "url": "https://cdn.example.com/mwnz/t2.jpg"
+  }
+ ],
+ "timestamp": 1577872800,
+ "title": "MediaWorks title"
+}
+[PornoVoisines] Extracting URL: http://www.pornovoisines.com/videos/show/919/recherche-appartement.html
+=== pornovoisines ===
+{
+ "age_limit": 18,
+ "average_rating": 4.5,
+ "categories": [
+  "Cat1",
+  "Cat2"
+ ],
+ "description": "PV desc",
+ "display_id": "recherche-appartement",
+ "duration": 600,
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/pv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/pv/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/pv/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/pv/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "bitrate": 1000,
+   "height": 720,
+   "url": "https://cdn.example.com/pv/720.mp4"
+  }
+ ],
+ "id": "919",
+ "subtitles": {
+  "fr": []
+ },
+ "thumbnail": "https://cdn.example.com/pv/thumb.jpg",
+ "title": "PV title",
+ "upload_date": "20200102",
+ "view_count": 1234
+}
+[Streamable] Extracting URL: https://streamable.com/abc123
+=== streamable ===
+{
+ "description": "Streamable desc",
+ "duration": 60.0,
+ "formats": [
+  {
+   "acodec": "aac",
+   "filesize": 12345,
+   "format_id": "mp4",
+   "fps": 30,
+   "height": 720,
+   "url": "https://cdn.example.com/streamable/video.mp4",
+   "vbr": 2.0,
+   "vcodec": "h264",
+   "width": 1280
+  }
+ ],
+ "id": "abc123",
+ "thumbnail": "https://cdn.example.com/streamable/thumb.jpg",
+ "timestamp": 1700000000.0,
+ "title": "Streamable reddit title",
+ "uploader": "streamuser",
+ "view_count": 100
+}
+[GoPro] Extracting URL: https://gopro.com/v/ZNVvED8QDzR5V
+=== gopro ===
+{
+ "artist": "Artist One",
+ "duration": 60,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "1080p",
+   "format_note": "High",
+   "height": 1080,
+   "url": "https://cdn.example.com/gopro/1080.mp4",
+   "width": 1920
+  },
+  {
+   "ext": "mp4",
+   "format_id": "720p",
+   "format_note": "Medium",
+   "height": 720,
+   "url": "https://cdn.example.com/gopro/720.mp4",
+   "width": 1280
+  }
+ ],
+ "id": "ZNVvED8QDzR5V",
+ "thumbnail": "https://cdn.example.com/gopro/thumb.jpg",
+ "timestamp": 1577872800,
+ "title": "GoPro Collection",
+ "track": "Track One",
+ "uploader_id": "goprouser"
+}
+[NDTV] Extracting URL: https://www.ndtv.com/video/example-1234567
+=== ndtv ===
+{
+ "description": "NDTV desc",
+ "duration": 83,
+ "id": "1234567",
+ "thumbnail": "https://cdn.example.com/ndtv/thumb.jpg",
+ "title": "NDTV video title",
+ "upload_date": "20200102",
+ "url": "https://ndtvod.bc-ssl.cdn.bitgravity.com/23372/ndtv/ndtv-video.mp4"
+}
+[ManyVids] Extracting URL: https://www.manyvids.com/Video/530341/mv-tips-tricks
+=== manyvids ===
+{
+ "description": "ManyVids desc",
+ "duration": 300,
+ "formats": [
+  {
+   "format_id": "preview",
+   "height": null,
+   "preference": -10,
+   "quality": null,
+   "url": "https://cdn.example.com/mv/teaser.mp4"
+  },
+  {
+   "format_id": "transcoded",
+   "height": null,
+   "preference": null,
+   "quality": null,
+   "url": "https://cdn.example.com/mv/transcoded.mp4"
+  },
+  {
+   "format_id": "filepath",
+   "height": null,
+   "preference": null,
+   "quality": 10,
+   "url": "https://cdn.example.com/mv/full_720.mp4"
+  }
+ ],
+ "id": "530341",
+ "like_count": 56,
+ "release_timestamp": 1577959200,
+ "tags": [
+  "tag1",
+  "tag2"
+ ],
+ "thumbnail": "https://cdn.example.com/mv/shot.jpg",
+ "title": "ManyVids title",
+ "uploader": "Model One",
+ "view_count": 1234
+}
+[Sina] Extracting URL: http://video.sina.com.cn/v/b/101314253-1290078633.html
+=== sina ===
+{
+ "description": "Sina desc",
+ "duration": 60,
+ "formats": [
+  {
+   "ext": "mp4",
+   "format_id": "hd",
+   "quality": 2,
+   "url": "https://cdn.example.com/sina/video.mp4?vid=file-1"
+  },
+  {
+   "ext": "mp4",
+   "format_id": "sd",
+   "quality": 1,
+   "url": "https://cdn.example.com/sina/video-sd.mp4?vid=file-2"
+  }
+ ],
+ "id": "12345",
+ "thumbnail": "https://cdn.example.com/sina/thumb.jpg",
+ "timestamp": 1700000000,
+ "title": "Sina title"
+}
+[Embedly] Extracting URL: https://cdn.embedly.com/widgets/media.html?src=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DdQw4w9WgXcQ&url=https%3A%2F%2Fexample.com
+=== embedly ===
+{
+ "_type": "url",
+ "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Fcdn.embedly.com%2Fwidgets%2Fmedia.html%3Fsrc%3Dhttps%253A%252F%252Fwww.youtube.com%252Fwatch%253Fv%253DdQw4w9WgXcQ%26url%3Dhttps%253A%252F%252Fexample.com%22%7D"
+}
+[Libsyn] Extracting URL: https://html5-player.libsyn.com/embed/episode/id/12345
+=== libsyn ===
+{
+ "description": "Libsyn description text",
+ "duration": null,
+ "formats": [
+  {
+   "format_id": "libsyn",
+   "url": "https://cdn.example.com/libsyn/ep.mp3"
+  },
+  {
+   "format_id": "main",
+   "url": "https://cdn.example.com/libsyn/ep2.mp3"
+  },
+  {
+   "format_id": "download",
+   "url": "https://cdn.example.com/libsyn/ep-dl.mp3"
+  }
+ ],
+ "id": "12345",
+ "thumbnail": null,
+ "title": "Podcast Show - Episode Title",
+ "upload_date": "20200102"
+}
+[MuseAI] Extracting URL: https://muse.ai/embed/YdTWvUW
+=== museai ===
+{
+ "availability": "public",
+ "description": "MuseAI desc",
+ "duration": 60.0,
+ "formats": [
+  {
+   "ext": "mp4",
+   "filesize": 12345,
+   "format_id": "source",
+   "height": 720,
+   "quality": 1,
+   "url": "https://cdn.example.com/muse/video/data",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/muse/video/videos/hls.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/muse/video/videos/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/muse/video/videos/hls.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/muse/video/videos/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://cdn.example.com/muse/video/videos/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://cdn.example.com/muse/video/videos/dash.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/muse/video/videos/dash.mpd",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://cdn.example.com/muse/video/videos/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://cdn.example.com/muse/video/videos/dash.mpd",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/muse/video/videos/dash.mpd",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  }
+ ],
+ "id": "YdTWvUW",
+ "timestamp": 1700000000,
+ "title": "MuseAI title",
+ "uploader": "Muse Owner",
+ "uploader_id": "museowner",
+ "view_count": 100
+}
+[Piapro] Extracting URL: https://piapro.jp/t/NXYR
+=== piapro ===
+{
+ "description": "Piapro desc",
+ "duration": 201,
+ "ext": "mp3",
+ "filesize_approx": null,
+ "id": "NXYR",
+ "thumbnail": "https://cdn.example.com/piapro/thumb.jpg",
+ "timestamp": null,
+ "title": "Piapro song title",
+ "uploader": "Creator Name",
+ "uploader_id": "creator123",
+ "url": "https://cdn.example.com/piapro/song.mp3",
+ "vcodec": "none",
+ "view_count": 1234
+}
+[GBNews] Extracting URL: https://www.gbnews.com/news/bbc-claudine-gay-harvard-university-antisemitism-row
+=== gbnews ===
+{
+ "description": "The post was criticised by former employers",
+ "display_id": "bbc-claudine-gay-harvard-university-antisemitism-row",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/gbnews/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/gbnews/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/gbnews/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/gbnews/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "52264136",
+ "is_live": false,
+ "thumbnail": "https://cdn.example.com/gbnews/thumb.jpg",
+ "title": "BBC deletes post after furious backlash"
+}
+[MediaKlikk] Extracting URL: https://www.mediaklikk.hu/video/2020/01/02/example/
+=== mediaklikk ===
+{
+ "display_id": "example",
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://cdn.example.com/mk/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://cdn.example.com/mk/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://cdn.example.com/mk/index.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://cdn.example.com/mk/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "12345",
+ "subtitles": {},
+ "thumbnail": "https://cdn.example.com/mk/thumb.jpg",
+ "title": "MediaKlikk title",
+ "upload_date": "20200102"
+}
+[Pornbox] Extracting URL: https://pornbox.com/application/watch-page/212108
+=== pornbox ===
+{
+ "age_limit": 18,
+ "availability": "needs_auth",
+ "cast": [
+  "Model A",
+  "Model B"
+ ],
+ "description": "Pornbox desc",
+ "duration": 3600,
+ "formats": [
+  {
+   "format_id": "hd",
+   "quality": 2,
+   "url": "https://cdn.example.com/pb/720.mp4",
+   "vbr": 1000,
+   "width": 720
+  },
+  {
+   "format_id": "1080p",
+   "quality": 3,
+   "url": "https://cdn.example.com/pb/1080.mp4",
+   "vbr": 2000,
+   "width": 1080
+  }
+ ],
+ "id": "212108",
+ "subtitles": {
+  "en": [
+   {
+    "ext": "srt",
+    "url": "https://pornbox.com/contents/212108/subtitles/en"
+   }
+  ],
+  "fr": [
+   {
+    "ext": "srt",
+    "url": "https://pornbox.com/contents/212108/subtitles/fr"
+   }
+  ]
+ },
+ "tags": [
+  "Niche1",
+  "Niche2"
+ ],
+ "thumbnail": "https://cdn.example.com/pb/thumb.jpg",
+ "timestamp": 1577959200,
+ "title": "Pornbox Scene",
+ "uploader": "Studio One"
+}
+[Pornbox] Extracting URL: https://pornbox.com/application/watch-page/999
+=== pornbox_locked: ERROR ExtractorError: [Pornbox] 999: You are either not logged in or do not have access to this scene. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies
+[PodbayFM] Extracting URL: https://podbay.fm/p/behind-the-bastards/e/1647338400
+=== podbayfm ===
+{
+ "description": "Podbay desc",
+ "duration": 5001,
+ "ext": "mp3",
+ "id": "62306451f4a48e58d0c4d6a8",
+ "thumbnail": "https://cdn.example.com/podbay/thumb.jpg",
+ "timestamp": 1647338400,
+ "title": "Part One: Kissinger",
+ "url": "https://cdn.example.com/podbay/ep.mp3",
+ "vcodec": "none"
+}
+[PodbayFMChannel] Extracting URL: https://podbay.fm/p/behind-the-bastards
+=== podbayfm_channel ===
+{
+ "_type": "playlist",
+ "entries": [
+  {
+   "description": "Podbay desc",
+   "duration": 5001,
+   "ext": "mp3",
+   "extractor": "PodbayFM",
+   "extractor_key": "PodbayFM",
+   "id": "62306451f4a48e58d0c4d6a8",
+   "thumbnail": "https://cdn.example.com/podbay/thumb.jpg",
+   "timestamp": 1647338400,
+   "title": "Part One: Kissinger",
+   "url": "https://cdn.example.com/podbay/ep.mp3",
+   "vcodec": "none",
+   "webpage_url": "https://podbay.fm/p/behind-the-bastards/e/1647338400"
+  },
+  {
+   "description": "Podbay desc",
+   "duration": 5001,
+   "ext": "mp3",
+   "extractor": "PodbayFM",
+   "extractor_key": "PodbayFM",
+   "id": "62306451f4a48e58d0c4d6a9",
+   "thumbnail": "https://cdn.example.com/podbay/thumb.jpg",
+   "timestamp": 1647424800,
+   "title": "Part Two",
+   "url": "https://cdn.example.com/podbay/ep.mp3",
+   "vcodec": "none",
+   "webpage_url": "https://podbay.fm/p/behind-the-bastards/e/1647424800"
+  }
+ ],
+ "id": "behind-the-bastards",
+ "title": "Behind the Bastards"
+}
+[Germanupa] Extracting URL: https://germanupa.de/mediathek/4-figma-beratung-deine-sprechstunde-fuer-figma-fragen
+=== germanupa ===
+{
+ "_type": "url",
+ "id": "4-figma-beratung-deine-sprechstunde-fuer-figma-fragen",
+ "ie_key": "Vimeo",
+ "url": "https://player.vimeo.com/video/909179246#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Fgermanupa.de%2Fmediathek%2F4-figma-beratung-deine-sprechstunde-fuer-figma-fragen%22%7D"
+}
+[MySpass] Extracting URL: http://www.myspass.de/myspass/shows/tvshows/absolute-mehrheit/Absolute-Mehrheit-vom-17022013-Die-Highlights-Teil-2--/11741/
+=== myspass ===
+{
+ "description": "MySpass desc",
+ "duration": 323,
+ "episode": "17.02.2013 - Die Highlights, Teil 2",
+ "episode_number": 1,
+ "id": "11741",
+ "season_id": "544",
+ "season_number": 2,
+ "series": "Absolute Mehrheit",
+ "thumbnail": "https://cdn.example.com/myspass/thumb.jpg",
+ "title": "17.02.2013 - Die Highlights, Teil 2",
+ "url": "http://cdn.example.com/myspass2009/11741/1/2/video.mp4"
+}
+[ElPais] Extracting URL: http://blogs.elpais.com/la-voz-de-inaki/2014/02/tiempo-nuevo-recetas-viejas.html
+=== elpais ===
+{
+ "description": "ElPais desc",
+ "id": "tiempo-nuevo-recetas-viejas",
+ "thumbnail": "https://cdn.example.com/elpais/thumb.jpg",
+ "title": "Tiempo nuevo, recetas viejas",
+ "upload_date": "20140206",
+ "url": "https://cdn.example.com/elpais/video.mp4"
+}
+[Mux] Extracting URL: https://player.mux.com/OCtRWZiZqKvLbnZ32WSEYiGNvHdAmB01j
+=== mux ===
+{
+ "formats": [
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://stream.mux.com/OCtRWZiZqKvLbnZ32WSEYiGNvHdAmB01j.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 800.0,
+   "url": "https://stream.mux.com/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://stream.mux.com/OCtRWZiZqKvLbnZ32WSEYiGNvHdAmB01j.m3u8",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": null,
+   "tbr": 2500.0,
+   "url": "https://stream.mux.com/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  }
+ ],
+ "id": "OCtRWZiZqKvLbnZ32WSEYiGNvHdAmB01j",
+ "subtitles": {},
+ "title": "OCtRWZiZqKvLbnZ32WSEYiGNvHdAmB01j"
+}
+[SoftWhiteUnderbelly] Extracting URL: https://www.softwhiteunderbelly.com/videos/kenneth-final1
+=== softwhite ===
+{
+ "_type": "url_transparent",
+ "description": "Soft White Underbelly interview and portrait of Kenneth.",
+ "display_id": "kenneth-final1",
+ "id": "3201266",
+ "ie_key": "VHXEmbed",
+ "thumbnail": "https://vhx.imgix.net/softwhiteunderbelly/assets/thumb.jpg",
+ "title": "Appalachian Man interview-Kenneth",
+ "url": "https://embed.vhx.tv/videos/3201266?autoplay=1#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Fwww.softwhiteunderbelly.com%22%7D"
+}
+[SharePoint] Extracting URL: https://tenant.sharepoint.com/sites/x/stream.aspx?id=abc123
+=== sharepoint ===
+{
+ "display_id": "abc123",
+ "duration": 60.0,
+ "formats": [
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v720",
+   "format_note": "DASH video",
+   "fps": 30,
+   "fragment_base_url": "https://tenant.sharepoint.com/sites/x/_layouts/15/",
+   "fragments": [
+    {
+     "path": "init-2500000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 720,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 0,
+   "manifest_url": "https://tenant.sharepoint.com/sites/x/_layouts/15/videomanifest?x=1&cTag=ctag1&action=Access&part=index&format=dash",
+   "protocol": "http_dash_segments",
+   "tbr": 2500.0,
+   "url": "https://tenant.sharepoint.com/sites/x/_layouts/15/videomanifest?x=1&cTag=ctag1&action=Access&part=index&format=dash",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "none",
+   "aspect_ratio": 1.78,
+   "asr": null,
+   "container": "mp4_dash",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "filesize": null,
+   "format_id": "dash-v360",
+   "format_note": "DASH video",
+   "fps": null,
+   "fragment_base_url": "https://tenant.sharepoint.com/sites/x/_layouts/15/",
+   "fragments": [
+    {
+     "path": "init-800000.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-1.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-2.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-3.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-4.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-5.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-6.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-7.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-8.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-9.m4s"
+    },
+    {
+     "duration": 6.0,
+     "path": "seg-10.m4s"
+    }
+   ],
+   "height": 360,
+   "is_dash_periods": true,
+   "language": null,
+   "manifest_stream_number": 1,
+   "manifest_url": "https://tenant.sharepoint.com/sites/x/_layouts/15/videomanifest?x=1&cTag=ctag1&action=Access&part=index&format=dash",
+   "protocol": "http_dash_segments",
+   "tbr": 800.0,
+   "url": "https://tenant.sharepoint.com/sites/x/_layouts/15/videomanifest?x=1&cTag=ctag1&action=Access&part=index&format=dash",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://tenant.sharepoint.com/sites/x/_layouts/15/videomanifest?x=1&cTag=ctag1&action=Access&part=index&format=hls",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -2,
+   "tbr": 800.0,
+   "url": "https://tenant.sharepoint.com/sites/x/_layouts/15/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://tenant.sharepoint.com/sites/x/_layouts/15/videomanifest?x=1&cTag=ctag1&action=Access&part=index&format=hls",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -2,
+   "tbr": 2500.0,
+   "url": "https://tenant.sharepoint.com/sites/x/_layouts/15/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-vnext-800",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 360,
+   "manifest_url": "https://tenant.sharepoint.com/sites/x/_layouts/15/videomanifest?x=1&cTag=ctag1&action=Access&part=index&format=hls-vnext",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -2,
+   "tbr": 800.0,
+   "url": "https://tenant.sharepoint.com/sites/x/_layouts/15/low.m3u8",
+   "vcodec": "avc1.4d401e",
+   "width": 640
+  },
+  {
+   "acodec": "mp4a.40.2",
+   "dynamic_range": null,
+   "ext": "mp4",
+   "format_id": "hls-vnext-2500",
+   "format_index": null,
+   "fps": null,
+   "has_drm": false,
+   "height": 720,
+   "manifest_url": "https://tenant.sharepoint.com/sites/x/_layouts/15/videomanifest?x=1&cTag=ctag1&action=Access&part=index&format=hls-vnext",
+   "preference": null,
+   "protocol": "m3u8_native",
+   "quality": -2,
+   "tbr": 2500.0,
+   "url": "https://tenant.sharepoint.com/sites/x/_layouts/15/high.m3u8",
+   "vcodec": "avc1.64001f",
+   "width": 1280
+  },
+  {
+   "ext": "unknown_video",
+   "filesize": 12345,
+   "format_id": "source",
+   "quality": 1,
+   "url": "https://tenant.sharepoint.com/sites/x/video.mp4",
+   "vcodec": null
+  }
+ ],
+ "id": "sp-1",
+ "thumbnail": "https://cdn.example.com/sp/thumb.jpg",
+ "title": "SharePoint title",
+ "uploader_id": "user1"
+}
+=== plyr_vimeo ===
+[
+ "https://player.vimeo.com/video/522319456/90e5c96063?dnt=1#__youtubedl_smuggle=%7B%22referer%22%3A+%22https%3A%2F%2Fwww.dhm.de%2Fzeughauskino%2Ffilmreihen%2Fonline-filmreihen%2Ffilme-des-marshall-plans%2F200000000-mouths%2F%22%7D"
+]
+=== plyr_youtube ===
+[
+ "https://youtube.com/watch?v=GF-BjYKoAqI"
+]
+=== plyr_youtube_bare ===
+[
+ "https://youtube.com/watch?v=B1TZV8rNZoc"
+]
